@@ -17,3 +17,6 @@ devenv.local.yaml
 # docker server runtime data
 /server/data/
 /server/.env
+
+# local log dumps
+/*.log

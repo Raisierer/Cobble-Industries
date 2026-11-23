@@ -8,6 +8,9 @@ devenv.yaml
 devenv.local.*
 .pre-commit-config.yaml
 README.md
+AGENTS.md
+CLAUDE.md
+*.log
 .github/
 server/
 prism/
