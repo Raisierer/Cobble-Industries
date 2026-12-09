@@ -29,12 +29,12 @@ in
     };
 
     pack-check = {
-      description = "Fail if index.toml/pack.toml are stale (same check as the release workflow)";
+      description = "Fail if index.toml/pack.toml/MODS.md are stale (same check as the release workflow)";
       exec = ''
         cd ${root}
         tools/refresh.sh >/dev/null
-        if ! git diff --quiet -- index.toml pack.toml; then
-          git diff --stat -- index.toml pack.toml
+        if ! git diff --quiet -- index.toml pack.toml MODS.md; then
+          git diff --stat -- index.toml pack.toml MODS.md
           echo "index was stale and has been refreshed — review and commit the changes" >&2
           exit 1
         fi

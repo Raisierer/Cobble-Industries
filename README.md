@@ -20,7 +20,7 @@ A NeoForge modpack for **Minecraft 1.21.1** (NeoForge 21.1.265) with about 280 m
 | **Quality of life** | JEI (+ JER, JEP, WorldGen), Jade, JourneyMap, FTB Chunks & Teams, Ping Wheel, Corpse, Quark, Supplementaries |
 | **Client** | Sodium, Iris with Complementary Unbound + Euphoria Patches, Distant Horizons, Sound Physics Remastered, Fusion connected textures |
 
-The full list is in [`mods/`](mods), one `.pw.toml` file per mod.
+The full list with sides and download links is in [`MODS.md`](MODS.md).
 
 ### Pack-specific tweaks
 - **Legendary Pokémon spawn on Northstar planets and moons.** Mewtwo, Rayquaza, Deoxys and others need a rocket to find. See `datapacks/zzz_cobble_industries_custom_datapack.zip`.
@@ -105,6 +105,7 @@ You need [packwiz](https://packwiz.infra.link/). It's included in the devenv she
 | `pack.toml`, `index.toml` | packwiz pack definition and file index (generated, don't edit `index.toml` by hand) |
 | `mods/`, `resourcepacks/`, `shaderpacks/`, `datapacks/` | one `.pw.toml` per downloaded file, plus a few bundled files |
 | `config/`, `kubejs/` | configs and scripts shipped to players and the server |
+| `MODS.md` | generated mod list (not shipped) |
 | `tools/` | maintenance scripts (not shipped) |
 | `prism/` | Prism instance builder (not shipped) |
 | `server/` | Docker Compose server setup (not shipped) |
@@ -113,7 +114,7 @@ You need [packwiz](https://packwiz.infra.link/). It's included in the devenv she
 ### Day to day
 - **Add a mod:** `packwiz modrinth add <slug>` or `packwiz curseforge add <slug>`. packwiz may pull in or update dependencies, so check `git diff` before committing.
 - **Set sides:** client-only mods need `side = "client"` in their `.pw.toml`, so the server never installs them.
-- **After any change, run `tools/refresh.sh` instead of `packwiz refresh`.** It also marks player-facing client configs with `preserve = true`, which means "install once, never overwrite". The patterns are in `tools/mark-preserve.mjs`.
+- **After any change, run `tools/refresh.sh` instead of `packwiz refresh`.** It also marks player-facing client configs with `preserve = true`, which means "install once, never overwrite". The patterns are in `tools/mark-preserve.mjs`. It also regenerates `MODS.md`.
 - **Changing a preserved default:** players who already have the file keep their version. To force a change, temporarily remove the file from the preserve patterns for one release.
 - **Local junk** (JEI world data, caches, backups) is excluded in `.packwizignore`.
 

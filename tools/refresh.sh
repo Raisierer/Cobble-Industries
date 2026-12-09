@@ -6,6 +6,7 @@ cd "$(dirname "$0")/.."
 packwiz refresh
 node tools/mark-preserve.mjs
 packwiz refresh   # re-hash index.toml into pack.toml after the edit
+tools/mods-list.sh   # regenerate MODS.md
 
 # CI builds from a clean checkout: every indexed file must be tracked by git,
 # otherwise the index differs there (e.g. files hidden by a mod's own .gitignore).

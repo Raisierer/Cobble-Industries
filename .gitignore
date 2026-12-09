@@ -20,3 +20,8 @@ devenv.local.yaml
 
 # local log dumps
 /*.log
+
+# JVM / mod runtime junk when the repo is used as a game dir
+*.hprof
+/oom.*
+/rctmod.*.dat

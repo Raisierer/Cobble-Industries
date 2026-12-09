@@ -26,7 +26,8 @@ packwiz-installer) or a CurseForge zip. Servers run it with Docker (`itzg/minecr
 | `datapacks/zzz_cobble_industries_custom_datapack.zip` | pack-specific datapack (e.g. legendaries spawn on Northstar planets) | yes |
 | `config/` | mod configs | yes |
 | `kubejs/` | KubeJS scripts (`server_scripts/`: recipe removals, uranium/thorium unification; `client_scripts/`: ponders) | yes |
-| `tools/` | `refresh.sh`, `mark-preserve.mjs`, `release.sh`, `changelog.sh` | no |
+| `MODS.md` | generated mod list (name, side, source link, file). **Never edit by hand** | no |
+| `tools/` | `refresh.sh`, `mark-preserve.mjs`, `mods-list.sh`, `release.sh`, `changelog.sh` | no |
 | `prism/build-instance.sh` | builds the Prism instance zip | no |
 | `server/docker-compose.yml` | server setup. `server/data/` and `server/.env` are gitignored runtime data | no |
 | `.github/workflows/release.yml` | tag-triggered release | no |
@@ -40,7 +41,7 @@ players' instances.
 ## Tooling
 Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run from the repo root:
 - `pack-refresh`: same as `tools/refresh.sh`
-- `pack-check`: fails if `index.toml`/`pack.toml` are stale (the same check CI runs)
+- `pack-check`: fails if `index.toml`/`pack.toml`/`MODS.md` are stale (the same check CI runs)
 - `pack-build`: builds both zips into `build/`. `pack-cf` / `pack-prism` build them one at a time
 - `pack-changelog <from> [to]`: mod changelog between refs
 - `pack-serve`: serves the pack at `http://localhost:8080/pack.toml` for test installs
@@ -49,9 +50,9 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
 ## Rules for changes
 - **After every change to shipped files, run `tools/refresh.sh`. Never run plain `packwiz refresh`.**
   It refreshes the index, sets `preserve = true` on player-facing client configs
-  (patterns in `tools/mark-preserve.mjs`), re-hashes the index into `pack.toml`, and fails if an indexed
-  file is gitignored (CI builds from a clean checkout). Commit `index.toml` and `pack.toml` along with
-  the change.
+  (patterns in `tools/mark-preserve.mjs`), re-hashes the index into `pack.toml`, regenerates `MODS.md` (`tools/mods-list.sh`), and fails if an indexed
+  file is gitignored (CI builds from a clean checkout). Commit `index.toml`, `pack.toml` and `MODS.md`
+  along with the change.
 - **Adding mods:** `packwiz curseforge add <slug|url>` or `packwiz modrinth add <slug>`. packwiz may
   add or update dependencies, so check `jj diff` and report what changed.
 - **Sides:** client-only mods (shaders, minimap UI, sodium etc.) need `side = "client"`, and server-only
