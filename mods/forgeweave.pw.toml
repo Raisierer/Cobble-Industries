@@ -1,0 +1,13 @@
+name = "Forgeweave"
+filename = "forgeweave-1.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lVdUPPLr/versions/vjwPruqh/forgeweave-1.0.13.jar"
+hash-format = "sha512"
+hash = "cf22c3816f18be4e3fb45248db30e6d245e03d74b337fdf6cbcf795cfa03b72124fb34b0c8527a50ec078613a64e94c3fefe472e62ff8a237505ddcfa2937b86"
+
+[update]
+[update.modrinth]
+mod-id = "lVdUPPLr"
+version = "vjwPruqh"

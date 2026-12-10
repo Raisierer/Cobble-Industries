@@ -3657,6 +3657,11 @@ hash = "134cac0147bc25022326b16447b73b6b29d803a6c8fda4af7e923393cea879f6"
 metafile = true
 
 [[files]]
+file = "mods/forgeweave.pw.toml"
+hash = "4e9b83c562b4425786c14e8c7f929e29a193f3250aa6449b30ca3152111ec78b"
+metafile = true
+
+[[files]]
 file = "mods/fragmentum-neoforge.pw.toml"
 hash = "2430725f707388faf92ac94cd35f6c480ea0f48e4a05980f2241ec30cf235fb2"
 metafile = true
