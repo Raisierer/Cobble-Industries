@@ -1,13 +1,13 @@
 name = "Cobblemon Tim Core"
-filename = "timcore-neoforge-1.8.4-1.36.1.jar"
+filename = "timcore-neoforge-1.8.4-1.38.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b36d6344971106114dcaa2fdcbe231943de2875d"
+hash = "190eb4dc4796164a607d790894cd0896a2fb3f1e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9343081
+file-id = 9604026
 project-id = 1295910

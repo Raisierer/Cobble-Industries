@@ -1,13 +1,13 @@
 name = "Cobblemore Lib"
-filename = "cobblemore_lib-neoforge-1.2.10.jar"
+filename = "cobblemore_lib-neoforge-1.3.0-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "56ba13ef84c288670cc8de11bc8e63b48901fca7"
+hash = "19c675245b536b5b25065563137f72fdc72aeda1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8076328
+file-id = 9955720
 project-id = 1275153

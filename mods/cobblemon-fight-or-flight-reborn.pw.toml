@@ -1,13 +1,13 @@
 name = "Cobblemon Fight or Flight Reborn"
-filename = "fightorflight-neoforge-0.11.1.jar"
+filename = "fightorflight-neoforge-0.11.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "73f72b4da7d2004c693e682a7eed30a8d587170c"
+hash = "39253dbd91372b0939e633bd02a6862172533428"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9156010
+file-id = 9950305
 project-id = 1168140

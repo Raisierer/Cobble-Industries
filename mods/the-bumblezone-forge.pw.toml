@@ -1,13 +1,13 @@
 name = "The Bumblezone (NeoForge/Forge)"
-filename = "the_bumblezone-7.17.3+1.21.1-neoforge.jar"
+filename = "the_bumblezone-7.20.2-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7d79d1c61a1c90ee622773bfe4b2311c29519783"
+hash = "8def797c3a5df97e6ca70db824bb8b90c689b550"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9339264
+file-id = 9947061
 project-id = 362479

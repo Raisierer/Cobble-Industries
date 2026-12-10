@@ -1,13 +1,13 @@
 name = "Aether Spellbooks"
-filename = "aether_spellbooks-1.21.1-1.2.0-neoforge.jar"
+filename = "aether_spellbooks-1.21.1-1.2.3-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4285135cc242e7d510a91643c4581d769ffd3111"
+hash = "6d6ddc42bcae87cd80abfc0d547063cf61c3bc4d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9322930
+file-id = 9684840
 project-id = 1719192

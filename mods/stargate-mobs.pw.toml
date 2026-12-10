@@ -1,13 +1,13 @@
 name = "Stargate Mobs"
-filename = "stargatemobs-1.0.7.jar"
+filename = "stargatemobs-1.0.11K.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d514a7454358348bd8a7cc622ffa77b68e65dd10"
+hash = "1f55f3f6384391bdf58233cb5d46815621b8bd51"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9058063
+file-id = 9828105
 project-id = 1619484
