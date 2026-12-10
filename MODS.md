@@ -209,7 +209,7 @@
 | MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.3-standalone.jar` |
 | MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.5.0-neoforge-1.21.1.jar` |
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
-| MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1403-1.21.1.jar` |
+| MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1445-1.21.1-snapshot.jar` |
 | MineColoniesXCreateMod | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecoloniesxcreatemod) | `thesettler_x_create-0.7.2.jar` |
 | ModernFix | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.28.0-mc1.21.1.jar` |
 | Moonlight Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) | `moonlight-1.21.1-3.9.4-neoforge.jar` |
