@@ -7,7 +7,9 @@ cd "$(dirname "$0")/.."
 out=MODS.md
 rows=$(
   for f in mods/*.pw.toml; do
-    awk '
+    # packwiz names each .pw.toml after the project slug; CurseForge's site
+    # doesn't resolve numeric project IDs, so links must use the slug.
+    awk -v slug="$(basename "$f" .pw.toml)" '
       function val(s) { sub(/^[^=]*= */, "", s); gsub(/^"|"$/, "", s); return s }
       /^name *=/      && !name { name = val($0) }
       /^filename *=/  && !file { file = val($0) }
@@ -19,7 +21,7 @@ rows=$(
       src == "mr" && /^mod-id *=/     { id = val($0) }
       END {
         gsub(/\|/, "\\|", name)
-        if (src == "cf")      link = "[CurseForge](https://www.curseforge.com/projects/" id ")"
+        if (src == "cf")      link = "[CurseForge](https://www.curseforge.com/minecraft/mc-mods/" slug ")"
         else if (src == "mr") link = "[Modrinth](https://modrinth.com/mod/" id ")"
         else                  link = "direct"
         printf "| %s%s | %s | %s | `%s` |\n", name, (opt ? " *(optional)*" : ""), (side ? side : "both"), link, file

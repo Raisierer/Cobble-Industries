@@ -4,7 +4,7 @@
 
 A NeoForge modpack for **Minecraft 1.21.1** (NeoForge 21.1.265) with about 280 mods, built around
 [Cobblemon](https://modrinth.com/mod/cobblemon), [Create](https://modrinth.com/mod/create) and
-[MineColonies](https://www.curseforge.com/projects/245506). It's managed with
+[MineColonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies). It's managed with
 [packwiz](https://packwiz.infra.link/), so Prism instances and servers update themselves from this repo.
 
 ## What's inside
@@ -34,12 +34,12 @@ Download the files from the [latest release](https://github.com/Raisierer/Cobble
 
 ### Prism Launcher (recommended)
 1. **Add Instance → Import**, then select `Cobble-Industries-<version>-prism.zip`.
-2. **Before the first launch:** download [SmallColonies for MineColonies](https://www.curseforge.com/projects/1232237) (`smallcolonies 1.21.1 v1.8.jar`) from CurseForge. To find the folder, right-click the instance and choose **Folder**, then put the jar into `.minecraft/mods/`. CurseForge doesn't allow this file to be downloaded automatically.
+2. **Before the first launch:** download [SmallColonies for MineColonies](https://www.curseforge.com/minecraft/mc-mods/smallcolonies) (`smallcolonies 1.21.1 v1.8.jar`) from CurseForge. To find the folder, right-click the instance and choose **Folder**, then put the jar into `.minecraft/mods/`. CurseForge doesn't allow this file to be downloaded automatically.
 3. Launch the instance. A small installer window downloads the mods, which takes a few minutes the first time.
 
 After that, **the instance updates itself on every launch** to the newest stable release. Your settings are kept: `options.txt`, keybinds, client-side mod configs and shader settings are installed once and never overwritten. Server and gameplay configs follow the pack.
 
-The installer asks whether you want **Metal Upscaler** (DLSS/FSR/MetalFX upscaling). It's optional and off by default. If you want it, download the jar from [CurseForge](https://www.curseforge.com/projects/1669444) and put it into `mods/` the same way.
+The installer asks whether you want **Metal Upscaler** (DLSS/FSR/MetalFX upscaling). It's optional and off by default. If you want it, download the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) and put it into `mods/` the same way.
 
 ### CurseForge app
 **Create Custom Profile → Import**, then select `Cobble-Industries-<version>-curseforge.zip`. CurseForge downloads every mod itself, including SmallColonies.
