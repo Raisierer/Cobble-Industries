@@ -3247,6 +3247,11 @@ hash = "cee812e4fd2739fadae28e5d697c17b625da1ffcf943f4de7616f1cf596a31ff"
 metafile = true
 
 [[files]]
+file = "mods/context-item-models.pw.toml"
+hash = "841ea70018e9c97e479be53c807e3a430aefdde0d5cbeaa702dad44a80664183"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "6e7519fda96ab9b7d199cd9ba7d8c4098a60d2294445566383608ad85664d3be"
 metafile = true
@@ -4143,7 +4148,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "b78cef9ff647d522afd2ded8a0fd0f5538a93c7b7f9ac3c6f2fea0c2380f219d"
+hash = "691cb7584e21951c5c7594cf23d4fb1e1f3d07c1ca149e80a1aaa76c3c89dc75"
 metafile = true
 
 [[files]]
