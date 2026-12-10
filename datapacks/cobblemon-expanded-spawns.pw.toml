@@ -1,13 +1,13 @@
 name = "Cobblemon Biome Expanded Spawns"
-filename = "CR-Biome-Expanded-Spawns-6.3.zip"
+filename = "Cobblemon-Biome-Expanded-Spawns-6.4.3.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "eeb3a21a87aa57890b4fbdb51997968a91c22485"
+hash = "04b3b2379c72fd5f16b434ff6aed15d52d3ad308"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9379094
+file-id = 9876293
 project-id = 1333295

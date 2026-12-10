@@ -26,11 +26,11 @@
 | Atlas API | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/atlas-api) | `atlas_api-1.21.1-1.2.0.jar` |
 | AzureLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/azurelib) | `azurelib-neo-1.21.1-3.2.11.jar` |
 | BaguetteLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/baguettelib) | `baguettelib-1.21.1-NeoForge-2.0.7.jar` |
-| BCLib: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge) | `bclib-21.0.28.jar` |
+| BCLib: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge) | `bclib-21.0.32.jar` |
 | Better Advanced Tooltips | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-advanced-tooltips) | `better-advanced-tooltips-2101.1.0-build.5.jar` |
 | Better Combat [Fabric & Forge] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) | `bettercombat-neoforge-2.4.0+1.21.1.jar` |
-| BetterEnd: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | `BetterEnd-21.0.39.jar` |
-| BetterNether: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/betternether-neoforge) | `BetterNether-21.0.30.jar` |
+| BetterEnd: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | `BetterEnd-21.0.42.jar` |
+| BetterNether: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/betternether-neoforge) | `BetterNether-21.0.33.jar` |
 | Big Lost City - Apocalyptic Structures! | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/big-lost-city) | `big_lost_city-1.0.1-neoforge-1.21.1.jar` |
 | Biolith | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/biolith) | `biolith-neoforge-3.0.14.jar` |
 | Biomes O' Plenty | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) | `BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar` |
@@ -90,7 +90,7 @@
 | Create Nuclear | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/createnuclear) | `createnuclear-2.0.2-neoforge.jar` |
 | Create Propulsion: Simulated | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated) | `createpropulsion-1.1.5.jar` |
 | Create Railways Navigator | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator) | `createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar` |
-| Create Train Parts | both | [Modrinth](https://modrinth.com/mod/h0bu4oDk) | `create_train_parts-0.5.2-1.21.1-6.0.10-281.jar` |
+| Create Train Parts | both | [Modrinth](https://modrinth.com/mod/h0bu4oDk) | `create_train_parts-0.6.1-1.21.1-6.0.10-281.jar` |
 | Create Train Utilities (Create Train Doors) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-trainutilities) | `trainutilities-neoforge-3.1.0.jar` |
 | Create | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create) | `create-1.21.1-6.0.10.jar` |
 | Create: Addon Compatibility | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/createaddoncompatibility) | `createaddoncompatibility-neoforge-1.21.1-1.0.0.jar` |
@@ -206,7 +206,7 @@
 | MemGuard | both | [Modrinth](https://modrinth.com/mod/4pERD9rc) | `memguard-1.0.4.jar` |
 | Metal Upscaler *(optional)* | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) | `MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar` |
 | MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.3-standalone.jar` |
-| MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.3-neoforge-1.21.1.jar` |
+| MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.5.0-neoforge-1.21.1.jar` |
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
 | MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1403-1.21.1.jar` |
 | MineColoniesXCreateMod | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecoloniesxcreatemod) | `thesettler_x_create-0.7.2.jar` |
@@ -238,7 +238,7 @@
 | Resourceful Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib) | `resourcefullib-neoforge-1.21-3.0.12.jar` |
 | Rhino | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) | `rhino-2101.2.8-build.91.jar` |
 | Ritchie's Projectile Library | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-library) | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` |
-| Rustic Style for MCol | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rustic-style) | `rustic_forMcol_v1.4.2.jar` |
+| Rustic Style for MCol | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rustic-style) | `rustic_forMcol_v1.4.3.1.jar` |
 | Sable CleanUp | both | [Modrinth](https://modrinth.com/mod/wVnz7KNf) | `Sable_Cleanup_0.4.0.jar` |
 | Sable | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sable) | `sable-neoforge-1.21.1-2.0.6.jar` |
 | Searchables | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/searchables) | `Searchables-neoforge-1.21.1-1.0.2.jar` |
@@ -247,10 +247,10 @@
 | Somake Spells - Iron's Spells Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon) | `somakespells-1.1.0-1.21.1.jar` |
 | Sophisticated Backpacks Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) | `sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar` |
 | Sophisticated Backpacks Etched Integration \| Unofficial Port | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-etched-integration-1-21-1) | `sophisticatedbackpacksetchedintegration-2.0.0.jar` |
-| Sophisticated Backpacks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.19.2243.jar` |
-| Sophisticated Core | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.23.2446.jar` |
-| Sophisticated Storage Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) | `sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar` |
-| Sophisticated Storage | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage-1.21.1-1.6.13.2216.jar` |
+| Sophisticated Backpacks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.26.2281.jar` |
+| Sophisticated Core | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.49.2524.jar` |
+| Sophisticated Storage Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) | `sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar` |
+| Sophisticated Storage | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage-1.21.1-1.6.27.2261.jar` |
 | Sound Physics Remastered | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` |
 | spark | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/spark) | `spark-1.10.124-neoforge.jar` |
 | Staaaaaaaaaaaack (Stxck) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/staaaaaaaaaaaack) | `staaaaaaaaaaaack-neoforge-1.21.1-1.8.jar` |
@@ -268,7 +268,7 @@
 | Terralith | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terralith) | `Terralith_1.21.x_v2.6.2.jar` |
 | The Aether | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether) | `aether-1.21.1-1.5.10-neoforge.jar` |
 | The Bumblezone (NeoForge/Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge) | `the_bumblezone-7.20.2-1.21.1-neoforge.jar` |
-| The Roads More Travelled [TRMT] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-roads-more-travelled) | `trmt-0.5.1-1.21.1-neoforge.jar` |
+| The Roads More Travelled [TRMT] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-roads-more-travelled) | `trmt-0.6-1.21.1-neoforge.jar` |
 | The Twilight Forest | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest-1.21.1-4.8.3345-universal.jar` |
 | The Waking World | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-waking-world) | `wakingworld-0.2.0.jar` |
 | TownTalk | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/towntalk) | `towntalk-1.2.0.jar` |
@@ -279,7 +279,7 @@
 | Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/winds-spellbooks-irons-spells-n-spellbooks-addon) | `wind_spellbooks-1.0.5.jar` |
 | Wither: Reincarnated | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wither-reincarnated) | `witherreincarnated-1.21.1-1.0.5.jar` |
 | WITS (What Is This Structure?) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wits) | `wits-neoforge-1.3.1.jar` |
-| WorldWeaver: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge) | `worldweaver-21.0.30.jar` |
+| WorldWeaver: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge) | `worldweaver-21.0.35.jar` |
 | WunderLib: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wunderlib-neoforge) | `wunderlib-21.0.11.jar` |
 | YetAnotherConfigLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/yacl) | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` |
 | YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge) | `YungsApi-1.21.1-NeoForge-5.1.9.jar` |

@@ -2905,7 +2905,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "datapacks/cobblemon-expanded-spawns.pw.toml"
-hash = "a101c2420eb4b76979f3fcb1e3cca971ae38a57e6da1eb3c9ea5d38a64f1081b"
+hash = "b9137c7371f076b1e077e4b8b5dbac6cbc830b87aee0cd2b08c67f632dc6917f"
 metafile = true
 
 [[files]]
@@ -3073,7 +3073,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "531f164f43956a99902fb80bfc36ab608d59a6b1303183b0fd3cafe3b054ae12"
+hash = "31add6020e5415ea78957cf06a50b0d753d4d51fa30ced42b59a10d11061aa1d"
 metafile = true
 
 [[files]]
@@ -3093,12 +3093,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-neoforge.pw.toml"
-hash = "ec13d59b451e2f0d0417960850ec76aad125403d67169aa408f8a51b02d2aa7d"
+hash = "6792214c8e455cb4907d8a8336e079d86770e14c54ce1ed9b759bc702138b229"
 metafile = true
 
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
-hash = "a5b666d9eaff1bb7bae05baf239f472f6b2c19734dc1cc890a4be49bb7b2cd26"
+hash = "cf52e91aecaeaa87cab8a7f0768f568ebd12e22bb4ee095ab84ee9a15a4c4546"
 metafile = true
 
 [[files]]
@@ -3513,7 +3513,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-train-parts.pw.toml"
-hash = "09cb6e7676473c7394811162cb35684b11db4b1eb6d680fd7d9956c668f24864"
+hash = "2df0e06c7f4e5d93e05935ad83394b4b3cea031931ea37246c6486a29c3e5f2e"
 metafile = true
 
 [[files]]
@@ -3948,7 +3948,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies-customraids.pw.toml"
-hash = "236a8facb9d25104544996f83e0c1fc63f72308d631187a5c0ebbb90be4d7e1a"
+hash = "4ff1c6fccef14f502c3c23544178129132e341ace17be2dbf7ea7123ad9b513d"
 metafile = true
 
 [[files]]
@@ -4123,7 +4123,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-style.pw.toml"
-hash = "9e56ecf365b09e9b5a3283e28963afc8b16db150112312c52ae42993e0927044"
+hash = "408a6ed3fd7b8114cb11b66406f4b62656b90c388b58dfbb1a8b8471d80a0d14"
 metafile = true
 
 [[files]]
@@ -4178,22 +4178,22 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8a6203521324d8359947340a6b39466e266d95998ebca7db3781d4439ad4fafe"
+hash = "e78234ca5c3d643257e467bd98c117fb393298637e62943ae1f2c62342edabd6"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "de0d3c65a2a8c796dce223b73e76677d3976de19491ba0cb8d801fc6b45f002d"
+hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "0ef48baddd8f67f923ed3e82beca19f583d85f171fd6c7fd8e42ac822c85a7ce"
+hash = "b51b32cc38b8cd8b4ac93c849f66d271f65d897b41226ee9943fe2f0a6ed7104"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "5fb2ee1d02b9f7de257b181194069b0f687e52c49fac35b908d0debe4416c06a"
+hash = "4ffd4d10feb21ef15ebb0929baaa5a56a34f0bfad2c4e2660dbd84a76f332d31"
 metafile = true
 
 [[files]]
@@ -4278,7 +4278,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-roads-more-travelled.pw.toml"
-hash = "5a73fcc5300216f4495215fa182638c01771e916dbd6eef4da16953786b0cd6e"
+hash = "e9c3338dcc04a0b8b31ed0c1e67a865ce2ef8711b8372067fd541eada6c00dc7"
 metafile = true
 
 [[files]]
@@ -4333,7 +4333,7 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "3f4c93497e0a6dc11b529916d716717b00949e66abfe62c9ba249bd4f80cc8c1"
+hash = "9ccdc3ed8db1401dce9bff9a1e932689bb746f1833f465f85e7ea49fb08cba22"
 metafile = true
 
 [[files]]

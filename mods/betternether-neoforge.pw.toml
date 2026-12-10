@@ -1,13 +1,13 @@
 name = "BetterNether: New Dawn"
-filename = "BetterNether-21.0.30.jar"
+filename = "BetterNether-21.0.33.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "206bbe8a5cbfe3a351c1bcd9edf836ec388d8d3a"
+hash = "5dce9ae52f8ad437d517ce411b8317392a73da7c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9306678
+file-id = 10097977
 project-id = 1422293

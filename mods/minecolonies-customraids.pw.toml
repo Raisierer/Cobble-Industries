@@ -1,13 +1,13 @@
 name = "MineColonies CustomRaids"
-filename = "mc-custom-raids-v2.3-neoforge-1.21.1.jar"
+filename = "mc-custom-raids-v2.5.0-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "edd0b7af3d52dc214ee21b85164d553690cce010"
+hash = "7915db29164de5b43e56625380288688684e4aae"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8326935
+file-id = 9931692
 project-id = 1504916
