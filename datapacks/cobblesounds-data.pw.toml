@@ -1,0 +1,14 @@
+name = "CobbleSounds [Data]"
+filename = "CobbleSounds[Data]_v1.4.zip"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/yIgJQt6H/versions/ryII9cwu/CobbleSounds%5BData%5D_v1.4.zip"
+hash-format = "sha512"
+hash = "7c618145cb976176e6ea51f6548ab9390d20d8aa79bf918761644b3cc7b56f71ac996489f461ad560058e0974bed3589a87deb427e34fc68ed33e5a064c755a5"
+
+[update]
+[update.modrinth]
+mod-id = "yIgJQt6H"
+version = "ryII9cwu"

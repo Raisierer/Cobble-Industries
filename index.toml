@@ -2909,6 +2909,11 @@ hash = "b9137c7371f076b1e077e4b8b5dbac6cbc830b87aee0cd2b08c67f632dc6917f"
 metafile = true
 
 [[files]]
+file = "datapacks/cobblesounds-data.pw.toml"
+hash = "00c56594d80af6a2457c7c6ffa07247b302440b2cc848a7e0d8e42251966e40e"
+metafile = true
+
+[[files]]
 file = "datapacks/complete-cobblemon-collection.pw.toml"
 hash = "af45a21bb859a8ca833bdcb69f7be75aebcad3c78e5e992f07e194a70f8bdac6"
 metafile = true
