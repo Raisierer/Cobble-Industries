@@ -118,6 +118,24 @@ You need [packwiz](https://packwiz.infra.link/). It's included in the devenv she
 - **Changing a preserved default:** players who already have the file keep their version. To force a change, temporarily remove the file from the preserve patterns for one release.
 - **Local junk** (JEI world data, caches, backups) is excluded in `.packwizignore`.
 
+### Updating mods
+```sh
+jj new main                             # start from a clean change on top of main
+packwiz update create                   # one mod (name = .pw.toml file name without extension)
+packwiz update --all                    # or everything; packwiz lists the updates and asks first
+tools/refresh.sh                        # refresh index + pack.toml, regenerate MODS.md
+jj diff --stat                          # review: which .pw.toml files changed, any new dependencies?
+jj commit -m "update mods"
+pack-changelog main HEAD                # mod changelog for the commit (HEAD = the commit just made)
+```
+1. **Update in small batches.** Large addon families (Create, Cobblemon, MineColonies, Iron's Spells) usually have to move together. Update the core mod together with its addons, not on its own.
+2. **Check every changed mod** for Minecraft `1.21.1` / NeoForge in its file name. Updates can also add new dependencies; check the side of each new `.pw.toml` (see *Set sides* above).
+3. **Hold a mod back** if the new version breaks something: `packwiz pin <name>` makes `update --all` skip it, and `packwiz unpin <name>` releases it again. To roll back, restore the old `.pw.toml` with `jj restore --from main mods/<name>.pw.toml` and run `tools/refresh.sh`.
+4. **Fix what depends on item IDs:** KubeJS scripts in `kubejs/server_scripts/` and Almost Unified configs can break when a mod renames or removes items.
+5. **Test before releasing:** run `pack-serve` and install from `http://localhost:8080/pack.toml` (or build zips with `pack-build`), then start both the client and a server. Look for crashes, missing dependencies and side mismatches in the logs. A pre-release tag (`vX.Y.Z-beta.N`, see below) lets others test without moving `release`.
+6. **Mods packwiz can't update:** the bundled `Modern and Modular 1.21_custom.jar` has to be replaced by hand. SmallColonies (manual download, see above) needs a note in the release so players and the server owner swap the jar.
+7. Release as usual (below).
+
 ### Releasing
 ```sh
 tools/release.sh 0.58.0                 # sets pack.toml version, refreshes the index
