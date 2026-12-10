@@ -40,7 +40,7 @@
 | Byzantine Styles Pack for Minecolonies | both | [CurseForge](https://www.curseforge.com/projects/974855) | `Byzantine-1.21.1-51.1.jar` |
 | Cataclysm's Rise | both | [CurseForge](https://www.curseforge.com/projects/1553375) | `cataclysm_rise-1.1.3.jar` |
 | CBC Enchanced Shells [Create Big Cannons] | both | [CurseForge](https://www.curseforge.com/projects/1489732) | `CBCmoreshells-1.5.1.jar` |
-| CC: Tweaked | both | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | `cc-tweaked-1.21.1-forge-1.122.0.jar` |
+| CC: Tweaked | both | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | `cc-tweaked-1.21.1-forge-1.120.2.jar` |
 | Chipped | both | [CurseForge](https://www.curseforge.com/projects/456956) | `chipped-neoforge-1.21.1-4.0.2.jar` |
 | Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-4.8.0+1.21.1-neoforge.jar` |
 | Citadel (Unofficial Port) | both | [CurseForge](https://www.curseforge.com/projects/1415723) | `citadel-1.21.1-2.7.6.jar` |
