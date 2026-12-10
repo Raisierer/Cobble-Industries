@@ -41,6 +41,15 @@ After that, **the instance updates itself on every launch** to the newest stable
 
 The installer asks whether you want **Metal Upscaler** (DLSS/FSR/MetalFX upscaling). It's optional and off by default. If you want it, download the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) and put it into `mods/` the same way.
 
+### Prism Launcher with the CurseForge zip
+Use this if you'd rather not download blocked mods such as SmallColonies by hand.
+
+1. **Add Instance → Import**, then select `Cobble-Industries-<version>-curseforge.zip`.
+2. Prism warns that the pack *contains mods that are not available on Modrinth or CurseForge*. This is expected. Those are the Modrinth-only mods (and one bundled jar), which are packed into the zip because a CurseForge manifest can only reference CurseForge files. Tick **I trust this modpack** and continue.
+3. For mods that CurseForge doesn't allow to be downloaded automatically, Prism opens a list of download links. Open each link, download the file, and Prism picks it up from your Downloads folder.
+
+This instance doesn't update itself. For each new release, import the new zip as a new instance and copy your worlds (`saves/`) over.
+
 ### CurseForge app
 **Create Custom Profile → Import**, then select `Cobble-Industries-<version>-curseforge.zip`. CurseForge downloads every mod itself, including SmallColonies.
 

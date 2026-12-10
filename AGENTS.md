@@ -62,7 +62,10 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
   side of every mod you add.
 - **Optional mods** use an `[option]` table in the `.pw.toml` (e.g. `metal-upscaler`, `advanced-xray`).
 - **Manual downloads:** CurseForge blocks third-party download of some files. SmallColonies is
-  installed by hand for Prism and the server (see README). Mention it if you hit a similar mod.
+  installed by hand for Prism and the server (see README). Mention it if you hit a similar mod. If such a
+  mod is also on Modrinth, add it from Modrinth instead. Most of the ~20 Modrinth mods are there for this
+  reason, so don't switch them to CurseForge without checking. The CurseForge zip embeds them as jars
+  in `overrides/`, which is why Prism shows a "not available on Modrinth or CurseForge" warning on import.
 - **Preserved configs:** files matched by `mark-preserve.mjs` are installed once and never overwritten.
   Changing their defaults only reaches new installs. To force a change, drop the file from the
   patterns for one release, then tell the user.
