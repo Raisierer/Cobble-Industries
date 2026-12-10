@@ -2910,7 +2910,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/complete-cobblemon-collection.pw.toml"
-hash = "b5d1af68cec124184969b9263779a4d55c8f7da9ed72f0ddc556b18101c63e86"
+hash = "af45a21bb859a8ca833bdcb69f7be75aebcad3c78e5e992f07e194a70f8bdac6"
 metafile = true
 
 [[files]]
@@ -3168,7 +3168,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunksmith.pw.toml"
-hash = "f2399b0ec2a534e359d7d2a0a43def1e6347de7fe432e1b06b621b282e1609b4"
+hash = "23cc95bf80ff98f16bd9e1f9d31046f41a1f0f6e18e8944e14d523ee33bcc2fb"
 metafile = true
 
 [[files]]
@@ -3318,7 +3318,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "d3b46d63d6861f9e23a46475db79e7665779cfe99ab90de2756abfca5e325490"
+hash = "80e0ec263cbd651bf75a18732ee7b93d4290c1a5ef22584b2d74538b6d3121dd"
 metafile = true
 
 [[files]]
@@ -3483,7 +3483,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "df11e99922d21336ecfbb0c8ffb6ed942c2f73e32658b39afd1c4edf6b5d0ab3"
+hash = "c9db75c586dfb3a8031b35ac2862be0af2d86b4df28f3af216a85b82cfb48ac2"
 metafile = true
 
 [[files]]
@@ -3633,7 +3633,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "a37dc502c28a7749d3fe81265978c9085023195470260cbd635aff1b540d5b2a"
+hash = "18e5023860d9c0aeafd6c900ee074ec5fbba62a87db3d07e8a514632b498bf4f"
 metafile = true
 
 [[files]]
@@ -4228,12 +4228,12 @@ metafile = true
 
 [[files]]
 file = "mods/structurize.pw.toml"
-hash = "b73afd4e2292b43abc27ffdffdcb83cebbecbf42a9fcded31e653013151b37eb"
+hash = "c6ad34bdaea0616bc1ee3040b455e934233945accc9bba3c4ba28d5197376f0c"
 metafile = true
 
 [[files]]
 file = "mods/stylecolonies.pw.toml"
-hash = "f05d9cd3bdaa15f67324165cd33b3a7a37967127ee0ebb5afa3ac02049954952"
+hash = "f04f42b37c442cb9eaa46bb6f3577b6409c052cfb1b29d534b07aed88278fcbd"
 metafile = true
 
 [[files]]
@@ -4386,6 +4386,11 @@ hash = "53323ff07961f7a241a8fcf2172d3d5734c8cfb5a5811badd63d088b400c25b8"
 metafile = true
 
 [[files]]
+file = "resourcepacks/cobblesounds.pw.toml"
+hash = "27dc8961457147587c9afaccee02231182b1ed2c21a8fc28ad8cd0b86b2b42d0"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fusion-block-transitions.pw.toml"
 hash = "3d5152df2501abf43532d7d3428c07090082cbbe5893a0d174caceff5ee9f7a0"
 metafile = true
@@ -4417,5 +4422,5 @@ preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "8f8677c6304647ab640f6bf06b7748d1fc5d496b56ea661e31b4d6be899178ac"
+hash = "aac46be3bcf68c96a60f274e389be639af700d66ebf32d2b2b931c5287ddc9cd"
 metafile = true

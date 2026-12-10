@@ -43,7 +43,7 @@
 | CBC Enchanced Shells [Create Big Cannons] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cbc-enchanced-shells-create-big-cannons) | `CBCmoreshells-1.5.1.jar` |
 | CC: Tweaked | both | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | `cc-tweaked-1.21.1-forge-1.120.2.jar` |
 | Chipped | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chipped) | `chipped-neoforge-1.21.1-4.0.2.jar` |
-| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-4.8.0+1.21.1-neoforge.jar` |
+| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.0.0+1.21.1-neoforge.jar` |
 | Citadel (Unofficial Port) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/citadel-1-21-1-port) | `citadel-1.21.1-2.7.6.jar` |
 | Climbable Ropes for Create Aeronautics | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-climbable-ropes) | `climbable_ropes-2.2.3.jar` |
 | Cloth Config API (Fabric/Forge/NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | `cloth-config-15.0.140-neoforge.jar` |
@@ -79,7 +79,7 @@
 | Create Aeronautics: Compatibility | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-compatability) | `aeronauticscompat-1.1.3.jar` |
 | Create Aeronautics: Copycat Wing | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-copycat-wing) | `CreateAeronauticsCopycatWing-1.21.1-1.0.4.jar` |
 | Create Aeronautics: Delivery Required | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-delivery-required) | `createdeliveryrequired-1.0.2.jar` |
-| Create Aeronautics: Gadgets & Gizmos | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos) | `gadgets-and-gizmos-bundled-2.0-pre-release-4.jar` |
+| Create Aeronautics: Gadgets & Gizmos | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos) | `gadgets-and-gizmos-bundled-2.2.1.jar` |
 | Create Aeronautics: Portable Engine Liquid Fuel | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-portable-engine-liquid-fuel) | `portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar` |
 | Create Aeronautics: Throwable Rope Connector | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-throwable-rope-connector) | `create_aeronautics_throwable_rope_connector-0.5.1.jar` |
 | Create Big Cannons | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-big-cannons) | `createbigcannons-5.11.7+mc.1.21.1.jar` |
@@ -88,7 +88,7 @@
 | Create Horse Power | both | [Modrinth](https://modrinth.com/mod/9Qm19XSM) | `createhorsepower-1.21.1-1.1.0.jar` |
 | Create More: Parallel Pipes | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-more-parallel-pipes) | `cmparallelpipes-neoforge-2.0.2.jar` |
 | Create Nuclear | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/createnuclear) | `createnuclear-2.0.2-neoforge.jar` |
-| Create Propulsion: Simulated | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated) | `createpropulsion-1.1.5.jar` |
+| Create Propulsion: Simulated | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated) | `createpropulsion-2.1.jar` |
 | Create Railways Navigator | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator) | `createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar` |
 | Create Train Parts | both | [Modrinth](https://modrinth.com/mod/h0bu4oDk) | `create_train_parts-0.6.1-1.21.1-6.0.10-281.jar` |
 | Create Train Utilities (Create Train Doors) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-trainutilities) | `trainutilities-neoforge-3.1.0.jar` |
@@ -145,7 +145,7 @@
 | Epic Structures: Jungle Temples | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-structures-jungle-temples) | `Epic Jungle Temples v1.0.2.jar` |
 | Epic Structures: Witch Huts | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-structures-witch-huts) | `Epic Witch Huts v1.3.1.jar` |
 | Etched | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/etched) | `etched-5.1.0.jar` |
-| Euphoria Patches | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.10.5-r5.9.3-neoforge.jar` |
+| Euphoria Patches | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar` |
 | FDLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fdlib) | `fdlib-1.0.9-1.21.1.jar` |
 | FerriteCore ((Neo)Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | `ferritecore-7.0.3-neoforge.jar` |
 | ForgeEndertech | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/forgeendertech) | `ForgeEndertech-1.21.1-12.1.6.1-NeoForge-build.1501.jar` |
@@ -259,8 +259,8 @@
 | Stargate Mobs | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-mobs) | `stargatemobs-1.0.11K.jar` |
 | Steam 'n' Rails Neoforge | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/steam-n-rails-neoforge) | `railways-0.3.0-beta.2+neoforge-mc1.21.1.jar` |
 | Structurify - Structure Control | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurify) | `structurify-neoforge-2.0.43+mc1.21.1.jar` |
-| Structurize | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurize) | `structurize-1.0.832-1.21.1.jar` |
-| Stylecolonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stylecolonies) | `stylecolonies-1.15.66-1.21.1.jar` |
+| Structurize | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurize) | `structurize-1.0.840-1.21.1.jar` |
+| Stylecolonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stylecolonies) | `stylecolonies-1.15.68-1.21.1.jar` |
 | Supplementaries | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries-1.21.1-4.1.5-neoforge.jar` |
 | sword and kingdom schematic | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sword-and-kingdom-schematic) | `sword_and_kingdom_schematic-1.6.jar` |
 | Tectonic | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tectonic) | `tectonic-3.0.28-neoforge-21.1.jar` |

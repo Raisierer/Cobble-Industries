@@ -1,6 +1,7 @@
 name = "Complete Cobblemon Collection"
 filename = "CCC_1.8.4.zip"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/qoL4kNxC/versions/lnsJl8XN/CCC_1.8.4.zip"
