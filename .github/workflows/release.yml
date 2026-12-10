@@ -85,7 +85,11 @@ jobs:
       - name: Write release notes
         run: |
           TAG=${{ steps.v.outputs.tag }}
-          PREV=$(git describe --tags --abbrev=0 --match 'v[0-9]*' "$TAG^" 2>/dev/null || true)
+          # Stable releases compare against the previous stable tag (skipping pre-releases),
+          # so v0.59.0 lists everything since v0.58.x, not just since v0.59.0-beta.N.
+          # Pre-releases compare against the previous tag of any kind.
+          EXCLUDE=(); [ "${{ steps.v.outputs.prerelease }}" = false ] && EXCLUDE=(--exclude 'v*-*')
+          PREV=$(git describe --tags --abbrev=0 --match 'v[0-9]*' "${EXCLUDE[@]}" "$TAG^" 2>/dev/null || true)
           {
             echo "**Minecraft ${{ steps.v.outputs.minecraft }} · NeoForge ${{ steps.v.outputs.neoforge }}**"
             echo

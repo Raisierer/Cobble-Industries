@@ -146,7 +146,7 @@ git tag v0.58.0 main && git push origin v0.58.0
 Pushing a `vX.Y.Z` tag runs the **Release** workflow, which:
 1. checks that the tag matches `pack.toml` and that `index.toml` is up to date;
 2. builds the CurseForge zip (`packwiz curseforge export`) and the Prism zip (`prism/build-instance.sh`);
-3. creates the GitHub release with install notes, the server `.env` values and a mod changelog since the previous tag;
+3. creates the GitHub release with install notes, the server `.env` values and a mod changelog (stable releases: since the previous stable release, ignoring pre-releases; pre-releases: since the previous tag);
 4. moves the `release` branch to the tag. Prism instances and servers using `PACK_VERSION=release` then pick it up.
 
 Tags with a suffix, such as `v0.58.0-beta.1`, become **pre-releases**. They don't move `release`, and their Prism zip stays pinned to that tag, which makes them useful for testing.
