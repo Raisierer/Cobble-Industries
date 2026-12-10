@@ -102,6 +102,29 @@ BlueMap is a server-only mod, so players don't download it. The server-only **Bl
 
 Map configs (one per dimension) are in `server/data/config/bluemap/maps/`, rendered tiles in `server/data/bluemap/`. A full render of a large world takes a while and uses CPU; `/bluemap freeze <map>` pauses a map.
 
+### Backups
+The optional `backup` service ([itzg/mc-backup](https://github.com/itzg/docker-mc-backup)) backs up `server/data` with [restic](https://restic.net/) to any S3-compatible object store. Backups are incremental, deduplicated and encrypted. During each backup it turns off saving through RCON (`save-off`, `save-all`) and turns it back on afterwards.
+
+1. Fill in the backup block in `.env` (see `.env.example`). `RESTIC_PASSWORD` encrypts the backups: without it they can't be restored, so keep a copy somewhere other than the server.
+2. Initialize the repository once, then start the service:
+   ```sh
+   docker compose run --rm --entrypoint restic backup init
+   docker compose up -d
+   docker compose run --rm --entrypoint restic backup snapshots   # list backups
+   ```
+3. **Restore:**
+   ```sh
+   docker compose stop mc
+   docker compose run --rm -v "$PWD/restore:/restore" --entrypoint restic backup restore latest --target /restore
+   # copy restore/data/world (and anything else you need) back into data/, then: docker compose up -d
+   ```
+
+Jars, libraries, logs, heap dumps and BlueMap tiles are excluded, because they come back from the pack or can be regenerated.
+
+**Protecting the backups:** if the server is compromised, its S3 key can be used to delete the backups. Use a dedicated bucket and a key that can only reach that bucket. If your provider supports it, create the bucket with **object lock** (it usually can't be turned on later) and set a default retention, for example 30 days. Start with *governance* mode, then switch to *compliance* once a test restore has worked. Deletes then only create delete markers, and locked versions can't be removed until the retention ends. Add a lifecycle rule that expires *non-current* versions a few days after the retention period, otherwise pruned data is kept forever. Don't add an expiration rule for *current* objects: it would break the restic repository.
+
+**Importing a world on first start:** set `WORLD` on the `mc` service to the URL of a world `.zip`/`.tar.gz` (or a path mounted into the container). It's only used if `data/world` doesn't exist yet. See [World data](https://docker-minecraft-server.readthedocs.io/en/latest/misc/world-data/).
+
 ---
 
 ## Maintaining the pack
