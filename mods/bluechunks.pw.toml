@@ -1,0 +1,13 @@
+name = "BlueChunks"
+filename = "bluechunks-neoforge-1.21.1-1.2.0.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "379b1e94cf8720f02038deb0826cdaa1cecdbd6a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9038854
+project-id = 1279218

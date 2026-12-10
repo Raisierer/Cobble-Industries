@@ -3122,6 +3122,11 @@ hash = "643c88ee26ec68650091c395c5c4fbd33d534a9c493e3cc05da3c793cc7ab9db"
 metafile = true
 
 [[files]]
+file = "mods/bluechunks.pw.toml"
+hash = "a774bfb8616328c1d31d5848cfa528316cc68979def03a755d4017e3ab38a4b1"
+metafile = true
+
+[[files]]
 file = "mods/bluemap.pw.toml"
 hash = "f33a4720ef4f315b6d1f778039e9f7bdb8f5ef1b58a57d565c30fd1d8adee207"
 metafile = true
