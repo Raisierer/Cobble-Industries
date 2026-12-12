@@ -145,7 +145,7 @@
 | Epic Structures: Jungle Temples | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-structures-jungle-temples) | `Epic Jungle Temples v1.0.2.jar` |
 | Epic Structures: Witch Huts | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-structures-witch-huts) | `Epic Witch Huts v1.3.1.jar` |
 | Etched | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/etched) | `etched-5.1.0.jar` |
-| Euphoria Patches | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar` |
+| Euphoria Patches | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar` |
 | FDLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fdlib) | `fdlib-1.0.9-1.21.1.jar` |
 | FerriteCore ((Neo)Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | `ferritecore-7.0.3-neoforge.jar` |
 | ForgeEndertech | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/forgeendertech) | `ForgeEndertech-1.21.1-12.1.6.1-NeoForge-build.1501.jar` |
@@ -232,7 +232,7 @@
 | Prickle | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/prickle) | `prickle-neoforge-1.21.1-21.1.11.jar` |
 | Project Resonance for MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/project-resonance) | `projectresonance-1.21.1 v1.5.8.1.jar` |
 | Puzzles Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) | `puzzleslib-v21.1.66-mc1.21.1+neoforge.jar` |
-| Quark | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/quark) | `Quark-4.1-489.jar` |
+| Quark | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/quark) | `Quark-4.1-490.jar` |
 | Radical Cobblemon Trainers API | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/radical-cobblemon-trainers-api) | `rctapi-neoforge-1.21.1-0.16.2-beta.jar` |
 | Radical Cobblemon Trainers | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rctmod) | `rctmod-neoforge-1.21.1-0.19.2-beta.jar` |
 | Raids:Enhanced | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/raids-enhanced) | `raidsenhanced-1.0.2-1.21.1.jar` |
@@ -248,10 +248,10 @@
 | Somake Spells - Iron's Spells Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon) | `somakespells-1.1.0-1.21.1.jar` |
 | Sophisticated Backpacks Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) | `sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar` |
 | Sophisticated Backpacks Etched Integration \| Unofficial Port | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-etched-integration-1-21-1) | `sophisticatedbackpacksetchedintegration-2.0.0.jar` |
-| Sophisticated Backpacks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.26.2281.jar` |
+| Sophisticated Backpacks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.27.2292.jar` |
 | Sophisticated Core | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.49.2524.jar` |
 | Sophisticated Storage Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) | `sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar` |
-| Sophisticated Storage | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage-1.21.1-1.6.27.2261.jar` |
+| Sophisticated Storage | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage-1.21.1-1.6.28.2278.jar` |
 | Sound Physics Remastered | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` |
 | spark | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/spark) | `spark-1.10.124-neoforge.jar` |
 | Staaaaaaaaaaaack (Stxck) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/staaaaaaaaaaaack) | `staaaaaaaaaaaack-neoforge-1.21.1-1.8.jar` |
@@ -262,7 +262,7 @@
 | Structurify - Structure Control | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurify) | `structurify-neoforge-2.0.43+mc1.21.1.jar` |
 | Structurize | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurize) | `structurize-1.0.840-1.21.1.jar` |
 | Stylecolonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stylecolonies) | `stylecolonies-1.15.68-1.21.1.jar` |
-| Supplementaries | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries-1.21.1-4.1.5-neoforge.jar` |
+| Supplementaries | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries-1.21.1-4.1.6-neoforge.jar` |
 | sword and kingdom schematic | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sword-and-kingdom-schematic) | `sword_and_kingdom_schematic-1.6.jar` |
 | Tectonic | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tectonic) | `tectonic-3.0.28-neoforge-21.1.jar` |
 | TerraBlender (NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge) | `TerraBlender-neoforge-1.21.1-4.1.0.8.jar` |

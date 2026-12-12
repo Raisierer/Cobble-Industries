@@ -3638,7 +3638,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "18e5023860d9c0aeafd6c900ee074ec5fbba62a87db3d07e8a514632b498bf4f"
+hash = "6879158d831508003aa960f7eb386e320ca4ac87274f230a7839aef55ef85310"
 metafile = true
 
 [[files]]
@@ -4093,7 +4093,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "0660d69fb12a906793231ea44c259eb79deda2ae59c717edf9f4d219dea35d18"
+hash = "e4f5745a39f24ec1c240808f3d48b5cc785169d0e21b2e53957f878826379c37"
 metafile = true
 
 [[files]]
@@ -4188,7 +4188,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "e78234ca5c3d643257e467bd98c117fb393298637e62943ae1f2c62342edabd6"
+hash = "15ad2ded0f4396add5c0174129d8e6ce8660ceffda560b734a7bdd04ad102809"
 metafile = true
 
 [[files]]
@@ -4203,7 +4203,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "4ffd4d10feb21ef15ebb0929baaa5a56a34f0bfad2c4e2660dbd84a76f332d31"
+hash = "ae5639680eb173a9d319191a58fc858e77b5f73d1080b8d5bfe3df77074edbc0"
 metafile = true
 
 [[files]]
@@ -4248,7 +4248,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "2c45a57f59efd76e727abed01bd34aa2a30e54ec8a9bf195179d7f57846c63c5"
+hash = "f958c616e315e41cf82fc7a830a06603105bf64ec3f9b22164a804b93328e754"
 metafile = true
 
 [[files]]
