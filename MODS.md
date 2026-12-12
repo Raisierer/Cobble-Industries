@@ -43,7 +43,7 @@
 | CBC Enchanced Shells [Create Big Cannons] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cbc-enchanced-shells-create-big-cannons) | `CBCmoreshells-1.5.1.jar` |
 | CC: Tweaked | both | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | `cc-tweaked-1.21.1-forge-1.120.2.jar` |
 | Chipped | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chipped) | `chipped-neoforge-1.21.1-4.0.2.jar` |
-| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.0.0+1.21.1-neoforge.jar` |
+| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.1.1+1.21.1-neoforge.jar` |
 | Citadel (Unofficial Port) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/citadel-1-21-1-port) | `citadel-1.21.1-2.7.6.jar` |
 | Climbable Ropes for Create Aeronautics | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-climbable-ropes) | `climbable_ropes-2.2.3.jar` |
 | Cloth Config API (Fabric/Forge/NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | `cloth-config-15.0.140-neoforge.jar` |
@@ -207,7 +207,7 @@
 | MemGuard | both | [Modrinth](https://modrinth.com/mod/4pERD9rc) | `memguard-1.0.4.jar` |
 | Metal Upscaler *(optional)* | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) | `MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar` |
 | MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.3-standalone.jar` |
-| MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.5.0-neoforge-1.21.1.jar` |
+| MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.6.0-neoforge-1.21.1.jar` |
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
 | MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1445-1.21.1-snapshot.jar` |
 | MineColoniesXCreateMod | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecoloniesxcreatemod) | `thesettler_x_create-0.7.2.jar` |

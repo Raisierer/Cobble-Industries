@@ -3173,7 +3173,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunksmith.pw.toml"
-hash = "23cc95bf80ff98f16bd9e1f9d31046f41a1f0f6e18e8944e14d523ee33bcc2fb"
+hash = "a9e2d18932665df2432d0285b659993a336d31e29b8a0db1eef52190e538fa9e"
 metafile = true
 
 [[files]]
@@ -3958,7 +3958,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies-customraids.pw.toml"
-hash = "4ff1c6fccef14f502c3c23544178129132e341ace17be2dbf7ea7123ad9b513d"
+hash = "ee4afc34688bc7bc3a59d692b20db18b1fdb3f211aeebafc3f3915b392e8221c"
 metafile = true
 
 [[files]]

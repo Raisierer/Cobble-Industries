@@ -1,13 +1,13 @@
 name = "Chunksmith"
-filename = "chunksmith-5.0.0+1.21.1-neoforge.jar"
+filename = "chunksmith-5.1.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/B2kkvaOb/chunksmith-5.0.0%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/FQDFgd9r/chunksmith-5.1.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "fc3ca33be459226b00d72caecdda963e8aea78ad48952887f3f45277ff407328562cbd636a7f56d24259a9508a439e3cc536970923cf02c67d39c362275151bd"
+hash = "c0ace0df10ad801c6d004545be88dd03175d7d2f69950e7628ae21ef05dc57ad83c75af6871efe231ccac1e169f6c0436e1df03c7790471a9964e0b0eba41353"
 
 [update]
 [update.modrinth]
 mod-id = "4BeAEBIb"
-version = "B2kkvaOb"
+version = "FQDFgd9r"
