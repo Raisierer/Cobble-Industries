@@ -1560,7 +1560,7 @@ hash = "8e5f176faff5138bf977e0e7fbba1cd4a16cf84cda7d39cd14eb60513a3f3c8a"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "3de4511c1faa460c0cabcc0fc6fcf94fbce9fb5aa5e24e13a870ee6bd5dfdc99"
+hash = "6cc728be5a2efb2b690667c9edb24dd3de2d60dac01479efac35afdfc1893ccf"
 
 [[files]]
 file = "config/cobblemon_manufactory-server.toml"
@@ -2060,7 +2060,7 @@ hash = "e4f58ced20ccf200592141f4afcad54a0d33faa6b672a90e58781c1a8183a036"
 
 [[files]]
 file = "config/hostile_skies-common.toml"
-hash = "5bca121b35a83d8ef5a8ad8d9016ca806c73081b76d06baf40be8c2b75776aef"
+hash = "19bcb7d90ab4bbcd17743282df1ec6c22acc1d3755019eaf21dc10c07f3651c8"
 
 [[files]]
 file = "config/hourglass-client.toml"
@@ -2584,7 +2584,7 @@ preserve = true
 
 [[files]]
 file = "config/sgjourney-common.toml"
-hash = "0fff2b4409fe81fc9e47f3e617a1c0cb5ce94057641c06121d627f192d22048d"
+hash = "de31c07cc9c91754959d44bfce1a780454adb93aa5898d0451142c0637e211ce"
 
 [[files]]
 file = "config/simulated-client.toml"
@@ -2806,7 +2806,7 @@ preserve = true
 
 [[files]]
 file = "config/trmt.json"
-hash = "dc616de5844f627b0196f517f4ba92a9a4866a9c2d84a9ca97f4291aa90ac731"
+hash = "aa826d1da9548b6fb76ec073eb18e8ac1d200f0a21d37d2137e3a5a1622c5dc4"
 
 [[files]]
 file = "config/twilight_lootr-common.toml"

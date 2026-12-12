@@ -275,27 +275,27 @@
 			#The amount of energy cost of keeping the wormhole open each tick for interstellar connections
 			# Default: 50
 			# Range: 0 ~ 9223372036854775807
-			interstellar_connection_energy_draw = 20000
+			interstellar_connection_energy_draw = 100000
 			#The amount of energy cost of keeping the wormhole open each tick for interstellar connections after exceeding the maximum open time
 			# Default: 5000000
 			# Range: 0 ~ 9223372036854775807
-			interstellar_connection_bypass_energy_draw = 200000000
+			interstellar_connection_bypass_energy_draw = 10000000000
 			#The amount of energy required to establish a connection outside the galaxy
 			# Default: 100000000000
 			# Range: 0 ~ 9223372036854775807
-			intergalactic_connection_energy_cost = 100000000000
+			intergalactic_connection_energy_cost = 200000000000000
 			#The amount of energy cost of keeping the wormhole open each tick for intergalactic connections
 			# Default: 50000
 			# Range: 0 ~ 9223372036854775807
-			intergalactic_connection_energy_draw = 50000
+			intergalactic_connection_energy_draw = 100000000
 			#The amount of energy cost of keeping the wormhole open each tick for intergalactic connections after exceeding the maximum open time
 			# Default: 5000000000
 			# Range: 0 ~ 9223372036854775807
-			intergalactic_connection_bypass_energy_draw = 5000000000
+			intergalactic_connection_bypass_energy_draw = 10000000000000
 			#The maximum amount of energy the Stargate can hold
 			# Default: 1000000000000
 			# Range: 0 ~ 9223372036854775807
-			stargate_energy_capacity = 1000000000000
+			stargate_energy_capacity = 2000000000000000
 			#The maximum amount of energy the Stargate can receive at once
 			# Default: 100000000000000000
 			# Range: 0 ~ 9223372036854775807
