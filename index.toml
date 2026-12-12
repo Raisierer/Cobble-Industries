@@ -3252,6 +3252,16 @@ hash = "db46d1b0a582082a1df373323b2d951cc64c303551e8d26d67444ce68e3532d2"
 metafile = true
 
 [[files]]
+file = "mods/colorwheel-patcher.pw.toml"
+hash = "8af0feaaeea69a4d7d93cef40af7dbfd6d0ee3c30f1ff00cffdefb7a222cafc9"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "eb1f240f00dd9e77107cbe0b675b57563c476328d26383fa1d3a5dc6e28f41c1"
+metafile = true
+
+[[files]]
 file = "mods/construction-wands-revived.pw.toml"
 hash = "cee812e4fd2739fadae28e5d697c17b625da1ffcf943f4de7616f1cf596a31ff"
 metafile = true
@@ -3354,6 +3364,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeroworks.pw.toml"
 hash = "5ddab0e915885b59d2dc2dc1dc0b232c3e70ea9bbe30dc76c47b217808306607"
+metafile = true
+
+[[files]]
+file = "mods/create-better-fps.pw.toml"
+hash = "db4d52230a45ba2b629991e972c4ccc19ff45cf395d61c53b24137a12d32c843"
 metafile = true
 
 [[files]]
@@ -4153,7 +4168,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "e2b205abab41e803b4631c863c3f5c442321cd1db4285833d726937eb3a4b68e"
+hash = "f62b2dc58b80dea639fd3bcf52a415a13eeaaa841403a940704e3c56f35503bf"
 metafile = true
 
 [[files]]
