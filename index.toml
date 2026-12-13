@@ -3252,6 +3252,11 @@ hash = "db46d1b0a582082a1df373323b2d951cc64c303551e8d26d67444ce68e3532d2"
 metafile = true
 
 [[files]]
+file = "mods/cobbreeding.pw.toml"
+hash = "aa8f86c0deec2e5ff6a20360be15748c5281faaa0acf45f15044eff42f182ad9"
+metafile = true
+
+[[files]]
 file = "mods/colorwheel-patcher.pw.toml"
 hash = "8af0feaaeea69a4d7d93cef40af7dbfd6d0ee3c30f1ff00cffdefb7a222cafc9"
 metafile = true
@@ -3424,6 +3429,11 @@ metafile = true
 [[files]]
 file = "mods/create-electro-energetics.pw.toml"
 hash = "d36082d1f7e4b37fca35137e39bed198a9cf60e33817b0d2b82b37c503f19b78"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantable-machinery.pw.toml"
+hash = "c56e9d5e16752de3d7c4db6c1afb1a89d714e831b151c0ff2c8ae58e8756dd4b"
 metafile = true
 
 [[files]]
