@@ -65,7 +65,7 @@
 			#The energy that can be extracted from a single level of entropy
 			# Default: 100000000000
 			# Range: 1 ~ 9223372036854775807
-			zpm_energy_per_entropy_level = 100000000000
+			zpm_energy_per_entropy_level = 200000000000000
 			#Maximum amount of energy that can be transferred from the ZPM Plug in one tick
 			# Default: 1000000000
 			# Range: 1 ~ 9223372036854775807
@@ -81,11 +81,11 @@
 			#Capacity of the energy buffer inside the Universe DHD
 			# Default: 300000
 			# Range: 0 ~ 9223372036854775807
-			universe_dhd_energy_buffer_capacity = 300000
+			universe_dhd_energy_buffer_capacity = 3000000
 			#Maximum amount of energy that can be transferred to the Universe DHD in one tick
 			# Default: 100000
 			# Range: 0 ~ 9223372036854775807
-			universe_dhd_max_energy_receive = 100000
+			universe_dhd_max_energy_receive = 1000000
 			#Maximum amount of energy that can be transferred from the Universe DHD in one tick
 			# Default: 10000000
 			# Range: 0 ~ 9223372036854775807
@@ -97,11 +97,11 @@
 			#Capacity of the energy buffer inside the Milky Way DHD
 			# Default: 300000
 			# Range: 0 ~ 9223372036854775807
-			milky_way_dhd_energy_buffer_capacity = 300000
+			milky_way_dhd_energy_buffer_capacity = 3000000
 			#Maximum amount of energy that can be transferred to the Milky Way DHD in one tick
 			# Default: 100000
 			# Range: 0 ~ 9223372036854775807
-			milky_way_dhd_max_energy_receive = 100000
+			milky_way_dhd_max_energy_receive = 1000000
 			#Maximum amount of energy that can be transferred from the Milky Way DHD in one tick
 			# Default: 10000000
 			# Range: 0 ~ 9223372036854775807
@@ -113,11 +113,11 @@
 			#Capacity of the energy buffer inside the Pegasus DHD
 			# Default: 500000
 			# Range: 0 ~ 9223372036854775807
-			pegasus_dhd_energy_buffer_capacity = 500000
+			pegasus_dhd_energy_buffer_capacity = 5000000
 			#Maximum amount of energy that can be transferred to the Pegasus DHD in one tick
 			# Default: 150000
 			# Range: 0 ~ 9223372036854775807
-			pegasus_dhd_max_energy_receive = 150000
+			pegasus_dhd_max_energy_receive = 1500000
 			#Maximum amount of energy that can be transferred from the Pegasus DHD in one tick
 			# Default: 100000000
 			# Range: 0 ~ 9223372036854775807
@@ -129,11 +129,11 @@
 			#Capacity of the energy buffer inside the Classic DHD
 			# Default: 300000
 			# Range: 0 ~ 9223372036854775807
-			classic_dhd_energy_buffer_capacity = 300000
+			classic_dhd_energy_buffer_capacity = 3000000
 			#Maximum amount of energy that can be transferred to the DClassic HD in one tick
 			# Default: 100000
 			# Range: 0 ~ 9223372036854775807
-			classic_dhd_max_energy_receive = 100000
+			classic_dhd_max_energy_receive = 1000000
 			#Maximum amount of energy that can be transferred from the Classic DHD in one tick
 			# Default: 5000000
 			# Range: 0 ~ 9223372036854775807
@@ -145,11 +145,11 @@
 			#Capacity of the energy buffer inside the Andromeda DHD
 			# Default: 300000
 			# Range: 0 ~ 9223372036854775807
-			andromeda_dhd_energy_buffer_capacity = 300000
+			andromeda_dhd_energy_buffer_capacity = 3000000
 			#Maximum amount of energy that can be transferred to the Andromeda DHD in one tick
 			# Default: 100000
 			# Range: 0 ~ 9223372036854775807
-			andromeda_dhd_max_energy_receive = 100000
+			andromeda_dhd_max_energy_receive = 1000000
 			#Maximum amount of energy that can be transferred from the Andromeda DHD in one tick
 			# Default: 10000000
 			# Range: 0 ~ 9223372036854775807
@@ -163,7 +163,7 @@
 			#The default amount of energy the Interface will try to provide until it stops
 			# Default: 200000
 			# Range: 1 ~ 9223372036854775807
-			default_energy_target = 100000000
+			default_energy_target = 500000000
 			#The amount of energy a Basic Interface can hold
 			# Default: 500000
 			# Range: 1 ~ 9223372036854775807
@@ -694,11 +694,11 @@
 			#The amount of energy a Transfer Crystal can transfer per tick
 			# Default: 2500
 			# Range: 1 ~ 9223372036854775807
-			transfer_crystal_max_transfer = 2500
+			transfer_crystal_max_transfer = 5000000
 			#The amount of energy an Advanced Transfer Crystal can transfer per tick
 			# Default: 5000
 			# Range: 1 ~ 9223372036854775807
-			advanced_transfer_crystal_max_transfer = 5000
+			advanced_transfer_crystal_max_transfer = 10000000
 			#The memory capacity of the Memory Crystal
 			# Default: 10
 			# Range: 1 ~ 100
@@ -710,11 +710,11 @@
 			#The amount by which the Energy Crystal increases the Energy Target
 			# Default: 50000
 			# Range: 1 ~ 9223372036854775807
-			energy_crystal_energy_target_increase = 50000
+			energy_crystal_energy_target_increase = 100000000
 			#The amount by which the AdvancedEnergy Crystal increases the Energy Target
 			# Default: 100000
 			# Range: 1 ~ 9223372036854775807
-			advanced_energy_crystal_energy_target_increase = 100000
+			advanced_energy_crystal_energy_target_increase = 200000000
 
 		["Stargate Journey Common Config"."Cable Config".server]
 			#The maximum number of Cable Blocks in a single Cable Network
