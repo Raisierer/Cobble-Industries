@@ -4362,6 +4362,11 @@ hash = "74204e0623495f782b00da12bfa044a8c62f70f9fc3852a07b196f5a0d670362"
 metafile = true
 
 [[files]]
+file = "mods/titam-library.pw.toml"
+hash = "afddeef4bb73abc822c164360cb6c45d9e44157f3d43ac2adfd6650d895a9911"
+metafile = true
+
+[[files]]
 file = "mods/towntalk.pw.toml"
 hash = "a7074e8e499d34f5ce633dbd33f818e376dd1941ec5b1d97a33acd019df69b5a"
 metafile = true
