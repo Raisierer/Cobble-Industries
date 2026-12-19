@@ -1,0 +1,13 @@
+name = "MoreCobblemonTweaks"
+filename = "MoreCobblemonTweaks-neoforge-1.3.6.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "9babcba4c8a385652dae93734fcd08bb8537c9cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9262012
+project-id = 1082538

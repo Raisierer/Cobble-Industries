@@ -3722,6 +3722,11 @@ hash = "b56c23f6e7ebe77abc4c3ca7ce92d5ee785e9151a53d899e4c91cc74026cfd0c"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "48bebfeddb6f40706b00671a8759ce73a4078e7d644e0ee85d522674c9a396b1"
+metafile = true
+
+[[files]]
 file = "mods/gears-n-kinetics.pw.toml"
 hash = "ca9a6e860a062bf02cdc222775e8adaa2c0d9a38891464eeb55a12eecef69ce4"
 metafile = true
@@ -4017,6 +4022,11 @@ hash = "a9b5d9fb791c757bcc59b20d0cf3b1fc42f026feb7514c7ce59ee43726f3366d"
 metafile = true
 
 [[files]]
+file = "mods/morecobblemontweaks.pw.toml"
+hash = "788e4ec0002cef984684f14db8c5e6d00ee333389a94602b9ce309dcef2a58e4"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "057044d2179d9e10b616ef8fa4cc870ad350842fc5c325ce0b3766160852cd13"
 metafile = true
@@ -4064,6 +4074,11 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "a7fd33e3171967cf90314c3a1147769b051315b7db4f30e7c51304d0d3ef4dee"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "8c29843ea8daff8f4e2db30292a690de72ca5cfb52732e5bd0ea76a365923da0"
 metafile = true
 
 [[files]]
