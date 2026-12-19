@@ -1,13 +1,13 @@
 name = "BCLib: New Dawn"
-filename = "bclib-21.0.32.jar"
+filename = "bclib-21.0.35.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8c7c9c7489ae915152ab21c0cee609b5e5cc4fb4"
+hash = "80c9cd2365d85b65dc32a751a17a8e15cfe12795"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10097875
+file-id = 10307133
 project-id = 1422283

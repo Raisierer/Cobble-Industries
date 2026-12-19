@@ -1,13 +1,13 @@
 name = "WorldWeaver: New Dawn"
-filename = "worldweaver-21.0.35.jar"
+filename = "worldweaver-21.0.37.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ac944ae344588236924bc20d5c11aee48aee6b26"
+hash = "66d66327379a911099df1ba82ea00438cc221499"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10097870
+file-id = 10288674
 project-id = 1422284

@@ -1,13 +1,13 @@
 name = "Create Aeronautics x Curios API Compat"
-filename = "createaeronauticscurios-neoforge-1.21.1-2.3.jar"
+filename = "createaeronauticscurios-neoforge-1.21.1-2.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cb04ac36f4b542a072c860297dfe8b273228a41c"
+hash = "c551a785e4d2d7a905fec490660c291fa2d62517"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9076258
+file-id = 10353413
 project-id = 1532334

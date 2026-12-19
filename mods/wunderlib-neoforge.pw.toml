@@ -1,13 +1,13 @@
 name = "WunderLib: New Dawn"
-filename = "wunderlib-21.0.11.jar"
+filename = "wunderlib-21.0.12.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "58a8354e9ecb70a04b51f080ce3c2864a1cf3700"
+hash = "ad7ce5c8c3c413617376cdbaad3e1dbbb6024fad"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9172421
+file-id = 10241551
 project-id = 1422273

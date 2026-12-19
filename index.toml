@@ -3028,7 +3028,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "927b5b9a261de8473d23dd3668d412743264f8d22689154e72e22e631179abc4"
+hash = "20494d65f22122ea88f41fe89faf4a7efb4617e2086f100b1a754bb98a052eca"
 metafile = true
 
 [[files]]
@@ -3068,17 +3068,17 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "dd68e9cb57c25986803ae1e34419285742ac88f3d46486e2eff121c5cf3bb7c4"
+hash = "2ca26905c9cb7c1950c6bce130487d8300850e2ed84e166b01ea43a7e30ff871"
 metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "1b05fef3e281c8c9bdaa86a4e1b21ced7b363424df48c34a9494ec723c618d1f"
+hash = "70ba204a68829b442abdf1e97561e8512d6e6dba2fc916bdbdd9ac2b1845dba6"
 metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "31add6020e5415ea78957cf06a50b0d753d4d51fa30ced42b59a10d11061aa1d"
+hash = "4b4319aff22b7ce83f768981f1ed4b3a95114cc4eaa810c14d252026d933c043"
 metafile = true
 
 [[files]]
@@ -3098,12 +3098,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-neoforge.pw.toml"
-hash = "6792214c8e455cb4907d8a8336e079d86770e14c54ce1ed9b759bc702138b229"
+hash = "b65e0652d441f93543c8839b2d5fadbb80fc3318f59659cc002b5f416c7bd3af"
 metafile = true
 
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
-hash = "cf52e91aecaeaa87cab8a7f0768f568ebd12e22bb4ee095ab84ee9a15a4c4546"
+hash = "1294b952c2ab2b64a7b80b780d1b4b3ca2695b297770bdc1079088fc762915d5"
 metafile = true
 
 [[files]]
@@ -3183,7 +3183,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "22286fa216349c0767808903a0a38662857d2adee54950a18cbf26c167a06029"
+hash = "f39fac8997716cf0752cb4ef5a7fe1e77ba174729710b93f70ca88568d340a2e"
 metafile = true
 
 [[files]]
@@ -3233,7 +3233,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-tim-core.pw.toml"
-hash = "bd4c181f2baded689ecf156de380cf3592ede962ff7a36948fb554eceb010a42"
+hash = "f38684de60564fa25e26858c5c73a3024c1266453940c83eba01da02a11abd63"
 metafile = true
 
 [[files]]
@@ -3338,7 +3338,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "80e0ec263cbd651bf75a18732ee7b93d4290c1a5ef22584b2d74538b6d3121dd"
+hash = "91d17917935da0bbba17e1fc0a96ed4edc2fe352bb05cfe2a1d2e5636a7e5f7a"
 metafile = true
 
 [[files]]
@@ -3358,7 +3358,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-x-curios-api-compat.pw.toml"
-hash = "f48e510a46ac7eb43449bce349474e671b534e9a700ad4ccdf56ca21c5241fce"
+hash = "343be736c61bbad7b9b6b0c4d1f33110065133f8f2d095b3466c8a65b814c50a"
 metafile = true
 
 [[files]]
@@ -3588,7 +3588,7 @@ metafile = true
 
 [[files]]
 file = "mods/cupboard.pw.toml"
-hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
+hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
 metafile = true
 
 [[files]]
@@ -3683,7 +3683,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgeweave.pw.toml"
-hash = "4e9b83c562b4425786c14e8c7f929e29a193f3250aa6449b30ca3152111ec78b"
+hash = "da464ce01b775f3f80a812f7744b56c2b85de28b4d8e0f9ea0f30d8861b7ace0"
 metafile = true
 
 [[files]]
@@ -3718,7 +3718,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "22c06ea3e7a5b4d80be361997b57552fd45dba1bc0c51cff16efebd355935462"
+hash = "b56c23f6e7ebe77abc4c3ca7ce92d5ee785e9151a53d899e4c91cc74026cfd0c"
 metafile = true
 
 [[files]]
@@ -3823,7 +3823,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "8c586053dc2be56d21d52aa9c8c7b33bdf17b5e3f65216a6f18be258d06d7944"
+hash = "21edc7626adf477975c6d9736faf4ac36134afb6e2f235ea7bb3e5ccd1f52e92"
 metafile = true
 
 [[files]]
@@ -3913,7 +3913,7 @@ metafile = true
 
 [[files]]
 file = "mods/ldlib.pw.toml"
-hash = "dd9f7e6bf64d7e7dfba0709fd9927ac9478bdcd8da2e22eadc67a10f78b468b2"
+hash = "e49fc772e21f8bc29cc4bf85cca3952eba5187b76a2e4e3c30f937899ca21e87"
 metafile = true
 
 [[files]]
@@ -3943,7 +3943,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "ff152357ebb175e8e8c58ecda4f9814d398c5668f3311b0ad6a4afcb1dc26d13"
+hash = "9229126e7e357e54a522dd91ceae4ce3bd65c0b94ba31a59dc23bf1b083a9f71"
 metafile = true
 
 [[files]]
@@ -3978,7 +3978,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "ebcb911aebd407953a4929536cd74e3894dfd3acd4347c89b184780ec7a097c7"
+hash = "1af6778747a6a5cd3caa1e64af09d2060bc48a9e19cb1d35d4b7d804a8a17c58"
 metafile = true
 
 [[files]]
@@ -3993,7 +3993,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "e346488712778f2cb86d2174d51a9825bc451197ab1df01330e42c1873a50796"
+hash = "ebeb05e6201ec7f23f458bc972aeaa1d5e7f23652941fec579f984e6c7b571fe"
 metafile = true
 
 [[files]]
@@ -4178,7 +4178,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "f62b2dc58b80dea639fd3bcf52a415a13eeaaa841403a940704e3c56f35503bf"
+hash = "fa449c0937e159cfce284151b67ba007768e863062dedd3a0f0578c717f48a21"
 metafile = true
 
 [[files]]
@@ -4218,7 +4218,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
+hash = "593f7748f69ddbf6524314160b90a4df49e6cfb5125399912c11b7f30e6d4c70"
 metafile = true
 
 [[files]]
@@ -4228,7 +4228,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "ae5639680eb173a9d319191a58fc858e77b5f73d1080b8d5bfe3df77074edbc0"
+hash = "4c3b44d4fc12c22d5d2fc0dde8a4bc2b98e1d80aeec057d3df0168276c5a389d"
 metafile = true
 
 [[files]]
@@ -4273,7 +4273,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "f958c616e315e41cf82fc7a830a06603105bf64ec3f9b22164a804b93328e754"
+hash = "c0a715de2115e2f9e1b8f3ea86b68065b9b606bdc004eedffafa30356ddd51ea"
 metafile = true
 
 [[files]]
@@ -4343,7 +4343,7 @@ metafile = true
 
 [[files]]
 file = "mods/vs-hose-connectors.pw.toml"
-hash = "2d50825b19fcbdc1758757a7c47cec407a21c6ffb701fe7b27de199f166874a3"
+hash = "39543b11b670457208f5600f1354afbae63fc095bfd97ee72e7d175483e79e5a"
 metafile = true
 
 [[files]]
@@ -4368,12 +4368,12 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "9ccdc3ed8db1401dce9bff9a1e932689bb746f1833f465f85e7ea49fb08cba22"
+hash = "abdeea364703df0a5d0ec64a1a3447e6eaad9c54d9ecf0aff1e6d4bc75ed658b"
 metafile = true
 
 [[files]]
 file = "mods/wunderlib-neoforge.pw.toml"
-hash = "4ed8b7ea5960bc069dcb18e320bad31b01fa8e36f1d96216dc1dd92ea77fa3b1"
+hash = "4f86fa9fa19ae9e3f77615209852dc72256480c9c9f7bcab0993b56fa5b1a5b9"
 metafile = true
 
 [[files]]
