@@ -16,6 +16,7 @@ CLAUDE.md
 server/
 prism/
 tools/
+plans/
 
 # Build outputs (exported packs at the repo root)
 /*.zip

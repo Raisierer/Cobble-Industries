@@ -27,6 +27,7 @@ packwiz-installer) or a CurseForge zip. Servers run it with Docker (`itzg/minecr
 | `config/` | mod configs | yes |
 | `kubejs/` | KubeJS scripts (`server_scripts/`: recipe removals, uranium/thorium unification; `client_scripts/`: ponders) | yes |
 | `MODS.md` | generated mod list (name, side, source link, file). **Never edit by hand** | no |
+| `plans/` | design/implementation plans for larger initiatives (markdown) | no |
 | `tools/` | `refresh.sh`, `mark-preserve.mjs`, `mods-list.sh`, `release.sh`, `changelog.sh` | no |
 | `prism/build-instance.sh` | builds the Prism instance zip | no |
 | `server/docker-compose.yml` | server setup. `server/data/` and `server/.env` are gitignored runtime data | no |
