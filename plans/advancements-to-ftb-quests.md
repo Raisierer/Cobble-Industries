@@ -1,7 +1,20 @@
 # Plan: generate FTB Quests chapters from mod advancements
 
-Status: **phase 1 spike done** ([ftb-quests-spike.md](ftb-quests-spike.md)). Next: phase 2
-(generator MVP). Last updated 2026-12-20.
+Status: **phase 2 (generator MVP) done**. `tools/quests/adv-to-quests.mjs` generates 5 chapters
+with 210 quests (MineColonies ×3, Create, Cobblemon). Next: phase 3, the in-game pilot. Spike results:
+[ftb-quests-spike.md](ftb-quests-spike.md). Last updated 2026-12-20.
+
+MVP findings:
+- Supplementaries' "326 advancements" were recipe unlocks under `recipe/` (singular), now filtered.
+  Several mods attach to the vanilla tabs instead of having their own. Run `pack-quests --instance …
+  --list-roots` for the real tab sizes.
+- Create has 90 visible quests (19 hidden dropped) and a 36-deep chain, so its chapter is 54 units
+  wide. Review it in the pilot. It might be split with `stopAt`.
+- MineColonies has three tabs (main, production, military), and each one is its own chapter.
+- A tab can contain addon advancements (Create: railgrinding, railwaysnavigator, trainutilities;
+  MineColonies: colony4cc). They stay in the chapter of their parent's tab.
+- `.gitattributes` keeps git users on LF. jj ignores it, but the generator rewrites `gen_*` files
+  with LF anyway.
 
 ## Goal
 Give the pack a quest book without writing ~1,500 quests by hand. A generator script reads the

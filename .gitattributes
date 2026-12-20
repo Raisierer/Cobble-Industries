@@ -1,0 +1,3 @@
+# FTB Quests writes CRLF when it saves on Windows; keep the quest book LF in the repo so
+# in-game edits don't rewrite every line.
+config/ftbquests/** text eol=lf

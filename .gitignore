@@ -25,3 +25,6 @@ devenv.local.yaml
 *.hprof
 /oom.*
 /rctmod.*.dat
+
+# Stargate Mobs FTB Quests installer backups
+*.sgjourney_mobs_backup*

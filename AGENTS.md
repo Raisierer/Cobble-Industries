@@ -26,9 +26,10 @@ packwiz-installer) or a CurseForge zip. Servers run it with Docker (`itzg/minecr
 | `datapacks/zzz_cobble_industries_custom_datapack.zip` | pack-specific datapack (e.g. legendaries spawn on Northstar planets) | yes |
 | `config/` | mod configs | yes |
 | `kubejs/` | KubeJS scripts (`server_scripts/`: recipe removals, uranium/thorium unification; `client_scripts/`: ponders) | yes |
+| `config/ftbquests/quests/` | FTB Quests book. `chapters/gen_*.snbt` are **generated** (see *Quest book*), the rest is hand-written | yes |
 | `MODS.md` | generated mod list (name, side, source link, file). **Never edit by hand** | no |
 | `plans/` | design/implementation plans for larger initiatives (markdown) | no |
-| `tools/` | `refresh.sh`, `mark-preserve.mjs`, `mods-list.sh`, `release.sh`, `changelog.sh` | no |
+| `tools/` | `refresh.sh`, `mark-preserve.mjs`, `mods-list.sh`, `release.sh`, `changelog.sh`; `quests/` (quest generator, its config and overrides, the FTB Quests spike) | no |
 | `prism/build-instance.sh` | builds the Prism instance zip | no |
 | `server/docker-compose.yml` | server setup. `server/data/` and `server/.env` are gitignored runtime data | no |
 | `.github/workflows/release.yml` | tag-triggered release | no |
@@ -46,7 +47,8 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
 - `pack-build`: builds both zips into `build/`. `pack-cf` / `pack-prism` build them one at a time
 - `pack-changelog <from> [to]`: mod changelog between refs
 - `pack-serve`: serves the pack at `http://localhost:8080/pack.toml` for test installs
-- `devenv test`: `pack-check` plus `bash -n` on the shell scripts
+- `pack-quests --instance <minecraft dir>`: regenerates the `gen_*` quest chapters (see *Quest book*)
+- `devenv test`: `pack-check` plus `bash -n` on the shell scripts and `node --check` on the quest generator
 
 ## Rules for changes
 - **After every change to shipped files, run `tools/refresh.sh`. Never run plain `packwiz refresh`.**
@@ -74,6 +76,16 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
   to the player once installed.
 - **KubeJS:** recipe edits go in `kubejs/server_scripts/` (`ServerEvents.recipes`). Item IDs must match
   the installed mod versions.
+- **Quest book:** `config/ftbquests/quests/chapters/gen_*.snbt` are generated from mod advancements by
+  `tools/quests/adv-to-quests.mjs` (`pack-quests --instance <minecraft dir of an up-to-date instance>`).
+  Never edit them by hand or in-game without pulling the changes back: curation goes into
+  `tools/quests/quests.config.json` (which tabs become chapters, groups, XP) and
+  `tools/quests/overrides.json` (per advancement: `exclude`, `include` for hidden ones, `x`/`y`,
+  `shape`, `size`, `xp`, `desc`, `idAlias`). Quests moved in the in-game editor are kept with
+  `pack-quests --instance … --pull-positions`. The generator owns only its own IDs in
+  `lang/en_us.snbt` and `chapter_groups.snbt`, so hand-written chapters and keys survive. Read
+  `build/quests-report.md` after every run, and re-run after mod updates. FTB Quests IDs must start
+  with hex digit 0–7. The design and spike results are in `plans/advancements-to-ftb-quests.md`.
 - **Generated/runtime files** (JEI world data, spark tmp, `*.bak`, structurify backups,
   `config/almostunified/debug.json`) are listed in `.packwizignore` and must not be shipped. Add new junk
   patterns there.
