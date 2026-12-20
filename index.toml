@@ -1982,7 +1982,7 @@ hash = "3325202d7ee8b839150bd6abe2208df29453e618ec911e9e6719d366ec8691b4"
 
 [[files]]
 file = "config/flywheel-client.toml"
-hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
+hash = "1179d42fe4ceb4ae14988a272accda623fd5520532f38f39b1b883fec0e2be6c"
 preserve = true
 
 [[files]]
@@ -2882,16 +2882,6 @@ file = "config/wover/main.json"
 hash = "c8a4c2df777194783eba0a958665ef2a3337daac3304b2adaa34fef46cfee1a3"
 
 [[files]]
-file = "config/xray-client.toml"
-hash = "4b86460c56685b398ea00af978e413c9bc84c7c2026d5f48e926b099d2e15581"
-preserve = true
-
-[[files]]
-file = "config/xray/block_store.json"
-hash = "f79d8a879fc232c468b0fa864d69ed3dbfe499b85f1326292e3d7c6b3a1bceae"
-preserve = true
-
-[[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
@@ -2979,11 +2969,6 @@ metafile = true
 [[files]]
 file = "mods/advanced-chimneys.pw.toml"
 hash = "8be77f33dc0322fdf370a5fd302eff151dec36175469dadd57fc785d754256a9"
-metafile = true
-
-[[files]]
-file = "mods/advanced-xray.pw.toml"
-hash = "2b88526856b2bcefeaeeebbf2c773d2d13a0b7eff97ad28ae6774beb8c07b9de"
 metafile = true
 
 [[files]]
@@ -4414,6 +4399,11 @@ metafile = true
 [[files]]
 file = "mods/wits.pw.toml"
 hash = "47768fb5ae0d0df1dba7d0cce3dfe9b2143142b0e8eda2317ade440d3246944c"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "f2dfce29433a6b2a3349db5f4913f4077c74d2e7982c8c4ec51fac5ab09d21ad"
 metafile = true
 
 [[files]]

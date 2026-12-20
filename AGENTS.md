@@ -63,7 +63,7 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
 - **Sides:** client-only mods (shaders, minimap UI, sodium etc.) need `side = "client"`, and server-only
   mods (e.g. BlueMap) need `side = "server"`, so neither side installs files it can't use. Check the
   side of every mod you add.
-- **Optional mods** use an `[option]` table in the `.pw.toml` (e.g. `metal-upscaler`, `advanced-xray`).
+- **Optional mods** use an `[option]` table in the `.pw.toml` (e.g. `metal-upscaler`).
 - **Manual downloads:** CurseForge blocks third-party download of some files. SmallColonies is
   installed by hand for Prism and the server (see README). Mention it if you hit a similar mod. If such a
   mod is also on Modrinth, add it from Modrinth instead. Most of the ~20 Modrinth mods are there for this

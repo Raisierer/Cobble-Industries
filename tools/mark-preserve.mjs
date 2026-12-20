@@ -32,8 +32,6 @@ const PRESERVE = [
   /^config\/pingwheel\.json$/,
   /^config\/sodium-options\.json$/,
   /^config\/sound_physics_remastered\//,
-  /^config\/betterxray\.json$/,
-  /^config\/xray\//,
   // Iris per-shaderpack settings (shaderpacks/<pack>.txt)
   /^shaderpacks\/[^/]+\.txt$/,
 ];
