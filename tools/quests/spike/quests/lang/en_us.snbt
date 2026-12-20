@@ -1,0 +1,15 @@
+{
+	chapter.7166D31757E7751D.title: "Spike 2: Advancement Quests"
+	chapter_group.491861EE87CF2483.title: "Spike"
+	file.0000000000000001.title: "Cobble Industries"
+	quest.3F14AE675943DD60.quest_subtitle: "Auto-claim, no toast"
+	quest.3F14AE675943DD60.title: "{\"translate\":\"advancements.story.root.title\"}"
+	quest.436ED97D8064BB36.quest_desc: ["{\"translate\":\"advancement.create.root.desc\"}"]
+	quest.738A70EDCF591791.quest_desc: [
+		"Plain text line."
+		""
+		"{\"translate\":\"advancements.story.lava_bucket.description\"}"
+		"Mixed: {advancements.story.lava_bucket.title} inside a sentence."
+	]
+	quest.738A70EDCF591791.title: "Hot Stuff (literal English)"
+}

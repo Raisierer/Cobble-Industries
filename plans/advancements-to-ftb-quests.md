@@ -1,6 +1,7 @@
 # Plan: generate FTB Quests chapters from mod advancements
 
-Status: **draft, not started**. Last updated 2026-12-20.
+Status: **phase 1 spike done** ([ftb-quests-spike.md](ftb-quests-spike.md)). Next: phase 2
+(generator MVP). Last updated 2026-12-20.
 
 ## Goal
 Give the pack a quest book without writing ~1,500 quests by hand. A generator script reads the
@@ -91,12 +92,21 @@ instance is stale.
    - Quest: `shape` from `frame` (task → default, goal → `"rsquare"`, challenge → `"gear"`), `size`
      1.0 or 1.5 for goals/challenges, `dependencies: [parentQuestId]`, one advancement task, and
      rewards (see below).
-   - Icon: taken from `display.icon`.
-   - Text: title/description become `{advancement.create.cardboard}` translation-key references
-     where FTB Quests supports them (**verify**, see open questions). The fallback is to resolve
-     English text from the mod's lang file at generation time.
+   - Icon and title: **don't write them.** A quest without a title or icon takes both from its
+     advancement task, translated into the player's language (spike round 1).
+   - Description: one JSON text line `{"translate":"<desc key>"}`, because advancement descriptions
+     aren't shown automatically. If the advancement uses literal text, write it as plain text. A
+     whole string that starts with `{` but isn't JSON (`{key}`) shows `<Error>`. Confirmed in spike
+     round 2.
+   - Rewards: `auto: "no_toast"` on the XP rewards, so a passive completion doesn't add a third
+     toast.
    - Write `gen_<ns>_<tab>.snbt` with a deterministic SNBT serializer (sorted keys, tabs, the same
      style FTB Quests writes), so diffs stay small and re-saving in-game doesn't churn the file.
+     The target style is `tools/quests/spike/quests/`: FTB loads it without rewriting. Details:
+     single-key compounds inline (`[{ id: "…" }]`), `icon` without `count: 1`, `images: [ ]`,
+     doubles as `1.5d`, and LF line endings. FTB writes CRLF when it saves on Windows, so add a
+     `.gitattributes` rule (`config/ftbquests/** text eol=lf`) to keep in-game edits from churning
+     the diff.
    - Merge lang keys: drop keys belonging to IDs that used to be generated but no longer are, write the
      current ones, and keep every other key untouched.
    - Delete stale `gen_*.snbt` files.
@@ -109,7 +119,10 @@ FTB Quests stores progress by ID, so an ID must never change for the same advanc
 - chapter ID = `hex16(sha1("ci:chapter:" + rootAdvancementId))`
 - reward ID = `hex16(sha1("ci:reward:" + advancementId + ":" + n))`
 
-Rules: uppercase, never all zero, and the build fails on a collision.
+Rules: uppercase, never all zero, and the build fails on a collision. **The top bit must be cleared**
+(`& 0x7FFFFFFFFFFFFFFF`, so the first hex digit is 0–7). FTB Quests reads IDs as signed longs and
+silently replaces any ID ≥ `8000000000000000` with a random one at load, which breaks dependencies,
+groups and lang keys (spike round 1).
 
 If a mod renames an advancement, the generator would produce a new ID and lose that quest's progress.
 `overrides.json` can pin the old ID (`"idAlias": "oldns:old/path"`).
@@ -132,8 +145,9 @@ be dragged around in-game and the positions kept. Handwritten chapters are never
 - Item rewards and loot crates come later, by hand, through overrides.
 
 ### Pack-level settings
-- `data.snbt` uses `progression_mode: "flexible"`. Advancement tasks complete regardless of
-  dependency order, the same way advancements work.
+- `data.snbt` uses `progression_mode: "flexible"`. Even in this mode, a quest only completes
+  once its dependencies are complete. An earned child advancement waits as "0%" until its
+  parent's quest completes, then completes right away (spike round 2). That's acceptable.
 - Give the quest book on first join, or rely on the FTB Quests inventory button and keybind. To decide.
 - Keep vanilla advancement toasts for now. Disabling them would need another mod or config.
 
@@ -166,7 +180,10 @@ Consequences for this plan:
    client from the first launch, and a changed chapter shows up in review after a mod update (the
    generator report can diff the jar against the repo).
 3. **Lang pollution.** Don't commit the 8,900 foreign keys. Let the runtime merge add them and
-   accept the bloat. Check:
+   accept the bloat. **It isn't harmless:** the dump contains `file.0000000000000001.title: "All The
+   Mods 10"`, so the whole quest book is titled "All The Mods 10" (spike round 1). Our own title
+   doesn't survive: the installer resets it on every startup (spike round 2). **This is a blocker**,
+   see open question 8. Still worth checking:
    - That FTB Quests still parses the merged file.
    - That the mod's naive parser accepts our generated lang file (multiline lists, escaped quotes).
      If it fails, it only logs "Failed to install", but then the Stargate texts are missing.
@@ -288,10 +305,11 @@ removed or renamed advancements) → `tools/refresh.sh` → commit. Removed adva
 disappear. Renamed ones need an `idAlias` to keep progress.
 
 ## Open questions
-1. Does FTB Quests 2101 render `{key}` titles/descriptions as translatable? If not, should we resolve
-   English text at generation time and accept English-only?
-2. Does an advancement earned before the quest existed complete the quest retroactively, or only on
-   the next grant?
+1. ~~Does FTB Quests 2101 render `{key}` titles as translatable?~~ No, but titles and icons come from
+   the advancement automatically, and JSON `{"translate":"…"}` lines work for descriptions.
+2. ~~Does an advancement earned before the quest existed complete the quest?~~ Yes. With an open
+   dependency it waits until the dependency completes, then follows right away.
+   See [ftb-quests-spike.md](ftb-quests-spike.md).
 3. Which mods are in the first scope? Proposal: Industry, Colonies and Cobblemon groups first, with
    Exploration, Magic and Vanilla after the pilot.
 4. Should rewards be auto-claimed? Are XP amounts OK?
@@ -300,5 +318,7 @@ disappear. Renamed ones need an `idAlias` to keep progress.
    the advancement-based book the whole quest book?
 7. For the Noa3 Cobblemon chapters: replace the generated Cobblemon advancement chapter, or keep both?
    Do the rewards stay as they are, or get rebalanced?
-8. Stargate Mobs chapter: keep it as shipped by the mod (it can't be edited), or remove it by pinning
-   an older mod version? Is the lang-file bloat acceptable until upstream fixes it?
+8. **Stargate Mobs (blocker).** Its installer resets the book title to "All The Mods 10" on every
+   startup (spike round 2). **Decision (2026-12-20): accept it for now** and build the generator
+   anyway. Revisit before the quest book ships to players: pin a version from before the
+   installer, drop the mod, or get an upstream fix.

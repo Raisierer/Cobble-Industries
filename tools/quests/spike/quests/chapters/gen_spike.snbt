@@ -1,0 +1,118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_spike"
+	group: "491861EE87CF2483"
+	icon: {
+		id: "minecraft:knowledge_book"
+	}
+	id: "7166D31757E7751D"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "436ED97D8064BB36"
+			rewards: [{
+				id: "087F4CADBD9496DA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create:root"
+				criterion: ""
+				id: "328236A61FA6A5B8"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["436ED97D8064BB36"]
+			id: "1D07E8E81A14BEED"
+			rewards: [{
+				id: "2E9D0B5BC1E91A35"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create:andesite_alloy"
+				criterion: ""
+				id: "70AEC424C0D443FD"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3F14AE675943DD60"
+			rewards: [{
+				auto: "no_toast"
+				id: "1EDB05C6C202ABD6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecraft:story/root"
+				criterion: ""
+				id: "6D65874B9133B411"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "5171F240F7CFFAD0"
+			rewards: [{
+				id: "136CAAD8AC5D5CBB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecraft:story/enter_the_end"
+				criterion: ""
+				id: "54E13E424A2FD0B7"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5171F240F7CFFAD0"]
+			id: "738A70EDCF591791"
+			rewards: [{
+				id: "004C92AF9112486E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecraft:story/lava_bucket"
+				criterion: ""
+				id: "4A2FCB9468AF0B93"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "1F2DE06832FA572F"
+			rewards: [{
+				id: "38983684B46FE2A3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/root"
+				criterion: ""
+				id: "58552BDD551FB1D6"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+	]
+}
