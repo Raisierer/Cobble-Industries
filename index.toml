@@ -2021,6 +2021,90 @@ hash = "79f89ecd4e675232662b495ccc4331c207b6489ad3c14fc1452f10b29bb3e482"
 preserve = true
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "cad0dd4718d6abd6679310ed46615c174d152ea752407825090d23a099098bc1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_ae2.snbt"
+hash = "c3bc60621c731465e0c0fd9decd36b0fb91cb682bd71263dda48bd5d2aa71207"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_cobblemon.snbt"
+hash = "586acc81aac875a4afe7ee289b7222ffdbe6a10168f44b93ebdaaa8346b2d664"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_create.snbt"
+hash = "e568af0016057ca4a324d75222f01a096610b06b22387229c8204353e41381d9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_create_addons.snbt"
+hash = "1a261861fb555e082c7db42fcdb84d9436a27dfa7e5d1e8060b36bde9a36a7a3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_create_enchantment_industry.snbt"
+hash = "c243b0ca13c5bf438f05563328ac07bb687e24b3241edace1949daf0ff3044d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_createnuclear.snbt"
+hash = "b6c8e1e850347129f4af6c8c9dfc8bd42ad18e4ec54c991ad8559b4c95dca997"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_createthrusters.snbt"
+hash = "461c2dd920ad1ba6f015946911129a2fbf7efe3b8a5ae292487cf6c567173490"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_gyms.snbt"
+hash = "ec104cbc437d9c33bb184b38a8bf559aab9a8985cf8a34b74af5e9f0812129fc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_legendaries.snbt"
+hash = "20db3bb7f54b64d68bfa582668e3d4d3f9fa8dcdc84697f81f275549fa49f84c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_mega_showdown.snbt"
+hash = "4a1a16547dc4a52198871f26530341bb2c055c3f26418f9f000908f48f822cbc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_minecolonies.snbt"
+hash = "786166c800add0b58a88294972ac7b1323f77d9a9f0d53dfab9892e447221e69"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_minecolonies_military.snbt"
+hash = "deceb66d7aa6ffe4e21ecd4747e0fc4d6dbfc674752dbbfa6e5e9d0798345720"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_minecolonies_production.snbt"
+hash = "0e25a8f316ce383af812e0196111a286ca05a5236af3bb6410dd5cf792063f1e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_powergrid.snbt"
+hash = "df080d7b0bc201275a47f16e236b1eb4e4bd98a3e38a85a6ceb454d929ee4a3e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_rctmod_borrius.snbt"
+hash = "c176329f7fb2ee21bfd5adb77b283397b9015d4b42e47595501e627aae302935"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_rctmod_kanto.snbt"
+hash = "f2e1a2ef1aa6cbd3370caf8d82a3e219d0f60fcf1622ddd9a647cb54eb735aec"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_rctmod_sinnoh.snbt"
+hash = "dc79ea9c437a9ca66d4401370c89c1118819eccc0eea09159a99748f3e7bfb72"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gen_ships.snbt"
+hash = "4bbc6ddf7aa3f41edc349e0b5a569f4262da843350f47944e9a45e5057982d33"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "9e9018497da6ebc773deb2d8b65643da0da6a37f9abaee5c7a990228104fa4a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "16123554af38d01f4b47d69f8ea7e39d738d1639bdeb406c9f61d00ea687e178"
+
+[[files]]
 file = "config/ftbteams-server.snbt"
 hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
 
@@ -3529,6 +3613,11 @@ metafile = true
 [[files]]
 file = "mods/create-security-program.pw.toml"
 hash = "5cfadf48dc2de2eed72170c3e5744adbd6d9c048a9d6aeb9b0ace028a2c14a3d"
+metafile = true
+
+[[files]]
+file = "mods/create-tfmg-fe-energy-compability.pw.toml"
+hash = "6db5fc92fa0236091c755edbedb8ba397475e31f2a76f62f5c2ba97c781071ca"
 metafile = true
 
 [[files]]

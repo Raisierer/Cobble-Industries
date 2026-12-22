@@ -1,0 +1,321 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_gyms"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "cobblemon:normal_gem"
+	}
+	id: "46FF0514DCB8FFF1"
+	images: [ ]
+	order_index: 112
+	quest_links: [ ]
+	quests: [
+		{
+			id: "25FF51D843F45461"
+			rewards: [{
+				auto: "no_toast"
+				id: "2E4DD3864056D2EF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:normal_gym"
+				criterion: ""
+				id: "20B7472E03302133"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "707511A239EA7459"
+			rewards: [{
+				auto: "no_toast"
+				id: "669BFFFAB9DEBBC6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:bug_gym"
+				criterion: ""
+				id: "27E1231F90886A37"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "6B30E5CFB03AEC39"
+			rewards: [{
+				auto: "no_toast"
+				id: "3A338D8687B53E66"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:grass_gym"
+				criterion: ""
+				id: "202E45618EB9F32B"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "345701DF6B43A8D4"
+			rewards: [{
+				auto: "no_toast"
+				id: "18473405D6169768"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:water_gym"
+				criterion: ""
+				id: "5B28ED19B6BF51C0"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "601972A0548E26F7"
+			rewards: [{
+				auto: "no_toast"
+				id: "7613D0981FED2329"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:fire_gym"
+				criterion: ""
+				id: "2442005A3DCF2BEB"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "535C604FEDE73E33"
+			rewards: [{
+				auto: "no_toast"
+				id: "48A4B258471F34B8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:electric_gym"
+				criterion: ""
+				id: "0AE62A77142839EE"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "40AF6AD84DBA6C98"
+			rewards: [{
+				auto: "no_toast"
+				id: "761CC4122C85716B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:rock_gym"
+				criterion: ""
+				id: "08BB2E0EE0AA858C"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "2231B8D1D749AC50"
+			rewards: [{
+				auto: "no_toast"
+				id: "011AE37C9314AA37"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:ground_gym"
+				criterion: ""
+				id: "2E461DD17F746AA2"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "43812155F643E5AF"
+			rewards: [{
+				auto: "no_toast"
+				id: "01400D5BF9D52266"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:flying_gym"
+				criterion: ""
+				id: "4865E0CBFF248852"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "1DFE01ED83546294"
+			rewards: [{
+				auto: "no_toast"
+				id: "519131F76993D557"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:fighting_gym"
+				criterion: ""
+				id: "07FC0F15C1CC378B"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "0FD9628CBF0E3E46"
+			rewards: [{
+				auto: "no_toast"
+				id: "1E36F8B20316E439"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:poison_gym"
+				criterion: ""
+				id: "50DBCADF6394785D"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			id: "19B87070E0C57EE1"
+			rewards: [{
+				auto: "no_toast"
+				id: "52155A3A3E30796A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:ice_gym"
+				criterion: ""
+				id: "6B576CAF686EFAB8"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			id: "614D46F708CEB26D"
+			rewards: [{
+				auto: "no_toast"
+				id: "3A240EA8CBFE13D6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:psychic_gym"
+				criterion: ""
+				id: "6C1420DC7AB5CE72"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "74565A558402C251"
+			rewards: [{
+				auto: "no_toast"
+				id: "0755DE6BE4A76A72"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:ghost_gym"
+				criterion: ""
+				id: "4AEEE733C64F7B99"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			id: "07ED7EE5A80D73D6"
+			rewards: [{
+				auto: "no_toast"
+				id: "218B65E4CE6CE50F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:steel_gym"
+				criterion: ""
+				id: "03A7ADDB9D355B08"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "0F8BBF81658F1224"
+			rewards: [{
+				auto: "no_toast"
+				id: "4A13643543A0D06E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:fairy_gym"
+				criterion: ""
+				id: "679979B18E6F9646"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			id: "69536FC7B6618728"
+			rewards: [{
+				auto: "no_toast"
+				id: "60044BB931B362D1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:dark_gym"
+				criterion: ""
+				id: "1A3A3F525DE16A81"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "3D1FDC7F6754A117"
+			rewards: [{
+				auto: "no_toast"
+				id: "32BA308FBE8AD3B1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrated_cobblemon:dragon_gym"
+				criterion: ""
+				id: "7F650370744CBB58"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+	]
+}

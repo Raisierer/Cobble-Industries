@@ -1,0 +1,912 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_rctmod_sinnoh"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "342E3FE27841679D"
+	images: [ ]
+	order_index: 114
+	quest_links: [ ]
+	quests: [
+		{
+			id: "64A004BE5843EB44"
+			rewards: [{
+				auto: "no_toast"
+				id: "765EDD53AAA895CE"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_roark_1"
+				criterion: ""
+				id: "7E3A90EB76337EEB"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64A004BE5843EB44"]
+			id: "74195518D4278D6A"
+			rewards: [{
+				auto: "no_toast"
+				id: "4D98C8591C8D9026"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_commander_mars_1"
+				criterion: ""
+				id: "0BC980F8000A9496"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["74195518D4278D6A"]
+			id: "1AE6BA74968D7B45"
+			rewards: [{
+				auto: "no_toast"
+				id: "5297C70B756168FB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_commander_jupiter_1"
+				criterion: ""
+				id: "42887E7A4F04557A"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1AE6BA74968D7B45"]
+			id: "669EEB1AC247EFF5"
+			rewards: [{
+				auto: "no_toast"
+				id: "2B01B71F6C8322E8"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_gardenia_1"
+				criterion: ""
+				id: "269922BF0D90EA24"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["669EEB1AC247EFF5"]
+			id: "113875557BD6F305"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4E6350C04F8197BB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_gardenia_2"
+				criterion: ""
+				id: "37936B148E275E3B"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["669EEB1AC247EFF5"]
+			id: "7764A2035B220529"
+			rewards: [{
+				auto: "no_toast"
+				id: "22F1CDE4CB2028EC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_pokemon_trainer_cedric_1"
+				criterion: ""
+				id: "0B8F8CA0C91C2A31"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7764A2035B220529"]
+			id: "725112578ACDDD58"
+			rewards: [{
+				auto: "no_toast"
+				id: "455B2E2E473A758B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_maylene_1"
+				criterion: ""
+				id: "48DE37D3C76B3B0A"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["725112578ACDDD58"]
+			id: "1AD2D28974F15521"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "53B162A042CFB4D2"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_maylene_2"
+				criterion: ""
+				id: "334A5796A6A8A67A"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["725112578ACDDD58"]
+			id: "3CB6034E77BA9B9A"
+			rewards: [{
+				auto: "no_toast"
+				id: "13F443531B638351"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_wake_1"
+				criterion: ""
+				id: "305067F41845C2E0"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3CB6034E77BA9B9A"]
+			id: "163202D11AF85314"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "176DDA09E77E3AE4"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_wake_2"
+				criterion: ""
+				id: "6D444B327BADC6BC"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CB6034E77BA9B9A"]
+			id: "6A48CCD827C5011F"
+			rewards: [{
+				auto: "no_toast"
+				id: "495917DBEAAFD645"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_pokemon_trainer_cedric_2"
+				criterion: ""
+				id: "7FAB40F556EE550E"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6A48CCD827C5011F"]
+			id: "335D36B2A7E2334C"
+			rewards: [{
+				auto: "no_toast"
+				id: "14FD7DFD915FD9AA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_fantina_1"
+				criterion: ""
+				id: "7906AD4258460D32"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["335D36B2A7E2334C"]
+			id: "04153BE9885E6FE0"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1012A1DC6B18BA64"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_fantina_2"
+				criterion: ""
+				id: "062468B6CC5139B0"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["335D36B2A7E2334C"]
+			id: "35C70EB1795297A1"
+			rewards: [{
+				auto: "no_toast"
+				id: "1CF458F0591788D7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_pokemon_trainer_cedric_3"
+				criterion: ""
+				id: "0F4B9929AFE0299B"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["35C70EB1795297A1"]
+			id: "0122BA96BB5B6F83"
+			rewards: [{
+				auto: "no_toast"
+				id: "7933506A523E8CAB"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_byron_1"
+				criterion: ""
+				id: "7C82CA5AF9444DB1"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0122BA96BB5B6F83"]
+			id: "040C00DEEE351466"
+			rewards: [{
+				auto: "no_toast"
+				id: "44A79DB958E0278F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_commander_saturn_1"
+				criterion: ""
+				id: "3AAD5E2CF31B882B"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["040C00DEEE351466"]
+			id: "1473C8A7549BCBFD"
+			rewards: [{
+				auto: "no_toast"
+				id: "7705A0F143F2C072"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_commander_mars_2"
+				criterion: ""
+				id: "29E3D05C5A3A3C4A"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1473C8A7549BCBFD"]
+			id: "0BF21AFFFF104A1C"
+			rewards: [{
+				auto: "no_toast"
+				id: "0A5394ACB040C02E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_candice_1"
+				criterion: ""
+				id: "56D1ADED191DD01F"
+				type: "advancement"
+			}]
+			x: 19.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0BF21AFFFF104A1C"]
+			id: "0825B6D50D3E4E14"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "101EC29FAFF66BE8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_candice_2"
+				criterion: ""
+				id: "74C3A1328EA34240"
+				type: "advancement"
+			}]
+			x: 21.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0BF21AFFFF104A1C"]
+			id: "208F53C2D584BD28"
+			rewards: [{
+				auto: "no_toast"
+				id: "7BCDB5D093825BB6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_team_galactic_boss_cyrus_1"
+				criterion: ""
+				id: "0A1468765E62B55F"
+				type: "advancement"
+			}]
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["208F53C2D584BD28"]
+			id: "11490327903E7BA2"
+			rewards: [{
+				auto: "no_toast"
+				id: "3C295597E6388247"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_commander_saturn_2"
+				criterion: ""
+				id: "31466464CC67F11C"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["11490327903E7BA2"]
+			id: "73FF1E13E939CAEA"
+			rewards: [{
+				auto: "no_toast"
+				id: "2AD6E591BDFFF455"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_commander_mars_jupiter"
+				criterion: ""
+				id: "3A0A01CB3EF907E4"
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["73FF1E13E939CAEA"]
+			id: "3E40DAB51EF05286"
+			rewards: [{
+				auto: "no_toast"
+				id: "7ACEB23D4EC5FD28"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_team_galactic_boss_cyrus_2"
+				criterion: ""
+				id: "0E06675282209E41"
+				type: "advancement"
+			}]
+			x: 25.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3E40DAB51EF05286"]
+			id: "071B8FAF82184BA4"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "05CD526BED2E95E0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_team_galactic"
+				criterion: ""
+				id: "792DE322A6A70B68"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3E40DAB51EF05286"]
+			id: "6A758D77685F2289"
+			rewards: [{
+				auto: "no_toast"
+				id: "515CD82075D3C270"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_volkner_1"
+				criterion: ""
+				id: "2AE1E159D9D29D77"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A758D77685F2289"]
+			id: "5F697EDEDCB4BFEA"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "25805A328DDFAEAF"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_volkner_2"
+				criterion: ""
+				id: "36729869275358FC"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6A758D77685F2289"]
+			id: "5039723AD4D3835D"
+			rewards: [{
+				auto: "no_toast"
+				id: "15DBAC8C8AB9166E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_pokemon_trainer_cedric_4"
+				criterion: ""
+				id: "3F4A42081787ADB4"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5039723AD4D3835D"]
+			id: "17A7DD42FE9B38B5"
+			rewards: [{
+				auto: "no_toast"
+				id: "7FFC591BEC683224"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_aaron_1"
+				criterion: ""
+				id: "730C1F99637C1A8D"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["17A7DD42FE9B38B5"]
+			id: "2905EE870199BA29"
+			rewards: [{
+				auto: "no_toast"
+				id: "72BD8BEB6C5746F2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_bertha_1"
+				criterion: ""
+				id: "1E56FA2D24D22780"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2905EE870199BA29"]
+			id: "0F24533D8211BBD6"
+			rewards: [{
+				auto: "no_toast"
+				id: "496ECDD2D9271053"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_flint_1"
+				criterion: ""
+				id: "5BCE3C324076B32C"
+				type: "advancement"
+			}]
+			x: 33.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0F24533D8211BBD6"]
+			id: "7A65F27A082430B4"
+			rewards: [{
+				auto: "no_toast"
+				id: "34800F936E9050B7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_lucian_1"
+				criterion: ""
+				id: "58B8E210FD30A446"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A65F27A082430B4"]
+			id: "741664B0B978E2CA"
+			rewards: [{
+				auto: "no_toast"
+				id: "08EBA3D95D5C1922"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_champion_cynthia_1"
+				criterion: ""
+				id: "57D3C4CB04DC1DD0"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["741664B0B978E2CA"]
+			id: "2B70305DF2BC97AA"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "41A7BADEFB2D9186"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_aaron_2"
+				criterion: ""
+				id: "70EDA5F5AD69F5CB"
+				type: "advancement"
+			}]
+			x: 37.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2B70305DF2BC97AA"]
+			id: "344B70B8164B23B0"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "6533420222F225FC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_bertha_2"
+				criterion: ""
+				id: "240F909B939EB0C0"
+				type: "advancement"
+			}]
+			x: 39.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["344B70B8164B23B0"]
+			id: "0EA482616EDFDB6B"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "46286E8D0381E663"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_flint_2"
+				criterion: ""
+				id: "66513FCBE8C9563B"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0EA482616EDFDB6B"]
+			id: "707F78A61741CD50"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "0D24B2C788C627F7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_lucian_2"
+				criterion: ""
+				id: "47FE84E8049924F2"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["707F78A61741CD50"]
+			id: "2E54AC23556E24E9"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "6150A0D4A98D38B6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_champion_cynthia_2"
+				criterion: ""
+				id: "3982C1ACC277B8A3"
+				type: "advancement"
+			}]
+			x: 43.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2E54AC23556E24E9"]
+			id: "06DCC6DEE1CD6211"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "5080A636A67D8D86"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_aaron_3"
+				criterion: ""
+				id: "6B732FD2BC29697A"
+				type: "advancement"
+			}]
+			x: 45.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06DCC6DEE1CD6211"]
+			id: "37A84A66A72A063B"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "62E50B7C1CFD1540"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_bertha_3"
+				criterion: ""
+				id: "013D05E880FC62E8"
+				type: "advancement"
+			}]
+			x: 46.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["37A84A66A72A063B"]
+			id: "4391460D17F745CA"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4A76D36AF30C7D47"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_flint_3"
+				criterion: ""
+				id: "19C056FF24EEFCBA"
+				type: "advancement"
+			}]
+			x: 48.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4391460D17F745CA"]
+			id: "2422412B5C03CC0D"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "6D1CD6106DAA3639"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_lucian_3"
+				criterion: ""
+				id: "7F210C0796DA6550"
+				type: "advancement"
+			}]
+			x: 49.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2422412B5C03CC0D"]
+			id: "3EE08CB7F2209415"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1CBD9DE74E864B35"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_elite_four"
+				criterion: ""
+				id: "2AD3958A1923324D"
+				type: "advancement"
+			}]
+			x: 51.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2422412B5C03CC0D"]
+			id: "5CB57DA85C22D63E"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1CAC27C67574D176"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_champion_cynthia_3"
+				criterion: ""
+				id: "362B8A77510EDA0F"
+				type: "advancement"
+			}]
+			x: 51.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0122BA96BB5B6F83"]
+			id: "5E4CF915D83949FB"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "6F8C7311309593F2"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_byron_2"
+				criterion: ""
+				id: "07EAF9578F91CCBC"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64A004BE5843EB44"]
+			id: "040DA190FBFA01E8"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "2A9913F7F1B2A75A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_gym_leader_roark_2"
+				criterion: ""
+				id: "752EECE88DE15579"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+	]
+}

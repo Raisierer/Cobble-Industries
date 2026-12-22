@@ -1,0 +1,564 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_create_addons"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "create_connected:parallel_gearbox"
+	}
+	id: "4A59E7689CA5CCB2"
+	images: [ ]
+	order_index: 104
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3EC296460638B470"
+			rewards: [{
+				auto: "no_toast"
+				id: "19448D88F8459D68"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:root"
+				criterion: ""
+				id: "27041745D35E470E"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3EC296460638B470"]
+			id: "2371E570F076E538"
+			rewards: [{
+				auto: "no_toast"
+				id: "11D923C6BB33EFD4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:brass_gearbox"
+				criterion: ""
+				id: "2B199F796E44AB39"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3EC296460638B470"]
+			id: "5B0F8FA4F17968AE"
+			rewards: [{
+				auto: "no_toast"
+				id: "5B619D085F49310E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:control_chip"
+				criterion: ""
+				id: "47E276A0DDA54D93"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5B0F8FA4F17968AE"]
+			id: "7F154DD77B22CD1A"
+			rewards: [{
+				auto: "no_toast"
+				id: "5C5C0F07D38989A6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:sequenced_pulse_generator"
+				criterion: ""
+				id: "51738493CD011C64"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7F154DD77B22CD1A"]
+			id: "3532485B6569CD27"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "5C2474F10DE05B2C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_connected:pulse_generator_infinite_loop"
+				criterion: ""
+				id: "0F99C2D0AA8CB6F2"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3EC296460638B470"]
+			id: "460D6A10863EB456"
+			rewards: [{
+				auto: "no_toast"
+				id: "5F2BD196E150F560"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:kinetic_battery"
+				criterion: ""
+				id: "11B749F0137A2950"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3EC296460638B470"]
+			id: "790F2249D77E2AD0"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "587E914241B87C7B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_connected:overpowered_brake_0"
+				criterion: ""
+				id: "7B21181D64C39F77"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3EC296460638B470"]
+			id: "1CCE9366AC4907AF"
+			rewards: [{
+				auto: "no_toast"
+				id: "0D4F7CF0DF0FA1C5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:shear_pin"
+				criterion: ""
+				id: "069C156908ABA53D"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1CCE9366AC4907AF"]
+			id: "78A3150AB114C8FC"
+			rewards: [{
+				auto: "no_toast"
+				id: "3F893459FB77608B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_connected:overstress_clutch"
+				criterion: ""
+				id: "3A8D615553729905"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "6FE9F28A92F64875"
+			rewards: [{
+				auto: "no_toast"
+				id: "5E9D098C120EAC93"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "electroenergetics:root"
+				criterion: ""
+				id: "12161DCF0A97D3B4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6FE9F28A92F64875"]
+			id: "2C229C73562957C6"
+			rewards: [{
+				auto: "no_toast"
+				id: "48ECCBE1C3A42420"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "electroenergetics:connect_wires"
+				criterion: ""
+				id: "0F2F2B0688237FA2"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2C229C73562957C6"]
+			id: "4D4F9024E6A11931"
+			rewards: [{
+				auto: "no_toast"
+				id: "177F4ED4D62390CD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "electroenergetics:blown_fuse"
+				criterion: ""
+				id: "622752CDBABECE20"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4D4F9024E6A11931"]
+			id: "7974736BC3ACBCDA"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "21FC1592533A5FB3"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "electroenergetics:fuse_bypass"
+				criterion: ""
+				id: "1EB3078CC924F7D0"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4D4F9024E6A11931"]
+			id: "14C21A5C1F2BC508"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "7B388812FA919265"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "electroenergetics:fuse_streak"
+				criterion: ""
+				id: "3DCB5F85F64AF235"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2C229C73562957C6"]
+			id: "2D6D88959773519C"
+			rewards: [{
+				auto: "no_toast"
+				id: "153345FC752670F6"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "electroenergetics:energy_meter_total"
+				criterion: ""
+				id: "7B97936529555339"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2C229C73562957C6"]
+			id: "512CE95EC0934416"
+			rewards: [{
+				auto: "no_toast"
+				id: "0EC601992BC3138C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "electroenergetics:estop"
+				criterion: ""
+				id: "0678AE36EDB21AD2"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2C229C73562957C6"]
+			id: "0256A2A9C0304D01"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1E622B61D8FA7BA1"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "electroenergetics:short_circuit"
+				criterion: ""
+				id: "3D2360EA7FDEECAB"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2C229C73562957C6"]
+			id: "4F8B87056E1718E0"
+			rewards: [{
+				auto: "no_toast"
+				id: "411B450D5D387D6E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "electroenergetics:transformer"
+				criterion: ""
+				id: "7E5AD55720649A28"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			id: "5058CC5104C3C497"
+			rewards: [{
+				auto: "no_toast"
+				id: "52F517970F313065"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createendergateway:root"
+				criterion: ""
+				id: "300752213B359A62"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["5058CC5104C3C497"]
+			id: "73750BF92BA7B28F"
+			rewards: [{
+				auto: "no_toast"
+				id: "7789A85227CF6E4A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createendergateway:use_synthetic_eye"
+				criterion: ""
+				id: "3D2ECF6DCFAC2BB0"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["73750BF92BA7B28F"]
+			id: "3B4D13BFC20841D5"
+			rewards: [{
+				auto: "no_toast"
+				id: "57C73A1032F66E9B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createendergateway:find_station"
+				criterion: ""
+				id: "5FAC20A71F924316"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3B4D13BFC20841D5"]
+			id: "660B5A232E72CCF1"
+			rewards: [{
+				auto: "no_toast"
+				id: "57D97EE61DC275E0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createendergateway:repair_gateway"
+				criterion: ""
+				id: "7D12C5BFED61C96D"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["660B5A232E72CCF1"]
+			id: "0F76D116591E2EE5"
+			rewards: [{
+				auto: "no_toast"
+				id: "654B869F1BF789A9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "createendergateway:link_gateways"
+				criterion: ""
+				id: "03540B8D8DCE96F5"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0F76D116591E2EE5"]
+			id: "66B9493C430E3208"
+			rewards: [{
+				auto: "no_toast"
+				id: "7645821DCF0107B8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createendergateway:travel_with_train"
+				criterion: ""
+				id: "28CD0EAF82B0C0EF"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["73750BF92BA7B28F"]
+			id: "52002DDA425769B9"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "483E3616F3E3F824"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "createendergateway:use_wrong_eye"
+				criterion: ""
+				id: "0DDBA32AA80E230B"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 17.5d
+		}
+		{
+			id: "505344F832260D72"
+			rewards: [{
+				auto: "no_toast"
+				id: "6669176FB95FBAE4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "numismatics:root"
+				criterion: ""
+				id: "129264921ADA0980"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["505344F832260D72"]
+			id: "441C910890E861C3"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "64C5A43BF6746EFC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "numismatics:money_laundering"
+				criterion: ""
+				id: "558F838C0DF52740"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["441C910890E861C3"]
+			id: "54FE4B61B529DD8F"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "07A4F8AFED5F6601"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "numismatics:is_this_legal"
+				criterion: ""
+				id: "1EB66D3E5A7EC419"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["441C910890E861C3"]
+			id: "69344B507BFDB381"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "746CAD192481C225"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "numismatics:questionable_investment"
+				criterion: ""
+				id: "5E93C869B79F319F"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 22.0d
+		}
+	]
+}

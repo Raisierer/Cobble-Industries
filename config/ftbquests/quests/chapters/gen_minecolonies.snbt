@@ -1,0 +1,557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_minecolonies"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "minecolonies:supplychestdeployer"
+	}
+	id: "691D27A82F1CACA3"
+	images: [ ]
+	order_index: 100
+	quest_links: [ ]
+	quests: [
+		{
+			id: "02B47F9021D4EFF3"
+			rewards: [{
+				auto: "no_toast"
+				id: "0DF688E29DC1A987"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/root"
+				criterion: ""
+				id: "1EC2F9C8EBCF4DE0"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02B47F9021D4EFF3"]
+			id: "1E06291ACAA80DA5"
+			rewards: [{
+				auto: "no_toast"
+				id: "7760F90D8430608E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/place_townhall"
+				criterion: ""
+				id: "235A1B57C55FD3D9"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E06291ACAA80DA5"]
+			id: "680CE0384CE27E4B"
+			rewards: [{
+				auto: "no_toast"
+				id: "30BB0F4C1045C826"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/check_out_guide"
+				criterion: ""
+				id: "38F8CF3AF26AD782"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1E06291ACAA80DA5"]
+			id: "4381EFF9C9343404"
+			rewards: [{
+				auto: "no_toast"
+				id: "58272A93D54AAA6F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/citizen_eat_food_first"
+				criterion: ""
+				id: "0A6ACF28FE3690D1"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4381EFF9C9343404"]
+			id: "1A74E2C0CD0958F3"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1D683AA70B340BE3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/citizen_eat_food_rotten_flesh"
+				criterion: ""
+				id: "5490D92A5AE1474B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1E06291ACAA80DA5"]
+			id: "3CE605FA03C5E386"
+			rewards: [{
+				auto: "no_toast"
+				id: "2D02A8B5B5D22ACC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/start_builder"
+				criterion: ""
+				id: "664A05A9145D182D"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3CE605FA03C5E386"]
+			id: "529E504EFD14FDAB"
+			rewards: [{
+				auto: "no_toast"
+				id: "5AFD0CB0C4D94517"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/building_add_recipe_torch"
+				criterion: ""
+				id: "6158163DA8C0A856"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3CE605FA03C5E386"]
+			id: "0564E7EAA1D84F7B"
+			rewards: [{
+				auto: "no_toast"
+				id: "6A9ACE90520853D8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/fulfill_request"
+				criterion: ""
+				id: "4F62A0378636454B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0564E7EAA1D84F7B"]
+			id: "350F8CAECA7E0819"
+			rewards: [{
+				auto: "no_toast"
+				id: "0DDA5A8EBE0EFE22"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_builder"
+				criterion: ""
+				id: "4C4B6F35C83BF5F6"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["350F8CAECA7E0819"]
+			id: "1975B53D3BDB014C"
+			rewards: [{
+				auto: "no_toast"
+				id: "1272224D44B3C90B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_builder_2"
+				criterion: ""
+				id: "778AD6605C0894F7"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["350F8CAECA7E0819"]
+			id: "510D8CA2D631D120"
+			rewards: [{
+				auto: "no_toast"
+				id: "6342851CDA3D899A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_guard_tower"
+				criterion: ""
+				id: "314FD34DE8ED68F8"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["350F8CAECA7E0819"]
+			id: "72E1EDBA43490C52"
+			rewards: [{
+				auto: "no_toast"
+				id: "47712019D726A2F9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_mysticalsite"
+				criterion: ""
+				id: "5623D93A0D8436AD"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72E1EDBA43490C52"]
+			id: "4BA81BC9B84F9714"
+			rewards: [{
+				auto: "no_toast"
+				id: "5340A44CD9951B02"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_mysticalsite_5"
+				criterion: ""
+				id: "450B2FE5301F1755"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["350F8CAECA7E0819"]
+			id: "340B05BA68407271"
+			rewards: [{
+				auto: "no_toast"
+				id: "13B4C57AEDF82113"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_tavern"
+				criterion: ""
+				id: "34329D855FA58D19"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["340B05BA68407271"]
+			id: "02D3E374EEFC1030"
+			rewards: [{
+				auto: "no_toast"
+				id: "747B600CC0302285"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_citizen"
+				criterion: ""
+				id: "6F40A159312B83E4"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["02D3E374EEFC1030"]
+			id: "5D023C42891E161A"
+			rewards: [{
+				auto: "no_toast"
+				id: "78439510BD03EB09"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_5"
+				criterion: ""
+				id: "42FFD809D83B1740"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D023C42891E161A"]
+			id: "6BC165A1F52828B3"
+			rewards: [{
+				auto: "no_toast"
+				id: "1FAFA3B905CDC83F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_10"
+				criterion: ""
+				id: "224E68E4C1ECD0EC"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6BC165A1F52828B3"]
+			id: "7D5DF10A3B89B429"
+			rewards: [{
+				auto: "no_toast"
+				id: "5FA9CA4A3F71ED54"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_25"
+				criterion: ""
+				id: "54A878402106A69D"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D5DF10A3B89B429"]
+			id: "63120E1015B9C8C4"
+			rewards: [{
+				auto: "no_toast"
+				id: "13C2206DCDF3EECD"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_50"
+				criterion: ""
+				id: "081554E1FF598811"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["63120E1015B9C8C4"]
+			id: "5C85F80D61FF10F8"
+			rewards: [{
+				auto: "no_toast"
+				id: "771FFD380CF98959"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_75"
+				criterion: ""
+				id: "12E3D7D5C2A817C5"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["340B05BA68407271"]
+			id: "6E417E2A565778A9"
+			rewards: [{
+				auto: "no_toast"
+				id: "2161D6D29345B6FD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/citizen_bury"
+				criterion: ""
+				id: "5CD7798478609EC1"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E417E2A565778A9"]
+			id: "03E42DD4C50A8258"
+			rewards: [{
+				auto: "no_toast"
+				id: "06AC801B703B6B60"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/citizen_resurrect"
+				criterion: ""
+				id: "002D84FEFA0EEFE6"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["03E42DD4C50A8258"]
+			id: "27C59184BE722E60"
+			rewards: [{
+				auto: "no_toast"
+				id: "7FA19757705D6526"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/undertaker_totem"
+				criterion: ""
+				id: "00474083CDE4A45E"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["350F8CAECA7E0819"]
+			id: "1D96DFD5C12C51BB"
+			rewards: [{
+				auto: "no_toast"
+				id: "4E85340292A570A2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_town_hall"
+				criterion: ""
+				id: "22391E6D4567A0BC"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1D96DFD5C12C51BB"]
+			id: "385EE0E51697F52E"
+			rewards: [{
+				auto: "no_toast"
+				id: "2E0045A8A269B490"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "colony4cc:colony_peripheral"
+				criterion: ""
+				id: "4762C7859D7A003B"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["385EE0E51697F52E"]
+			id: "1EA867D3DE8BF983"
+			rewards: [{
+				auto: "no_toast"
+				id: "34683A608F4D1E82"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "colony4cc:pocket_colony"
+				criterion: ""
+				id: "54A7AF663A7EFDDB"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1EA867D3DE8BF983"]
+			id: "5ECE9CD9D5FAC642"
+			rewards: [{
+				auto: "no_toast"
+				id: "6BCB6B38EC3C705C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "colony4cc:pocket_colony_wireless_normal"
+				criterion: ""
+				id: "5F01091F05767148"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5ECE9CD9D5FAC642"]
+			id: "54AD12BA25C0020E"
+			rewards: [{
+				auto: "no_toast"
+				id: "6E33D8784E65F300"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "colony4cc:pocket_colony_wireless_advanced"
+				criterion: ""
+				id: "6C885E0A135119C2"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1D96DFD5C12C51BB"]
+			id: "6BE48CCFEC346FDF"
+			rewards: [{
+				auto: "no_toast"
+				id: "7258AFDE0D819029"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_town_hall_5"
+				criterion: ""
+				id: "0373061D2F8641D9"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 7.5d
+		}
+	]
+}

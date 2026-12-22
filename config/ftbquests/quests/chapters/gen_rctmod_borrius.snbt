@@ -1,0 +1,1066 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_rctmod_borrius"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "59F46F59BE539892"
+	images: [ ]
+	order_index: 115
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2DE6101B734A3DB5"
+			rewards: [{
+				auto: "no_toast"
+				id: "1C3920F292E76309"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_wayne_1"
+				criterion: ""
+				id: "0878E8F2583BD8A6"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DE6101B734A3DB5"]
+			id: "53ECCD48AE690E8F"
+			rewards: [{
+				auto: "no_toast"
+				id: "5D89899F197DC026"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_mirskle"
+				criterion: ""
+				id: "38CFDA690CCDF855"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53ECCD48AE690E8F"]
+			id: "7044840738A0D9F9"
+			rewards: [{
+				auto: "no_toast"
+				id: "58BC171E47D20A24"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_marlon_grunt"
+				criterion: ""
+				id: "0430BB5414A27B02"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7044840738A0D9F9"]
+			id: "6ECCE559FF2004C1"
+			rewards: [{
+				auto: "no_toast"
+				id: "5A48370B508AF25D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_vega"
+				criterion: ""
+				id: "731D4836411F6208"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6ECCE559FF2004C1"]
+			id: "35BFF0E37999022E"
+			rewards: [{
+				auto: "no_toast"
+				id: "59288F1E451C0ACD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_ivory_1"
+				criterion: ""
+				id: "2234197A55D51DAF"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["35BFF0E37999022E"]
+			id: "2DCC51B401C1A949"
+			rewards: [{
+				auto: "no_toast"
+				id: "01EB32FDB50170BD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_boss_zeph_1"
+				criterion: ""
+				id: "47EA4A0292DDB229"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2DCC51B401C1A949"]
+			id: "4D9787A38F68FE45"
+			rewards: [{
+				auto: "no_toast"
+				id: "7A2B8F64FCE94C28"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_wayne_2"
+				criterion: ""
+				id: "744D1A3D220CA55C"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4D9787A38F68FE45"]
+			id: "684B0454CEC14EF7"
+			rewards: [{
+				auto: "no_toast"
+				id: "7CBB256F422E858E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_alice"
+				criterion: ""
+				id: "5E7F4CE7A0D31A2F"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["684B0454CEC14EF7"]
+			id: "1AA61B33844619C6"
+			rewards: [{
+				auto: "no_toast"
+				id: "30889B94C460C095"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_mel"
+				criterion: ""
+				id: "1E116D8CD116E1CE"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1AA61B33844619C6"]
+			id: "0366AF1888D0DD88"
+			rewards: [{
+				auto: "no_toast"
+				id: "454AE540FF6672DE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_ivory_grunt"
+				criterion: ""
+				id: "3209FA666E55CAA4"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0366AF1888D0DD88"]
+			id: "0498CD9BA54F53AC"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "7CDB73D2A41E7AA9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_ivory_2"
+				criterion: ""
+				id: "0C620A94C64EFA84"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0366AF1888D0DD88"]
+			id: "3A1190AAE4F83DA0"
+			rewards: [{
+				auto: "no_toast"
+				id: "12A3F394A0EEDB52"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_sucessor_maxima"
+				criterion: ""
+				id: "1C6164135C15CBE9"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A1190AAE4F83DA0"]
+			id: "73946AB07BCE7164"
+			rewards: [{
+				auto: "no_toast"
+				id: "19949DF21ECF3C47"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_marlon_2"
+				criterion: ""
+				id: "265E0F65C241A1D0"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73946AB07BCE7164"]
+			id: "370CF355FFDF2D5E"
+			rewards: [{
+				auto: "no_toast"
+				id: "6DDEE7D41A558BE2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_wayne_3"
+				criterion: ""
+				id: "1380402B374383AD"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["370CF355FFDF2D5E"]
+			id: "215559383F4BED7C"
+			rewards: [{
+				auto: "no_toast"
+				id: "3181CC781BD5C580"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_galavan"
+				criterion: ""
+				id: "333267C863B9CE15"
+				type: "advancement"
+			}]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["215559383F4BED7C"]
+			id: "15F2ABA5E8AB19D7"
+			rewards: [{
+				auto: "no_toast"
+				id: "6AE5F649EA5798A7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_light_of_ruin_vega"
+				criterion: ""
+				id: "1386888869ACEA9D"
+				type: "advancement"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15F2ABA5E8AB19D7"]
+			id: "41714071F3402138"
+			rewards: [{
+				auto: "no_toast"
+				id: "6FEE615C3432EB2D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_boss_zeph_2"
+				criterion: ""
+				id: "0C75102B758409B0"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41714071F3402138"]
+			id: "18239D67C54DFAD7"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "68873275FDBC5C0D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_team_shadow"
+				criterion: ""
+				id: "2A3ED80157F15262"
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["41714071F3402138"]
+			id: "6AD37134E11F7036"
+			rewards: [{
+				auto: "no_toast"
+				id: "008AAF64ED7D4381"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_light_of_ruin_aklove_1"
+				criterion: ""
+				id: "5D7DBF886315A51F"
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6AD37134E11F7036"]
+			id: "20A31070F0D38FD3"
+			rewards: [{
+				auto: "no_toast"
+				id: "26264FB3FCDCC370"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_big_mo"
+				criterion: ""
+				id: "5F80F341B0380466"
+				type: "advancement"
+			}]
+			x: 25.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A31070F0D38FD3"]
+			id: "5B36586C19752B53"
+			rewards: [{
+				auto: "no_toast"
+				id: "165D950D62386151"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_tessy"
+				criterion: ""
+				id: "438AE19073035AD5"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5B36586C19752B53"]
+			id: "057F089DD0878D26"
+			rewards: [{
+				auto: "no_toast"
+				id: "452EF24D6560FFE9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_wayne_4"
+				criterion: ""
+				id: "6920BAB9540C857E"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["057F089DD0878D26"]
+			id: "1190E09983BED6D5"
+			rewards: [{
+				auto: "no_toast"
+				id: "44A957501CAECAB6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_light_of_ruin_admin_ivory_3"
+				criterion: ""
+				id: "3A2C12FAFD45C6EA"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1190E09983BED6D5"]
+			id: "081B0737D0077BCF"
+			rewards: [{
+				auto: "no_toast"
+				id: "393EEA0AFF1EF000"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_light_of_ruin_aklove_2"
+				criterion: ""
+				id: "3A2C506046B67594"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["081B0737D0077BCF"]
+			id: "61EEB0EA35CC7373"
+			rewards: [{
+				auto: "no_toast"
+				id: "7E8656C171E4585B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_marlon_3"
+				criterion: ""
+				id: "11261446200AB00F"
+				type: "advancement"
+			}]
+			x: 33.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["61EEB0EA35CC7373"]
+			id: "4AEDBE7D924E538C"
+			rewards: [{
+				auto: "no_toast"
+				id: "31A1BC711CEA38AB"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_benjamin"
+				criterion: ""
+				id: "2E506E975192115B"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4AEDBE7D924E538C"]
+			id: "7FE800B82E68E703"
+			rewards: [{
+				auto: "no_toast"
+				id: "6805B09A3433D34F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_arabella"
+				criterion: ""
+				id: "67EA72D71ECFE20B"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4AEDBE7D924E538C"]
+			id: "79F0FADD420A070B"
+			rewards: [{
+				auto: "no_toast"
+				id: "7DAB002880A95672"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_borrius"
+				criterion: ""
+				id: "7FED66826246BEFA"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["79F0FADD420A070B"]
+			id: "2A8540E170E92657"
+			rewards: [{
+				auto: "no_toast"
+				id: "2B4D2A53492729A2"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_champion_jax"
+				criterion: ""
+				id: "6F6E0B370313F14D"
+				type: "advancement"
+			}]
+			x: 37.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2A8540E170E92657"]
+			id: "7442160BC2D53327"
+			rewards: [{
+				auto: "no_toast"
+				id: "48191A3CB1317A2C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_light_of_ruin_aklove_3"
+				criterion: ""
+				id: "55754D36AC0538A0"
+				type: "advancement"
+			}]
+			x: 39.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "1428C4FE42B4CCEE"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "756DC9280C49C218"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_light_of_ruin"
+				criterion: ""
+				id: "33656CA909C82C0D"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "64BC8B7377B79000"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4617794D42B585B5"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_borrius"
+				criterion: ""
+				id: "51A7FA97FBE7FBD1"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "1B9ABD26C44A966A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "2E6FAF12D6A72FB3"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_champion"
+				criterion: ""
+				id: "099A05A57CA11DB6"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "4E88661E795B5385"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1756AE40F662A08F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_alice"
+				criterion: ""
+				id: "4468A7637518619C"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "33CB2DD77D9C60D2"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "498BC3D9DA24C9F9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_benjamin"
+				criterion: ""
+				id: "4FD22B7B81711E56"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "1019EF977B288729"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "0036520715011548"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_big_mo"
+				criterion: ""
+				id: "0C9215AE85E4AA5C"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "40AF52CE6BE9BAE4"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "09AD815FF4AE0567"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_borrius"
+				criterion: ""
+				id: "0AB646818461DE0C"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["40AF52CE6BE9BAE4"]
+			id: "6BA135659E5E5A73"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "5DBA7446F2AB5716"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_battleground"
+				criterion: ""
+				id: "26ADF371A7E4BA4D"
+				type: "advancement"
+			}]
+			x: 43.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["40AF52CE6BE9BAE4"]
+			id: "586C8C2851E7A03A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "6913B50D0DC271AC"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_trainer_blue"
+				criterion: ""
+				id: "34FF62A58867D684"
+				type: "advancement"
+			}]
+			x: 43.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "2E1DE8CE3F7B7AD7"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "59531CDF49C469CC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_mel"
+				criterion: ""
+				id: "50C5F3BFCD23544D"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "2909008D11817778"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "3C785613C910F0B2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_mirskle"
+				criterion: ""
+				id: "522DAABA4AEAFAB0"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "36048EC1C2518330"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "54869B9F39B00742"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_tessy"
+				criterion: ""
+				id: "0C18C50543188454"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64BC8B7377B79000"]
+			id: "47164DF2742BA4BC"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "5323BDD035BDD484"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_battleground_vega"
+				criterion: ""
+				id: "1E39BDA3416269D3"
+				type: "advancement"
+			}]
+			x: 42.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "6362B1AA8F196606"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "2A546BD55CFBB178"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_jax"
+				criterion: ""
+				id: "27CAB05F821D1A4B"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "3B6A87088EC5844B"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "02D5188C2900B9AC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_marlon"
+				criterion: ""
+				id: "71630B1745D5CC2F"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "1C11F8C596D68EEB"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "27B8466F63FD6428"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_milo"
+				criterion: ""
+				id: "76A52DE58E32B35F"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "31A81D5140421660"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "662A7EE1714EFB0F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_rival_wayne"
+				criterion: ""
+				id: "073A037752289E17"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "72D65367FBDD8E0A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "45B8CB51868900BD"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_solenk"
+				criterion: ""
+				id: "08F5FCD985E93CAE"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7442160BC2D53327"]
+			id: "3746C45EB6E93990"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "71B36E26BDBDF0D3"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_title_defense_zeph"
+				criterion: ""
+				id: "0DED88C456D0045E"
+				type: "advancement"
+			}]
+			x: 40.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4AEDBE7D924E538C"]
+			id: "70045924EDCAF40B"
+			rewards: [{
+				auto: "no_toast"
+				id: "65B71B19A304B143"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_elias"
+				criterion: ""
+				id: "788A2719F699A3BA"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4AEDBE7D924E538C"]
+			id: "34D632B3894E1AA6"
+			rewards: [{
+				auto: "no_toast"
+				id: "6E22A315AF84D85E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_moleman"
+				criterion: ""
+				id: "71D7330F21287A39"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4AEDBE7D924E538C"]
+			id: "41CF3CD676ACC618"
+			rewards: [{
+				auto: "no_toast"
+				id: "5D4C3AF35DFABD4B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_penny"
+				criterion: ""
+				id: "14AA99FD28079F79"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7044840738A0D9F9"]
+			id: "7C1D4F227A3F716C"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "3D054469A3830578"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_shadow_admin_marlon_1"
+				criterion: ""
+				id: "01D6EC564B7803DD"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+	]
+}

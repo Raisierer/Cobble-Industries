@@ -1,0 +1,643 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_mega_showdown"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "mega_showdown:omni_ring"
+	}
+	id: "1768EB49793386D7"
+	images: [ ]
+	order_index: 117
+	quest_links: [ ]
+	quests: [
+		{
+			id: "758401ECC9662A84"
+			rewards: [{
+				auto: "no_toast"
+				id: "0F4E9738BB4AA807"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/root"
+				criterion: ""
+				id: "69B27C310D49F8BB"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "05F5BFBBC3F75192"
+			rewards: [{
+				auto: "no_toast"
+				id: "01ECAF450C521CE3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/bond/ash_cap_bond"
+				criterion: ""
+				id: "685E851444E8A942"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["05F5BFBBC3F75192"]
+			id: "324E4A6CFAFFB27F"
+			rewards: [{
+				auto: "no_toast"
+				id: "6B3E4675B7FD5BE7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/bond/ash_battle_bond"
+				criterion: ""
+				id: "13F5D5E0BAC12C55"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["324E4A6CFAFFB27F"]
+			id: "3352152DD9591B91"
+			rewards: [{
+				auto: "no_toast"
+				id: "19725B84EF937EE5"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/bond/ash_greninja"
+				criterion: ""
+				id: "5DBA8CE07CDDE0ED"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "3866AA3096C1FB72"
+			rewards: [{
+				auto: "no_toast"
+				id: "34E7F818AA0197C7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/find_dynamax_structure"
+				criterion: ""
+				id: "0FF6B6D44214C6C4"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3866AA3096C1FB72"]
+			id: "2D4F669D4184E1F4"
+			rewards: [{
+				auto: "no_toast"
+				id: "2C105DFE05A78751"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/find_wishing_star"
+				criterion: ""
+				id: "754E109ECE953E3B"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2D4F669D4184E1F4"]
+			id: "472089397637B678"
+			rewards: [{
+				auto: "no_toast"
+				id: "2F79792250BBC8BC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/get_dynamax_band"
+				criterion: ""
+				id: "4C5914AFD6B55941"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["472089397637B678"]
+			id: "342D9C165C6D8CC4"
+			rewards: [{
+				auto: "no_toast"
+				id: "165AC0971641585C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/dynamax"
+				criterion: ""
+				id: "4EF3E75C8FEBC6A4"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["472089397637B678"]
+			id: "7E3CE105658BDDCC"
+			rewards: [{
+				auto: "no_toast"
+				id: "4D051DE2DD7172A8"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/dynamax_candy_max"
+				criterion: ""
+				id: "191297B825E8236C"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["472089397637B678"]
+			id: "0A98E53819E9100D"
+			rewards: [{
+				auto: "no_toast"
+				id: "3FCD488493C830E4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/gigantamax"
+				criterion: ""
+				id: "09A40ED4C22F2B27"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2D4F669D4184E1F4"]
+			id: "189A285839ACBE96"
+			rewards: [{
+				auto: "no_toast"
+				id: "374C237C5BFCE948"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/get_power_spot"
+				criterion: ""
+				id: "34F5D8DF4E3F5B0B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "14114D52A4F4953E"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1ACBBCEE8AA842F6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/hidden/all_gimmick"
+				criterion: ""
+				id: "66E0EEDEAAE70FB6"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "1CC7BDC7A8B0100A"
+			rewards: [{
+				auto: "no_toast"
+				id: "4DEFF4CBECF173D0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/find_mega_structure"
+				criterion: ""
+				id: "3099DD08DF99FBF0"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1CC7BDC7A8B0100A"]
+			id: "2B200FDEB2147502"
+			rewards: [{
+				auto: "no_toast"
+				id: "21850C13C55A4BD2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/find_keystone"
+				criterion: ""
+				id: "078867EC496D310C"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2B200FDEB2147502"]
+			id: "7C6017EE883160F5"
+			rewards: [{
+				auto: "no_toast"
+				id: "18563285F734F172"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/get_any_mega_bracelet"
+				criterion: ""
+				id: "0DEFD37E23A80477"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7C6017EE883160F5"]
+			id: "4A93BF4BFA556B46"
+			rewards: [{
+				auto: "no_toast"
+				id: "70827302C447FDA1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/mega_evolve"
+				criterion: ""
+				id: "47050FF407D70B0F"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A93BF4BFA556B46"]
+			id: "33614B7A58CD022E"
+			rewards: [{
+				auto: "no_toast"
+				id: "315B6F3C3E1EA6E6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/craft_mega_bracelets"
+				criterion: ""
+				id: "5E8AF53A599166A4"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["33614B7A58CD022E"]
+			id: "394B6F12FED503C7"
+			rewards: [{
+				auto: "no_toast"
+				id: "25E01767C887AD80"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/craft_mega_accessories"
+				criterion: ""
+				id: "030FDE271E5A8767"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CC7BDC7A8B0100A"]
+			id: "5DD61F99787117F9"
+			rewards: [{
+				auto: "no_toast"
+				id: "4ADA8350BA7B0998"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/find_raw_megastone"
+				criterion: ""
+				id: "573F2C4BB7C9C3F3"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5DD61F99787117F9"]
+			id: "774DAAB7E831D03F"
+			rewards: [{
+				auto: "no_toast"
+				id: "429ECF11BAB7D2E0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/get_any_mega_stone"
+				criterion: ""
+				id: "5B50D1137CBC3932"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["774DAAB7E831D03F"]
+			id: "41A2FA4338DA1363"
+			rewards: [{
+				auto: "no_toast"
+				id: "67273D3A4319C814"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/craft_mega_stones"
+				criterion: ""
+				id: "71ACB817E0CB1A57"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "7C00487149FF5E63"
+			rewards: [{
+				auto: "no_toast"
+				id: "60E625E0AB213F21"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/rotom/rotom_appliance"
+				criterion: ""
+				id: "0595F583EE549390"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7C00487149FF5E63"]
+			id: "76400FBA1A32AE4C"
+			rewards: [{
+				auto: "no_toast"
+				id: "475E82CC3580F760"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/rotom/rotom_form_change"
+				criterion: ""
+				id: "2A6C268BE8AB44CA"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "216D978C4A088BF4"
+			rewards: [{
+				auto: "no_toast"
+				id: "4DEAC6220ECBB5FE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/get_tera_orb"
+				criterion: ""
+				id: "4397382DEE14304A"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["216D978C4A088BF4"]
+			id: "54994319FDA07CE0"
+			rewards: [{
+				auto: "no_toast"
+				id: "66C7552AFE90EB5E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/change_tera"
+				criterion: ""
+				id: "1FD5F4322E05F029"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["54994319FDA07CE0"]
+			id: "7C54730E83AF74FF"
+			rewards: [{
+				auto: "no_toast"
+				id: "172EEE351039E756"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/change_tera_stellar"
+				criterion: ""
+				id: "42704AAA7B9E24B7"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["216D978C4A088BF4"]
+			id: "388BD50E1C5294F3"
+			rewards: [{
+				auto: "no_toast"
+				id: "25F8A78526C6D0E7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/terastallized"
+				criterion: ""
+				id: "03ED2A8A2D55E3D0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["758401ECC9662A84"]
+			id: "67537DD538F5BFCA"
+			rewards: [{
+				auto: "no_toast"
+				id: "594B7C4DF486BFDC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/find_z_structure"
+				criterion: ""
+				id: "291314EC867905CD"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["67537DD538F5BFCA"]
+			id: "5CFF49F39D686D7D"
+			rewards: [{
+				auto: "no_toast"
+				id: "0104D5F0F1DCC42F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_blank_move"
+				criterion: ""
+				id: "1FB3155D1C54D7F6"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5CFF49F39D686D7D"]
+			id: "2D1016282AAF39EA"
+			rewards: [{
+				auto: "no_toast"
+				id: "2E12E5B0C9A9C386"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_z_move"
+				criterion: ""
+				id: "3794363FF35C586E"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2D1016282AAF39EA"]
+			id: "2521DAA44E2CDCEF"
+			rewards: [{
+				auto: "no_toast"
+				id: "4C91D898452E1BC9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/z_moves"
+				criterion: ""
+				id: "0B460F5C1D8BD966"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2521DAA44E2CDCEF"]
+			id: "6900C67AEF9495D5"
+			rewards: [{
+				auto: "no_toast"
+				id: "2B86AAFE8DBA7806"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_all_z_move"
+				criterion: ""
+				id: "316FD7F039A1C85B"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["67537DD538F5BFCA"]
+			id: "5D70A9C420FF3C98"
+			rewards: [{
+				auto: "no_toast"
+				id: "0BC9012A3B15E9B8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_sparkling_stone"
+				criterion: ""
+				id: "5721C7FCC3633DFD"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5D70A9C420FF3C98"]
+			id: "19EC8E5D29FC28CD"
+			rewards: [{
+				auto: "no_toast"
+				id: "2F57F425AAA774FB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_z_ring"
+				criterion: ""
+				id: "585E6F8927739D6E"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+	]
+}

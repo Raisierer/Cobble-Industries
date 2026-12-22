@@ -1,0 +1,389 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_powergrid"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "powergrid:electric_motor"
+	}
+	id: "1FDF94AAFBED115D"
+	images: [ ]
+	order_index: 106
+	quest_links: [ ]
+	quests: [
+		{
+			id: "766B05E6C79AFE45"
+			rewards: [{
+				auto: "no_toast"
+				id: "30C13643A6FB100F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:root"
+				criterion: ""
+				id: "6BF56B84A1760589"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["766B05E6C79AFE45"]
+			id: "6B40DFA43A630D44"
+			rewards: [{
+				auto: "no_toast"
+				id: "5AC830E17BF36D4F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:acid"
+				criterion: ""
+				id: "3E88A19D1D53FFDB"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6B40DFA43A630D44"]
+			id: "6088F496E073A8B2"
+			rewards: [{
+				auto: "no_toast"
+				id: "09EE750A95869FA2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:circuit_board"
+				criterion: ""
+				id: "656022C689983F7B"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["766B05E6C79AFE45"]
+			id: "3F524F7E50986886"
+			rewards: [{
+				auto: "no_toast"
+				id: "6A14E92C5BF0DE0A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:conductive_casing"
+				criterion: ""
+				id: "2EB3291DCA4F3555"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "7A3CA45CD0BA45FC"
+			rewards: [{
+				auto: "no_toast"
+				id: "621E92128AA478B9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:blow_up"
+				criterion: ""
+				id: "221D2F469DD600FD"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "30962CA972B3323A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "5EB1E93D2B78BB15"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "powergrid:electric_damage"
+				criterion: ""
+				id: "494CD4B4E2E86172"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "226EB8B3C9C2BC67"
+			rewards: [{
+				auto: "no_toast"
+				id: "3AC753032A5B327F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:electrical_gizmo"
+				criterion: ""
+				id: "5ABEF54EDB084ECC"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["226EB8B3C9C2BC67"]
+			id: "7CF9F2D2D6FFBD57"
+			rewards: [{
+				auto: "no_toast"
+				id: "626014B33A6F1239"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:boosting_chip"
+				criterion: ""
+				id: "51436DBBF34A751B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["226EB8B3C9C2BC67"]
+			id: "4E6EED60A4EF2FB4"
+			rewards: [{
+				auto: "no_toast"
+				id: "04ED246E1148A5B9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:zapper"
+				criterion: ""
+				id: "1E443A1E335B5B23"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "4B36E0704AEED28C"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "277EB5BD2BB3DF24"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "powergrid:energy_meter_rollover"
+				criterion: ""
+				id: "4B1421FEC812D3E9"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "70296A9E3E43E3EB"
+			rewards: [{
+				auto: "no_toast"
+				id: "42733DFF6261A675"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:fe_inverter"
+				criterion: ""
+				id: "224652F40A9CFE28"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "4D1A3FBBBE0A9125"
+			rewards: [{
+				auto: "no_toast"
+				id: "04F48D1EFCF88F95"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:magnet"
+				criterion: ""
+				id: "57F1FD75CAE204AA"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4D1A3FBBBE0A9125"]
+			id: "1C9A2ADDD44615DF"
+			rewards: [{
+				auto: "no_toast"
+				id: "69CC913BD66B232E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:electric_motor"
+				criterion: ""
+				id: "520810593EB4B868"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "4DCEBD0D0023AC51"
+			rewards: [{
+				auto: "no_toast"
+				id: "2008665C688EF804"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:solar_panel"
+				criterion: ""
+				id: "7645FDD2FCBB7122"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3F524F7E50986886"]
+			id: "0B81B09B9775F498"
+			rewards: [{
+				auto: "no_toast"
+				id: "7AAB8F7B26570FA1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:transformer"
+				criterion: ""
+				id: "57DCA0621EE681E2"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0B81B09B9775F498"]
+			id: "190D17ADC4F2F8F0"
+			rewards: [{
+				auto: "no_toast"
+				id: "28C87A2C14C72B39"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:nether_transformer"
+				criterion: ""
+				id: "2632543A611CE3F7"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["766B05E6C79AFE45"]
+			id: "1D05E3707463605A"
+			rewards: [{
+				auto: "no_toast"
+				id: "318EAB531B2C2892"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "powergrid:lightning"
+				criterion: ""
+				id: "67174AF4D3D1E85B"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["766B05E6C79AFE45"]
+			id: "000F02DEAF4E6215"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "7B56BA39B8EF9921"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "powergrid:potato_battery"
+				criterion: ""
+				id: "0DA6E90665F278C0"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["766B05E6C79AFE45"]
+			id: "5DAE0E882460E391"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4163CC17A0C5624F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "powergrid:wire_cut"
+				criterion: ""
+				id: "5577720C2B3F02FE"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5DAE0E882460E391"]
+			id: "5D21FB4FAFDD8679"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4F1CC610DBA3C26A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "powergrid:sheep_cut"
+				criterion: ""
+				id: "25894FE7922E88B2"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+	]
+}

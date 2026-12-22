@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_minecolonies_military"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "minecolonies:blockhutbarracks"
+	}
+	id: "03EF36D22656D13B"
+	images: [ ]
+	order_index: 102
+	quest_links: [ ]
+	quests: [
+		{
+			id: "455FB7FF948ADB4F"
+			rewards: [{
+				auto: "no_toast"
+				id: "7D8BEF768A52F6D3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/root"
+				criterion: ""
+				id: "1147CC3038214698"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["455FB7FF948ADB4F"]
+			id: "2AEFF9D1FD5DC63D"
+			rewards: [{
+				auto: "no_toast"
+				id: "0DA15609CC73E4D9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/army_8"
+				criterion: ""
+				id: "652803C62B7A2E0B"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2AEFF9D1FD5DC63D"]
+			id: "4EAA56A44B5E3D55"
+			rewards: [{
+				auto: "no_toast"
+				id: "7D5FAE806EFAA453"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/army_30"
+				criterion: ""
+				id: "42580A27328CD1D0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EAA56A44B5E3D55"]
+			id: "18441ABE63BDBB2C"
+			rewards: [{
+				auto: "no_toast"
+				id: "0C2B93025386B5E6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:military/army_80"
+				criterion: ""
+				id: "085C936F52DF60CE"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["455FB7FF948ADB4F"]
+			id: "3FD0E4465F94F236"
+			rewards: [{
+				auto: "no_toast"
+				id: "59BA22DCD4C35D8D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/build_archery"
+				criterion: ""
+				id: "0332A6F6DB73E69B"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["455FB7FF948ADB4F"]
+			id: "2163E67B8FBA5076"
+			rewards: [{
+				auto: "no_toast"
+				id: "23BB44927A6ADFDB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/build_barracks"
+				criterion: ""
+				id: "655AE62C7D74B325"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2163E67B8FBA5076"]
+			id: "36FCB2EF22B1A087"
+			rewards: [{
+				auto: "no_toast"
+				id: "7D978BAAAA336AC9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/build_barracks_tower"
+				criterion: ""
+				id: "6642C50D649D35D9"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["36FCB2EF22B1A087"]
+			id: "6948A5C173F0EC78"
+			rewards: [{
+				auto: "no_toast"
+				id: "7DBAA4725712E7E6"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:military/build_all_barracks_towers"
+				criterion: ""
+				id: "4C02646AB9CE1F46"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["455FB7FF948ADB4F"]
+			id: "00B9EF851279CAE6"
+			rewards: [{
+				auto: "no_toast"
+				id: "4EA490EFF655D980"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:military/build_combat_academy"
+				criterion: ""
+				id: "515654279BFE96AF"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

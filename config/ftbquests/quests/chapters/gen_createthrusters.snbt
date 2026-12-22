@@ -1,0 +1,580 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_createthrusters"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "createthrusters:analogue_contraption_controller"
+	}
+	id: "1DA5F4B58337D6FC"
+	images: [ ]
+	order_index: 109
+	quest_links: [ ]
+	quests: [
+		{
+			id: "48216334E19E5C48"
+			rewards: [{
+				auto: "no_toast"
+				id: "399EAB7DB1299B42"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:gadgets_and_gizmos"
+				criterion: ""
+				id: "535926EDB65780FC"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "2C1DBB37402928E0"
+			rewards: [{
+				auto: "no_toast"
+				id: "05AD506A7780211F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "createthrusters:advanced_contraption_controller"
+				criterion: ""
+				id: "46817C5778FC2912"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "003070201940608A"
+			rewards: [{
+				auto: "no_toast"
+				id: "24788354901584A1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:claw"
+				criterion: ""
+				id: "2C679860A9F0AE7A"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "3144D95E668626AC"
+			rewards: [{
+				auto: "no_toast"
+				id: "558CA02EA2EA9D5A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "createthrusters:perpetual_engine"
+				criterion: ""
+				id: "11D99CC77DE6E1F9"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "080D8638A5C3CA7E"
+			rewards: [{
+				auto: "no_toast"
+				id: "2F18EBE02FC44209"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:physics_staff"
+				criterion: ""
+				id: "08D62538FF8B094E"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["080D8638A5C3CA7E"]
+			id: "56F76DEEA3F4F8DB"
+			rewards: [{
+				auto: "no_toast"
+				id: "177607F58EF9F001"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "createthrusters:physics_goggles"
+				criterion: ""
+				id: "4AD5328C5EFA5322"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "18C67D20C96026B8"
+			rewards: [{
+				auto: "no_toast"
+				id: "4E6F7FFBFD11B890"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:servo_bearing"
+				criterion: ""
+				id: "017348B42F9539C9"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["18C67D20C96026B8"]
+			id: "3930C4C546BAD95E"
+			rewards: [{
+				auto: "no_toast"
+				id: "102F51BB6C073EF6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:vector_bearing"
+				criterion: ""
+				id: "35C8BFB03D297A79"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "2A398AF68EE40044"
+			rewards: [{
+				auto: "no_toast"
+				id: "0F5E885461B225F7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_riieno"
+				criterion: ""
+				id: "63891B18EF262490"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "0EA538E13DC6ED3F"
+			rewards: [{
+				auto: "no_toast"
+				id: "165EFDF4BB6EE628"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_bigjim"
+				criterion: ""
+				id: "55E421FED00BDABD"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "0CF3EC3FF71D6790"
+			rewards: [{
+				auto: "no_toast"
+				id: "0AB8634F2230CFE7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_christeroph"
+				criterion: ""
+				id: "6A7C1AB509642CAF"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "3CFAB5D2E37B415B"
+			rewards: [{
+				auto: "no_toast"
+				id: "6D8830D1936FB5F7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_djrag"
+				criterion: ""
+				id: "5B355063014AE815"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "0C6782742C57ABC3"
+			rewards: [{
+				auto: "no_toast"
+				id: "2A4171BF3D06B4CF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_goshva"
+				criterion: ""
+				id: "5B4EB5794E85F848"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "412932814A62A459"
+			rewards: [{
+				auto: "no_toast"
+				id: "1F0A96F19D6A99E8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_rayray"
+				criterion: ""
+				id: "7D34C4C2167C0BA7"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "2EC9ED5CC7C68079"
+			rewards: [{
+				auto: "no_toast"
+				id: "11A1ECD34332C99F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_waniiii"
+				criterion: ""
+				id: "676B3E7490EA45DE"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2A398AF68EE40044"]
+			id: "22B32F2BE103B93E"
+			rewards: [{
+				auto: "no_toast"
+				id: "1D84B7068C54E47F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:special_thanks_zelaux"
+				criterion: ""
+				id: "5970FD0126C126AA"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["48216334E19E5C48"]
+			id: "5248CF8C2384DFD0"
+			rewards: [{
+				auto: "no_toast"
+				id: "6780815213054F4E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:thruster"
+				criterion: ""
+				id: "6B4CD16F592D8A92"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5248CF8C2384DFD0"]
+			id: "3D17B17695F0DD91"
+			rewards: [{
+				auto: "no_toast"
+				id: "6BFDE2B99B21F27B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "createthrusters:ion_thruster"
+				criterion: ""
+				id: "1AFEB2152CEDBF3F"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5248CF8C2384DFD0"]
+			id: "7E9D4AAA541FCC82"
+			rewards: [{
+				auto: "no_toast"
+				id: "0D4A3047FF5DF635"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_haunting_t1"
+				criterion: ""
+				id: "798724AA66FD97C4"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7E9D4AAA541FCC82"]
+			id: "777EF06A0357410D"
+			rewards: [{
+				auto: "no_toast"
+				id: "3CD175EC6F7E5EF3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_haunting_t2"
+				criterion: ""
+				id: "2F355105CE6DC703"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["777EF06A0357410D"]
+			id: "643A90120543C80A"
+			rewards: [{
+				auto: "no_toast"
+				id: "4AE3BB219ED64CCD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_haunting_t3"
+				criterion: ""
+				id: "375B0D0627338196"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["643A90120543C80A"]
+			id: "767E5E02938D6D0E"
+			rewards: [{
+				auto: "no_toast"
+				id: "03C02B5EC24452B9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_haunting_t4"
+				criterion: ""
+				id: "43B69841C7F47D70"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5248CF8C2384DFD0"]
+			id: "0F83816281FFF859"
+			rewards: [{
+				auto: "no_toast"
+				id: "18F81A53BC461A43"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smelting_t1"
+				criterion: ""
+				id: "291DB91D5167DE26"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0F83816281FFF859"]
+			id: "488B822B738B89FC"
+			rewards: [{
+				auto: "no_toast"
+				id: "57CA15215B00A7A2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smelting_t2"
+				criterion: ""
+				id: "18EEEF441BDE58B6"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["488B822B738B89FC"]
+			id: "44EA8BF51AA87987"
+			rewards: [{
+				auto: "no_toast"
+				id: "071533160CF19576"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smelting_t3"
+				criterion: ""
+				id: "371B7B63DA7F9E6E"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["44EA8BF51AA87987"]
+			id: "5B593E8754AADC2E"
+			rewards: [{
+				auto: "no_toast"
+				id: "14275F34183A6D70"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smelting_t4"
+				criterion: ""
+				id: "58798F7785C74803"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5248CF8C2384DFD0"]
+			id: "6D8A35663546F890"
+			rewards: [{
+				auto: "no_toast"
+				id: "4B167496F6EA6D57"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smoking_t1"
+				criterion: ""
+				id: "71B3D777BED9B8F7"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6D8A35663546F890"]
+			id: "2B98F085CE9A695A"
+			rewards: [{
+				auto: "no_toast"
+				id: "429B01FD629A7D59"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smoking_t2"
+				criterion: ""
+				id: "7186341BD60BFB9F"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2B98F085CE9A695A"]
+			id: "07154EFB9A90C8BC"
+			rewards: [{
+				auto: "no_toast"
+				id: "019E4582BCAB9E9F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smoking_t3"
+				criterion: ""
+				id: "4740B3F1DED9B575"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["07154EFB9A90C8BC"]
+			id: "0A6581013EFFA362"
+			rewards: [{
+				auto: "no_toast"
+				id: "49414811FFD2FAAA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:processing_upgrade_smoking_t4"
+				criterion: ""
+				id: "1D5ED08686DD5B07"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5248CF8C2384DFD0"]
+			id: "2D53EE2B852F3E81"
+			rewards: [{
+				auto: "no_toast"
+				id: "6DCB021CBEE7288F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "createthrusters:small_thruster"
+				criterion: ""
+				id: "1C200523882C28CC"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 13.5d
+		}
+	]
+}

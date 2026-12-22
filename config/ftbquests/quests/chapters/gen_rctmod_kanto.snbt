@@ -1,0 +1,804 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_rctmod_kanto"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "rctmod:trainer_card"
+	}
+	id: "1D00A676CA831C51"
+	images: [ ]
+	order_index: 113
+	quest_links: [ ]
+	quests: [
+		{
+			id: "27079B9089765F45"
+			rewards: [{
+				auto: "no_toast"
+				id: "30183F2D5461E74F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_any"
+				criterion: ""
+				id: "0D572DB19E9D11E4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27079B9089765F45"]
+			id: "1E8F4631D07D7F79"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "023DD05BEE130252"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_normal"
+				criterion: ""
+				id: "209AA5FCFCF3D553"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["27079B9089765F45"]
+			id: "7F35D0CAC19BF7DC"
+			rewards: [{
+				auto: "no_toast"
+				id: "007A3153B81FFD63"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_brock"
+				criterion: ""
+				id: "6D74A7DBBE0B6881"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7F35D0CAC19BF7DC"]
+			id: "06866741FCE381C1"
+			rewards: [{
+				auto: "no_toast"
+				id: "0874C623B0C245AB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_archer_1"
+				criterion: ""
+				id: "4F88589926D2FF5B"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["06866741FCE381C1"]
+			id: "52D23E2156BAD158"
+			rewards: [{
+				auto: "no_toast"
+				id: "7EB176976045AB20"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_terry_1"
+				criterion: ""
+				id: "4034F127DE484AF5"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["52D23E2156BAD158"]
+			id: "2E861F79BA596CBF"
+			rewards: [{
+				auto: "no_toast"
+				id: "20E50927D101C3D0"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_misty"
+				criterion: ""
+				id: "25FF5BC14FEB5266"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2E861F79BA596CBF"]
+			id: "3A04E25F031748A7"
+			rewards: [{
+				auto: "no_toast"
+				id: "4194C6D02AB84B85"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_trainer_brendan_1"
+				criterion: ""
+				id: "06987B43F47B54B3"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3A04E25F031748A7"]
+			id: "1830225E630045A1"
+			rewards: [{
+				auto: "no_toast"
+				id: "34C7DD0BA290CC40"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_lt_surge"
+				criterion: ""
+				id: "5D4223BC3AC7DD86"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1830225E630045A1"]
+			id: "15D5DD997D87E056"
+			rewards: [{
+				auto: "no_toast"
+				id: "090FADA771D5F86C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_erika"
+				criterion: ""
+				id: "0A334832F80E1B72"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["15D5DD997D87E056"]
+			id: "294AD0FD3F0F8381"
+			rewards: [{
+				auto: "no_toast"
+				id: "7415E102A65F66A5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_boss_giovanni_1"
+				criterion: ""
+				id: "3713E6AD6C1821C5"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["294AD0FD3F0F8381"]
+			id: "7DF3F592EC086419"
+			rewards: [{
+				auto: "no_toast"
+				id: "29C75548D503C3B8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_terry_2"
+				criterion: ""
+				id: "130F48CBF962BAB0"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7DF3F592EC086419"]
+			id: "20B9FB872DF3E563"
+			rewards: [{
+				auto: "no_toast"
+				id: "464B045FABBD12CB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_archer_and_ariana"
+				criterion: ""
+				id: "5CEAA118F9A8DA3F"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["20B9FB872DF3E563"]
+			id: "79DE50DE3A105AB3"
+			rewards: [{
+				auto: "no_toast"
+				id: "326008175C433841"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_boss_giovanni_2"
+				criterion: ""
+				id: "4A738653A83E1418"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["79DE50DE3A105AB3"]
+			id: "60F4F15207677745"
+			rewards: [{
+				auto: "no_toast"
+				id: "58EA46301A219EB2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_sabrina"
+				criterion: ""
+				id: "233E23801E1636EE"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["60F4F15207677745"]
+			id: "3E29F7AD6D023563"
+			rewards: [{
+				auto: "no_toast"
+				id: "54AD3F39C395159D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_trainer_brendan_2"
+				criterion: ""
+				id: "420715793E7B709A"
+				type: "advancement"
+			}]
+			x: 19.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3E29F7AD6D023563"]
+			id: "6F92D8401A18F1A6"
+			rewards: [{
+				auto: "no_toast"
+				id: "0F240661BCB6EAE3"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_koga"
+				criterion: ""
+				id: "01A33EB756401F0D"
+				type: "advancement"
+			}]
+			x: 21.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6F92D8401A18F1A6"]
+			id: "6F121C603AFC6CCC"
+			rewards: [{
+				auto: "no_toast"
+				id: "5B9B6F4B1478041D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_trainer_may"
+				criterion: ""
+				id: "44ECE9240859ED54"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6F121C603AFC6CCC"]
+			id: "1D106F186AD7DA62"
+			rewards: [{
+				auto: "no_toast"
+				id: "133A59A77C433235"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_blaine"
+				criterion: ""
+				id: "7E6E4CA22C290D30"
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1D106F186AD7DA62"]
+			id: "42EA47649F14A8B6"
+			rewards: [{
+				auto: "no_toast"
+				id: "7A94ADD47850463A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_archer_3"
+				criterion: ""
+				id: "69B075513552542C"
+				type: "advancement"
+			}]
+			x: 25.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["42EA47649F14A8B6"]
+			id: "7446BADC93EAC082"
+			rewards: [{
+				auto: "no_toast"
+				id: "7243900C7AA8B5DE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_ariana_2"
+				criterion: ""
+				id: "3B6024B3B3141032"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7446BADC93EAC082"]
+			id: "7E043C62541865C7"
+			rewards: [{
+				auto: "no_toast"
+				id: "1C7795EB38718DEF"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_boss_giovanni_3"
+				criterion: ""
+				id: "590AA4580B9A4FAD"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7E043C62541865C7"]
+			id: "48B8765560385057"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "3AEE0A6A7968C8BA"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_team_rocket"
+				criterion: ""
+				id: "3F80F377BCEFBD85"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7E043C62541865C7"]
+			id: "54C913DE40834BD8"
+			rewards: [{
+				auto: "no_toast"
+				id: "3BE0675AF014FF24"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_clair"
+				criterion: ""
+				id: "07E2C5A90789F61D"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["54C913DE40834BD8"]
+			id: "0E06F46F1E60B79D"
+			rewards: [{
+				auto: "no_toast"
+				id: "48B81D46D799B0EC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_terry_4"
+				criterion: ""
+				id: "3C93CC9704E91333"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0E06F46F1E60B79D"]
+			id: "6A22EC466117FCB3"
+			rewards: [{
+				auto: "no_toast"
+				id: "5A36A3C5F59D4D12"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_trainer_brendan_3"
+				criterion: ""
+				id: "25142967719EDE03"
+				type: "advancement"
+			}]
+			x: 33.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "7FDA8EF2F374665F"
+			rewards: [{
+				auto: "no_toast"
+				id: "53DB0B2DBB056E2E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_agatha"
+				criterion: ""
+				id: "071F85EA7EC0EC98"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "01D496B460B49423"
+			rewards: [{
+				auto: "no_toast"
+				id: "2140BC2B50E8282A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_bruno"
+				criterion: ""
+				id: "505D9BA42491A470"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "29E56103F8A8CD91"
+			rewards: [{
+				auto: "no_toast"
+				id: "26F9F820F6C9749B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_kanto"
+				criterion: ""
+				id: "388198BF099106CF"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["29E56103F8A8CD91"]
+			id: "103A38AF738FF9B4"
+			rewards: [{
+				auto: "no_toast"
+				id: "346B4B0D00D136BD"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_champion_terry"
+				criterion: ""
+				id: "7EB742CC407F0113"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["103A38AF738FF9B4"]
+			id: "7FF5B7689D21DC2F"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "1CC914F962C6B948"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_trainer_red"
+				criterion: ""
+				id: "7B676D6682559BB8"
+				type: "advancement"
+			}]
+			x: 37.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7FF5B7689D21DC2F"]
+			id: "030C109508C53DA2"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "0F1EA3B8C4CC0314"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_all_rival"
+				criterion: ""
+				id: "0FA10890588BE85F"
+				type: "advancement"
+			}]
+			x: 39.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "0B67FFCB778E1C4F"
+			rewards: [{
+				auto: "no_toast"
+				id: "647C7B474AE41CC8"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_lance"
+				criterion: ""
+				id: "121A419003DC956A"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "5245690A214C8062"
+			rewards: [{
+				auto: "no_toast"
+				id: "422F3CD480AE620C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_elite_four_lorelei"
+				criterion: ""
+				id: "4C2139C9AFB01EA7"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "2C71137F54D341B6"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4EE8B5C9DFA89891"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_archer_4"
+				criterion: ""
+				id: "32DFE9E4EE08099B"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A22EC466117FCB3"]
+			id: "558518674385E6F0"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "0CFABEA81414A525"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_ariana_3"
+				criterion: ""
+				id: "54832EAB40C232B4"
+				type: "advancement"
+			}]
+			x: 34.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6F121C603AFC6CCC"]
+			id: "1BDFBF8B053AF981"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "75DF9B11EA8F3A9B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rival_terry_3"
+				criterion: ""
+				id: "03D41C29722A0C36"
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79DE50DE3A105AB3"]
+			id: "57555F3BEAEFC175"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "0535A6F6D231C412"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_archer_2"
+				criterion: ""
+				id: "43903D4215D73D93"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["79DE50DE3A105AB3"]
+			id: "629AC25A90456B1A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "5BE7217DBC72829F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_rocket_admin_ariana_1"
+				criterion: ""
+				id: "03C25205CE9BEA7B"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15D5DD997D87E056"]
+			id: "4F22A732CDA20B55"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "03593E9588919F12"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_leader_giovanni"
+				criterion: ""
+				id: "47530ECFA3A2C9EC"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27079B9089765F45"]
+			id: "41B7CA44A76EF77B"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "0B37611385084392"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "rctmod:trainers/kill_any"
+				criterion: ""
+				id: "1B5B9653826BF9F2"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["27079B9089765F45"]
+			id: "4BC2DFF122B7F76A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "635650628A32AB3E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "rctmod:trainers/zoom_graph"
+				criterion: ""
+				id: "7A63207159E448DD"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

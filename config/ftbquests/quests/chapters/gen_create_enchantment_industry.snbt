@@ -1,0 +1,616 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_create_enchantment_industry"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "create_enchantment_industry:experience_bucket"
+	}
+	id: "71A5C6E36E5FA50B"
+	images: [ ]
+	order_index: 105
+	quest_links: [ ]
+	quests: [
+		{
+			id: "00A472A7F8A60DE8"
+			rewards: [{
+				auto: "no_toast"
+				id: "7C4506096E966BCC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:root"
+				criterion: ""
+				id: "1513F2C632FDBFDE"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00A472A7F8A60DE8"]
+			id: "174063365C870D2D"
+			rewards: [{
+				auto: "no_toast"
+				id: "7B18F1F918443B36"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:experienced_engineer"
+				criterion: ""
+				id: "480F8D663F4127C9"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["174063365C870D2D"]
+			id: "5F5704B45063958C"
+			rewards: [{
+				auto: "no_toast"
+				id: "6E7B03D6B4BA9432"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:blaze_enchantery"
+				criterion: ""
+				id: "5D3A4775A18B1920"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5F5704B45063958C"]
+			id: "3149F18DA0A07CB3"
+			rewards: [{
+				auto: "no_toast"
+				id: "6CF1D6C21639FFF5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:blazing_enchantment"
+				criterion: ""
+				id: "2FFB4AB2AAF53842"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3149F18DA0A07CB3"]
+			id: "703BDAE363F0D8C3"
+			rewards: [{
+				auto: "no_toast"
+				id: "5E6A05142604B3BB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:sigil_forging"
+				criterion: ""
+				id: "121B1AE96F8FE0CD"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["703BDAE363F0D8C3"]
+			id: "7026685913AFEAF4"
+			rewards: [{
+				auto: "no_toast"
+				id: "16B0410CAC8D85A5"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:thousand_runes"
+				criterion: ""
+				id: "2BA070E17AA4E469"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5F5704B45063958C"]
+			id: "147DEB547F339553"
+			rewards: [{
+				auto: "no_toast"
+				id: "5B702DC5D1D8A4C6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:legacy_ignition"
+				criterion: ""
+				id: "138A8DD13EB00608"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["147DEB547F339553"]
+			id: "6E1905825E5CFF5C"
+			rewards: [{
+				auto: "no_toast"
+				id: "3944BEAA7CB1DDE8"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:thousandfold_everchant"
+				criterion: ""
+				id: "713407057C48A65A"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["174063365C870D2D"]
+			id: "6C739F5D9E0E1154"
+			rewards: [{
+				auto: "no_toast"
+				id: "540E8ECB2529238A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:born_talent_of_fire"
+				criterion: ""
+				id: "747198F8D458793A"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6C739F5D9E0E1154"]
+			id: "2EAEC81D7D5D5F18"
+			rewards: [{
+				auto: "no_toast"
+				id: "48D3398AF221A7AC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:blazing_fusion"
+				criterion: ""
+				id: "563E5E300F4627F3"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2EAEC81D7D5D5F18"]
+			id: "410AE48E41EC2CB8"
+			rewards: [{
+				auto: "no_toast"
+				id: "757BEC7468103B96"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:sigil_casting"
+				criterion: ""
+				id: "055C2730A0B184A9"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["410AE48E41EC2CB8"]
+			id: "2332235C5E5974B1"
+			rewards: [{
+				auto: "no_toast"
+				id: "0E8EDFBAA6713083"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:magic_unbinding"
+				criterion: ""
+				id: "70F5C278DE254078"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2332235C5E5974B1"]
+			id: "71A5C4FA25C6828E"
+			rewards: [{
+				auto: "no_toast"
+				id: "59791F70EC0CABCB"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:blazing_centurion"
+				criterion: ""
+				id: "5B8E052ADE0B3261"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["174063365C870D2D"]
+			id: "04A42B7283D19487"
+			rewards: [{
+				auto: "no_toast"
+				id: "191DF6975C57F2B8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:copiable_masterpiece"
+				criterion: ""
+				id: "145F39A05DEB775D"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["04A42B7283D19487"]
+			id: "319DC62864B038BD"
+			rewards: [{
+				auto: "no_toast"
+				id: "30BDBF45E63483C1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:copiable_mystery"
+				criterion: ""
+				id: "1C8E1D903DC14B81"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["319DC62864B038BD"]
+			id: "5E524718B3277137"
+			rewards: [{
+				auto: "no_toast"
+				id: "759E917E7C6191E8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:brand_registry"
+				criterion: ""
+				id: "23574D4F64EE39B7"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5E524718B3277137"]
+			id: "712D1F29EC472FB7"
+			rewards: [{
+				auto: "no_toast"
+				id: "4A01143E52EF974E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:great_publisher"
+				criterion: ""
+				id: "18306EA723E5C51B"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5E524718B3277137"]
+			id: "0DFA3FF9EA3BE8CE"
+			rewards: [{
+				auto: "no_toast"
+				id: "54D80EDAB1FA35A6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:supply_chain_refactor"
+				criterion: ""
+				id: "549155A8CA7CC1A7"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0DFA3FF9EA3BE8CE"]
+			id: "32D614F526659F16"
+			rewards: [{
+				auto: "no_toast"
+				id: "450640A1703978FB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:assembly_aesthetics"
+				criterion: ""
+				id: "7787FA9192CBCF45"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["174063365C870D2D"]
+			id: "67AF18D75C54FC6F"
+			rewards: [{
+				auto: "no_toast"
+				id: "76A467F7ED849A47"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:gone_with_the_foil"
+				criterion: ""
+				id: "37ECB0A30BC06AF9"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["67AF18D75C54FC6F"]
+			id: "258591D780124D71"
+			rewards: [{
+				auto: "no_toast"
+				id: "1852FAA1FECD1945"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:experienced_recycler"
+				criterion: ""
+				id: "012FBFBBC8115B14"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["67AF18D75C54FC6F"]
+			id: "3BAF35BC3125620F"
+			rewards: [{
+				auto: "no_toast"
+				id: "3CB2178276EFA538"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:grind_to_polish"
+				criterion: ""
+				id: "13CC8D6FFD7D483D"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["174063365C870D2D"]
+			id: "32CC3AF6CF31F3D9"
+			rewards: [{
+				auto: "no_toast"
+				id: "3FF950DF38DE4B30"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:lightning_catalysis"
+				criterion: ""
+				id: "2E7B730ED987F080"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["32CC3AF6CF31F3D9"]
+			id: "52B6FEA064E0887D"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "43616360DACEDED7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:osha_violation"
+				criterion: ""
+				id: "68E90099E808715C"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32CC3AF6CF31F3D9"]
+			id: "4E0C3DEA6A12FDC3"
+			rewards: [{
+				auto: "no_toast"
+				id: "5C4A3783E9F82BDC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:probability_spike"
+				criterion: ""
+				id: "724C81E86481662F"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4E0C3DEA6A12FDC3"]
+			id: "6E549B98671EC632"
+			rewards: [{
+				auto: "no_toast"
+				id: "42CDA82FE5989441"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:transcendent_overclock"
+				criterion: ""
+				id: "7FEB800B5824054B"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6E549B98671EC632"]
+			id: "17B280B8D759A9F5"
+			rewards: [{
+				auto: "no_toast"
+				id: "41FBE859EF7AE665"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:paradox_fusion"
+				criterion: ""
+				id: "6540A052E8C1D36E"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["17B280B8D759A9F5"]
+			id: "3FFC8F027F4B539A"
+			rewards: [{
+				auto: "no_toast"
+				id: "4CA490F287670D2C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:omni_enchanter"
+				criterion: ""
+				id: "5B69A12B28F8CC54"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["174063365C870D2D"]
+			id: "4E6565DC700B7A04"
+			rewards: [{
+				auto: "no_toast"
+				id: "0E58BB58BE29FE5C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:spirit_taking"
+				criterion: ""
+				id: "7F2801A865DF9F74"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4E6565DC700B7A04"]
+			id: "40CAABB1A0A24CFB"
+			rewards: [{
+				auto: "no_toast"
+				id: "2A2492DE12ED751E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:spiritual_return"
+				criterion: ""
+				id: "1B4C5DB737EDAC87"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["40CAABB1A0A24CFB"]
+			id: "353048168C9B2A1A"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "147FF2252872CACA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "create_enchantment_industry:a_shower_experience"
+				criterion: ""
+				id: "79FD4E28135283CC"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["40CAABB1A0A24CFB"]
+			id: "781098F23A074352"
+			rewards: [{
+				auto: "no_toast"
+				id: "3563525ED83F1BB4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "create_enchantment_industry:lumen_nexus"
+				criterion: ""
+				id: "22F9E4926239CC1A"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+	]
+}

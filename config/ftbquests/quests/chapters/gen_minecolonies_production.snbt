@@ -1,0 +1,502 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_minecolonies_production"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "minecolonies:blockhutbuilder"
+	}
+	id: "07E37909AF538DBB"
+	images: [ ]
+	order_index: 101
+	quest_links: [ ]
+	quests: [
+		{
+			id: "10C833BB730B1DDB"
+			rewards: [{
+				auto: "no_toast"
+				id: "212025519B7C48BD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/root"
+				criterion: ""
+				id: "5B7C279CBC43995B"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "63FC5913E376F6DE"
+			rewards: [{
+				auto: "no_toast"
+				id: "49DAF187E236CE35"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_cook"
+				criterion: ""
+				id: "6A2B93B505ABD945"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["63FC5913E376F6DE"]
+			id: "242B0A0B7BD08215"
+			rewards: [{
+				auto: "no_toast"
+				id: "3FDF6A601EB4EB36"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_baker"
+				criterion: ""
+				id: "6F5BD8DEBE118198"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "02972E07B4DF7AE6"
+			rewards: [{
+				auto: "no_toast"
+				id: "667A542F3875E7AF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_farmer"
+				criterion: ""
+				id: "127A0B7D09B53CC0"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02972E07B4DF7AE6"]
+			id: "48BAB2BC2AB08596"
+			rewards: [{
+				auto: "no_toast"
+				id: "54D722C699187636"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecolonies:production/build_all_herders"
+				criterion: ""
+				id: "1D12A2527BE11D3C"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["02972E07B4DF7AE6"]
+			id: "2E1EDB8C6401B66B"
+			rewards: [{
+				auto: "no_toast"
+				id: "419E0232F887B391"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_composter"
+				criterion: ""
+				id: "38C5C157F85BDBA6"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2E1EDB8C6401B66B"]
+			id: "5A82CC1E90615E0A"
+			rewards: [{
+				auto: "no_toast"
+				id: "203FDD7E159967A6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_florist"
+				criterion: ""
+				id: "2C9664C2D40A0ACF"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02972E07B4DF7AE6"]
+			id: "64BE2D11A9FC5749"
+			rewards: [{
+				auto: "no_toast"
+				id: "730DDE19B3FFF459"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/max_fields"
+				criterion: ""
+				id: "74F354EF6AD3CBA8"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "38BC01058958F5F2"
+			rewards: [{
+				auto: "no_toast"
+				id: "497C6393D36A6D62"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_fisherman"
+				criterion: ""
+				id: "4ED2265B7FC26AF4"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "41514B4C06590A55"
+			rewards: [{
+				auto: "no_toast"
+				id: "7EAC4F37760828CF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_library"
+				criterion: ""
+				id: "6389CEC4517DD43B"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["41514B4C06590A55"]
+			id: "62C0CA2D5149AF45"
+			rewards: [{
+				auto: "no_toast"
+				id: "5F56817F2C2AD957"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_enchanter"
+				criterion: ""
+				id: "2B061C74B364DA9F"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "6AAEAD5D67AFB887"
+			rewards: [{
+				auto: "no_toast"
+				id: "397A75AAAFC6EAC0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_lumberjack"
+				criterion: ""
+				id: "3CE0717036E258B7"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "5D0885FAA4D68E08"
+			rewards: [{
+				auto: "no_toast"
+				id: "52AB02CB1CACACA9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_miner"
+				criterion: ""
+				id: "305E6843407683A8"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5D0885FAA4D68E08"]
+			id: "082775C91D36FA4B"
+			rewards: [{
+				auto: "no_toast"
+				id: "398A3B571277BB43"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/deep_mine"
+				criterion: ""
+				id: "3E17D4F64CCF3084"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["10C833BB730B1DDB"]
+			id: "1F981F059B28A3DA"
+			rewards: [{
+				auto: "no_toast"
+				id: "754BE377FBBDE2D9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_warehouse"
+				criterion: ""
+				id: "58A9BD771826DE9C"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1F981F059B28A3DA"]
+			id: "23C5A3F9D31BCE21"
+			rewards: [{
+				auto: "no_toast"
+				id: "7245609FA447E7DC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_delivery_person"
+				criterion: ""
+				id: "5508DBB2FD867792"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["23C5A3F9D31BCE21"]
+			id: "58F3D6A93AC314D3"
+			rewards: [{
+				auto: "no_toast"
+				id: "2B71249C7AF3053F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_sawmill"
+				criterion: ""
+				id: "32D55C4180A1D95C"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "6CCA3BAE1DF6FBA9"
+			rewards: [{
+				auto: "no_toast"
+				id: "1A8993B3A6EED321"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/building_add_recipe_door"
+				criterion: ""
+				id: "757CC5B001C20829"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "09F2504217A08CA5"
+			rewards: [{
+				auto: "no_toast"
+				id: "37E3FA74BBF4DEC9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_blacksmith"
+				criterion: ""
+				id: "271118DE9B3285DF"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "79572DEEA0AFA2D3"
+			rewards: [{
+				auto: "no_toast"
+				id: "178D5D735173A644"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_crusher"
+				criterion: ""
+				id: "6E70376DDB3D74CC"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "41712AEAB5027C6E"
+			rewards: [{
+				auto: "no_toast"
+				id: "301E936870AD2112"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_sifter"
+				criterion: ""
+				id: "3E0C00A2A869CEC1"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "1574C2D334B8FD58"
+			rewards: [{
+				auto: "no_toast"
+				id: "1A6D42050EB22EED"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_smeltery"
+				criterion: ""
+				id: "57C95B9B6CB01A0F"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1574C2D334B8FD58"]
+			id: "7C19B27D22BB41C8"
+			rewards: [{
+				auto: "no_toast"
+				id: "114201612BFE1426"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_smeltery_3"
+				criterion: ""
+				id: "12FC2DAFDF29F07D"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7C19B27D22BB41C8"]
+			id: "007CE419153AA531"
+			rewards: [{
+				auto: "no_toast"
+				id: "493F0B18D5E08556"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_smeltery_5"
+				criterion: ""
+				id: "5A4B919EF894C5D8"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "6A5EA2798FCF5B65"
+			rewards: [{
+				auto: "no_toast"
+				id: "1B301D580F621D34"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_stone_smeltery"
+				criterion: ""
+				id: "7CCDB916E2F5FBA6"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["58F3D6A93AC314D3"]
+			id: "6B628A43D2C972C3"
+			rewards: [{
+				auto: "no_toast"
+				id: "4C516A3F92606349"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/build_stonemason"
+				criterion: ""
+				id: "065F28089F5875D7"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["23C5A3F9D31BCE21"]
+			id: "2FDF1CFC963AA8EE"
+			rewards: [{
+				auto: "no_toast"
+				id: "351832F38EFF0569"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "minecolonies:production/post_and_stash"
+				criterion: ""
+				id: "6398ADBC6E4C1D48"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+	]
+}

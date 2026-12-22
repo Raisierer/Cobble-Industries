@@ -1,0 +1,1150 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_cobblemon"
+	group: "3273395335DA69F8"
+	icon: {
+		components: {
+			"minecraft:custom_model_data": 1
+		}
+		id: "cobblemon:link_cable"
+	}
+	id: "743F012ECD70EA33"
+	images: [ ]
+	order_index: 111
+	quest_links: [ ]
+	quests: [
+		{
+			id: "02FAF0823EEB9E9B"
+			rewards: [{
+				auto: "no_toast"
+				id: "582417096F7E4937"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:root"
+				criterion: ""
+				id: "14205104F35BE905"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FAF0823EEB9E9B"]
+			id: "502FC77308B960D8"
+			rewards: [{
+				auto: "no_toast"
+				id: "078E5FB419062CE8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/root_agriculture"
+				criterion: ""
+				id: "5A8798157E46060A"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["502FC77308B960D8"]
+			id: "768EE869CC8C4A6C"
+			rewards: [{
+				auto: "no_toast"
+				id: "1EB45F5CD13AE4D7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/harvest_apricorn"
+				criterion: ""
+				id: "24C0976F495B9119"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["768EE869CC8C4A6C"]
+			id: "3BE8A8037C6B8C81"
+			rewards: [{
+				auto: "no_toast"
+				id: "4259A5543C5C0E33"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/place_campfire_pot"
+				criterion: ""
+				id: "5C3424A7519E277C"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["3BE8A8037C6B8C81"]
+			id: "3C2B5DF7A81B4CC7"
+			rewards: [{
+				auto: "no_toast"
+				id: "3F0E97713C2EF2D0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_medicinal_brew"
+				criterion: ""
+				id: "3E89E21871807BEF"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3C2B5DF7A81B4CC7"]
+			id: "5E33AE3A5368E5A2"
+			rewards: [{
+				auto: "no_toast"
+				id: "48F23300F6DCDCDB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_potion"
+				criterion: ""
+				id: "76EF93464203ABFC"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["5E33AE3A5368E5A2"]
+			id: "366268C9BA692622"
+			rewards: [{
+				auto: "no_toast"
+				id: "2FB46FB2C43C1F11"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_full_restore"
+				criterion: ""
+				id: "67C87257E592834E"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["366268C9BA692622"]
+			id: "47745CC7A051F9A5"
+			rewards: [{
+				auto: "no_toast"
+				id: "38733F6789FF2737"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_all_potions"
+				criterion: ""
+				id: "2C2FF7F5011FC677"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3BE8A8037C6B8C81"]
+			id: "14D343238B5749D9"
+			rewards: [{
+				auto: "no_toast"
+				id: "4B9DD692B568EE9B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/cook_all_ev_mochi"
+				criterion: ""
+				id: "340DD5C197B5E901"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["14D343238B5749D9"]
+			id: "5BB994B304B4FA98"
+			rewards: [{
+				auto: "no_toast"
+				id: "2E295690EEF7A240"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/cook_all_regional_delicacies"
+				criterion: ""
+				id: "715FFD268443BEEA"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["3BE8A8037C6B8C81"]
+			id: "0A183C86FA6589B4"
+			rewards: [{
+				auto: "no_toast"
+				id: "641625944ABF8481"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/cook_poke_snack"
+				criterion: ""
+				id: "0248CD0BE6A95C61"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3BE8A8037C6B8C81"]
+			id: "1685B81F69167973"
+			rewards: [{
+				auto: "no_toast"
+				id: "29A5CF15A6625E31"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_exp_candy"
+				criterion: ""
+				id: "54359DD69A0547A8"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["1685B81F69167973"]
+			id: "486442689945A35E"
+			rewards: [{
+				auto: "no_toast"
+				id: "5BE447F225FF2065"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_iv_candy"
+				criterion: ""
+				id: "516D4D0CED5EAC62"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["768EE869CC8C4A6C"]
+			id: "3909CE5CCF610B8A"
+			rewards: [{
+				auto: "no_toast"
+				id: "14F763E7E7D0BE0D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/plant_all_apricorn_sprouts"
+				criterion: ""
+				id: "7A9167BC25C51A5C"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["502FC77308B960D8"]
+			id: "2CB591EB46B3D0FE"
+			rewards: [{
+				auto: "no_toast"
+				id: "2F1AC04928EDEEE2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_berry"
+				criterion: ""
+				id: "33DA84CFB50C70CF"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["2CB591EB46B3D0FE"]
+			id: "27C905F6C55F720E"
+			rewards: [{
+				auto: "no_toast"
+				id: "30785E71692BE372"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_mutated_berry"
+				criterion: ""
+				id: "35FB6CC646BA498C"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["27C905F6C55F720E"]
+			id: "24A28FD2050264DC"
+			rewards: [{
+				auto: "no_toast"
+				id: "63AE49485B8C93B0"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_all_berries"
+				criterion: ""
+				id: "5031110B4A9C9568"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["502FC77308B960D8"]
+			id: "47F21FB8F3D32276"
+			rewards: [{
+				auto: "no_toast"
+				id: "537481C5108B70DC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_revival_herb"
+				criterion: ""
+				id: "0D3D9C100C6F3116"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["47F21FB8F3D32276"]
+			id: "7A7459D49775AC8E"
+			rewards: [{
+				auto: "no_toast"
+				id: "5D68D630A83105C2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_revive"
+				criterion: ""
+				id: "7B4A6A92657A7567"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7A7459D49775AC8E"]
+			id: "2F563CA8BBC12336"
+			rewards: [{
+				auto: "no_toast"
+				id: "18E77E1324B904F0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_healing_machine"
+				criterion: ""
+				id: "465EAE0AA0B340D5"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["502FC77308B960D8"]
+			id: "342E7701DD394EA3"
+			rewards: [{
+				auto: "no_toast"
+				id: "279A91C7C9B84BE3"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_mint"
+				criterion: ""
+				id: "26A91989A2BE29FF"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["02FAF0823EEB9E9B"]
+			id: "58D48BA6CD01CA64"
+			rewards: [{
+				auto: "no_toast"
+				id: "36AD721F4522452F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:battle/root_battle"
+				criterion: ""
+				id: "4359DEC2461E65AB"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["02FAF0823EEB9E9B"]
+			id: "42B7DC70581C8F3F"
+			rewards: [{
+				auto: "no_toast"
+				id: "5C39748CFBE16575"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/root_catching"
+				criterion: ""
+				id: "5F350C5F2FAF02C7"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["42B7DC70581C8F3F"]
+			id: "647988C030478E6E"
+			rewards: [{
+				auto: "no_toast"
+				id: "2613598F4F5E4007"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/craft_basic_balls"
+				criterion: ""
+				id: "537EB4B9B867286D"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["647988C030478E6E"]
+			id: "70F0FCD74C70FDC0"
+			rewards: [{
+				auto: "no_toast"
+				id: "1C84063264F4E3D6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/craft_apricorn_balls"
+				criterion: ""
+				id: "60C223633CA619DF"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["70F0FCD74C70FDC0"]
+			id: "5060AA2C1DF676B8"
+			rewards: [{
+				auto: "no_toast"
+				id: "21C4580ECCA00DE2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/craft_ancient_balls"
+				criterion: ""
+				id: "005DF7A50B5BF38A"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5060AA2C1DF676B8"]
+			id: "54BD2389931BF3A3"
+			rewards: [{
+				auto: "no_toast"
+				id: "2FF3BD1745292F71"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/craft_all_balls"
+				criterion: ""
+				id: "437D32FA84EAB5C0"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["42B7DC70581C8F3F"]
+			id: "443DF7E866AD2962"
+			rewards: [{
+				auto: "no_toast"
+				id: "5A2DF8161C5560C9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/craft_pokedex"
+				criterion: ""
+				id: "231A5088A18FF7A7"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["443DF7E866AD2962"]
+			id: "26874D6BC774CA6E"
+			rewards: [{
+				auto: "no_toast"
+				id: "3313EAA1F4704C7A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/collect_all_vivillon"
+				criterion: ""
+				id: "192D25C857261994"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["26874D6BC774CA6E"]
+			id: "784F4E9F55A90961"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "3A3CED749606FAC5"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/collect_all_vivillon_full"
+				criterion: ""
+				id: "3075D1940BA732CD"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["42B7DC70581C8F3F"]
+			id: "11F6372AD9995D97"
+			rewards: [{
+				auto: "no_toast"
+				id: "22F2A2A74AB19210"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/craft_rod"
+				criterion: ""
+				id: "688CA09B387F112A"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["11F6372AD9995D97"]
+			id: "6445AB277D2FDBD6"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "36AE51AE958ED521"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/craft_master_rod"
+				criterion: ""
+				id: "6509DEE655DF665B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["11F6372AD9995D97"]
+			id: "684AF5CCAF3C8780"
+			rewards: [{
+				auto: "no_toast"
+				id: "64BD4E5B8A2D06A2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/use_poke_bait"
+				criterion: ""
+				id: "61D4D4D2A1D68778"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42B7DC70581C8F3F"]
+			id: "3A3E2A65FFFC8616"
+			rewards: [{
+				auto: "no_toast"
+				id: "5990DB245B56EEA0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_catch"
+				criterion: ""
+				id: "3F5B8CF19E58473B"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "1F83F9932CAC903F"
+			rewards: [{
+				auto: "no_toast"
+				id: "0289268907670417"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_alpha_catch"
+				criterion: ""
+				id: "0A71D33858556EF4"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1F83F9932CAC903F"]
+			id: "323079401EE165B3"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "7D1175779A83178D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/catch_alpha_wailord"
+				criterion: ""
+				id: "0805C48873037C95"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "30727B0223A7077F"
+			rewards: [{
+				auto: "no_toast"
+				id: "5C2B145E61718D41"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_evolution"
+				criterion: ""
+				id: "0EA7B1703E889EAF"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["30727B0223A7077F"]
+			id: "03F9869F23766262"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "7C7577E061A26E2C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/evolve_gholdengo_netherite"
+				criterion: ""
+				id: "73435D8BE9B09F17"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30727B0223A7077F"]
+			id: "7A1DBD5F0DC8F9EC"
+			rewards: [{
+				auto: "no_toast"
+				id: "68388A93990C82AA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/evolve_shedinja"
+				criterion: ""
+				id: "596BCA7346BFA506"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["30727B0223A7077F"]
+			id: "53AC2947F0C2A9DF"
+			rewards: [{
+				auto: "no_toast"
+				id: "1045D2095D98E0C4"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/max_level_baby"
+				criterion: ""
+				id: "07324B4D632D81D2"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "13A88A5A1FDE29D7"
+			rewards: [{
+				auto: "no_toast"
+				id: "5CA278BEC682051D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/first_shiny_catch"
+				criterion: ""
+				id: "58F40FD049BD6078"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "49EDF51D6D1DFEE6"
+			rewards: [{
+				auto: "no_toast"
+				id: "6BB5B197DADB9666"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/full_party"
+				criterion: ""
+				id: "1D724D9AEC0F1D2D"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["49EDF51D6D1DFEE6"]
+			id: "5192D0917CE1BBAF"
+			rewards: [{
+				auto: "no_toast"
+				id: "1F40C8CFEE845CE7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/use_pasture"
+				criterion: ""
+				id: "318A87098D26DF54"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5192D0917CE1BBAF"]
+			id: "68D9D9DAE9686CB6"
+			rewards: [{
+				auto: "no_toast"
+				id: "6812F4AB0093A50C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/interact_with_pokemon"
+				criterion: ""
+				id: "01BED61A8BD97CE4"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "5ED8B286F3C6D26A"
+			rewards: [{
+				auto: "no_toast"
+				id: "5C778058571A5848"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/ride_pokemon"
+				criterion: ""
+				id: "39D5AB6A7CEAF0F5"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5ED8B286F3C6D26A"]
+			id: "1BF30F9B73F2AFC3"
+			rewards: [{
+				auto: "no_toast"
+				id: "1F12FD5B8AED74BE"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/max_ride_stats"
+				criterion: ""
+				id: "6EE78F27B9592951"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "3B1D8819DA06DB59"
+			rewards: [{
+				auto: "no_toast"
+				id: "3A56C80F1F4ABAE3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/slather_saccharine"
+				criterion: ""
+				id: "10912BB54F58D8D0"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3A3E2A65FFFC8616"]
+			id: "36B58598373F31FC"
+			rewards: [{
+				auto: "no_toast"
+				id: "2DBCBE9377C95E0D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/trade_pokemon"
+				criterion: ""
+				id: "5D8F6C68FC9C3E9B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["36B58598373F31FC"]
+			id: "78F488221B501843"
+			rewards: [{
+				auto: "no_toast"
+				id: "70F29C7A2F0C4711"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/trade_shelmet_karrablast"
+				criterion: ""
+				id: "2B0F34A6E6F44185"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["02FAF0823EEB9E9B"]
+			id: "3D668D1FCE309425"
+			rewards: [{
+				auto: "no_toast"
+				id: "0F9E10B7C8FE287C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/root_geological"
+				criterion: ""
+				id: "2E9EBE54FC16B938"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3D668D1FCE309425"]
+			id: "51BB16189FE00CD9"
+			rewards: [{
+				auto: "no_toast"
+				id: "41C6413E4B80B1B0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_fossil"
+				criterion: ""
+				id: "078186E7EDC4BB1E"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["51BB16189FE00CD9"]
+			id: "22C1C27D1D77DFBB"
+			rewards: [{
+				auto: "no_toast"
+				id: "2C0CEC8A6F07B8C3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/resurrect_pokemon"
+				criterion: ""
+				id: "0DE2941F6311F8F4"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["22C1C27D1D77DFBB"]
+			id: "454ED52510E0EAFB"
+			rewards: [{
+				auto: "no_toast"
+				id: "66D35A52A3618EB1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/resurrect_galar_fossil"
+				criterion: ""
+				id: "7F6513C2F79FAAC1"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3D668D1FCE309425"]
+			id: "521D5F227A6169BB"
+			rewards: [{
+				auto: "no_toast"
+				id: "5A51531D5EE3FE24"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_tumblestone"
+				criterion: ""
+				id: "417F198418F0FDF8"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["521D5F227A6169BB"]
+			id: "2BC21641C9EB0B20"
+			rewards: [{
+				auto: "no_toast"
+				id: "29400EC2D1CF7289"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/plant_tumblestone"
+				criterion: ""
+				id: "766598B1C7B108F5"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3D668D1FCE309425"]
+			id: "5376AFAD2C0440F8"
+			rewards: [{
+				auto: "no_toast"
+				id: "77674EC6B805D65E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/plant_type_gem"
+				criterion: ""
+				id: "5DEE4D9F95F9B3EB"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5376AFAD2C0440F8"]
+			id: "59BDBB46D526B12E"
+			rewards: [{
+				auto: "no_toast"
+				id: "32C78A1C479C8B04"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_tm"
+				criterion: ""
+				id: "04B07F0BB8B86F2B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["59BDBB46D526B12E"]
+			id: "65D36179D1E65284"
+			rewards: [{
+				auto: "no_toast"
+				id: "504A83E7283AEDF3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/construct_note_block_sequencer"
+				criterion: ""
+				id: "7EAC55E0A5E1DBC1"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["59BDBB46D526B12E"]
+			id: "528D9E99D40F2194"
+			invisible: true
+			rewards: [{
+				auto: "no_toast"
+				id: "4ACC1BEF4A2A6DBE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/download_porygon"
+				criterion: ""
+				id: "6866AB604E1C9583"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["59BDBB46D526B12E"]
+			id: "5179B767764E611A"
+			rewards: [{
+				auto: "no_toast"
+				id: "0EE778897B97EAA8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_ancient_tm"
+				criterion: ""
+				id: "5DB7604C8BD43EEC"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5179B767764E611A"]
+			id: "57EF4AB6F0471B13"
+			rewards: [{
+				auto: "no_toast"
+				id: "2B8C2147320B10BA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:geological/register_all_tms"
+				criterion: ""
+				id: "2D1FB1058F70A578"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 15.0d
+		}
+	]
+}

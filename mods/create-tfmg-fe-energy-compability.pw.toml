@@ -1,0 +1,13 @@
+name = "Create: TFMG FE Energy Compability"
+filename = "tfmg_fe_patch-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31eb31a53ecba6352bd0ec17c865d0165cf771a8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9361062
+project-id = 1772101

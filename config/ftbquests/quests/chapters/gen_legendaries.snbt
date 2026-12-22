@@ -1,0 +1,1137 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gen_legendaries"
+	group: "3273395335DA69F8"
+	icon: {
+		id: "legendarymonuments:arc_phone"
+	}
+	id: "79FC356A65309AFF"
+	images: [ ]
+	order_index: 116
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7062487B9E248DBC"
+			rewards: [{
+				auto: "no_toast"
+				id: "75888358EE0B1774"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:root"
+				criterion: ""
+				id: "218FFC95B369CBE7"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "1A3943E24B3BFE64"
+			rewards: [{
+				auto: "no_toast"
+				id: "070B2BEAABC243B4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:a_super_hot_cave"
+				criterion: ""
+				id: "5DB53F0D872479B7"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "6262D6F807C32B58"
+			rewards: [{
+				auto: "no_toast"
+				id: "7CD31940D9AB34DD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:anyone_got_a_lint_roller"
+				criterion: ""
+				id: "755BB28588CAD3E2"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -19.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "3921B650844C0673"
+			rewards: [{
+				auto: "no_toast"
+				id: "342037E8E6CA1915"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:dead_heroes"
+				criterion: ""
+				id: "27EC9D0523FC87AE"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3921B650844C0673"]
+			id: "2F603F9F4F8998BE"
+			rewards: [{
+				auto: "no_toast"
+				id: "58BE376133FFC3AB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:problem_prevention_device"
+				criterion: ""
+				id: "48E28530C6D9DE85"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["3921B650844C0673"]
+			id: "09C92099F9D62A6C"
+			rewards: [{
+				auto: "no_toast"
+				id: "0996BAC8C20ECE88"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:problem_solving_device"
+				criterion: ""
+				id: "64E011E431DBA12E"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "6D707EE8056735ED"
+			rewards: [{
+				auto: "no_toast"
+				id: "510C6606D04472B6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:glastrier"
+				criterion: ""
+				id: "085F1F420E882A16"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["6D707EE8056735ED"]
+			id: "12C5C15173A50671"
+			rewards: [{
+				auto: "no_toast"
+				id: "3B6B521FD88EAE87"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "legendarymonuments:calyrex"
+				criterion: ""
+				id: "1A510B0A181FFB9E"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "630C8DD6924A3841"
+			rewards: [{
+				auto: "no_toast"
+				id: "46935A749C8B011A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:lake_security"
+				criterion: ""
+				id: "10237A5EED24E607"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["630C8DD6924A3841"]
+			id: "779931C37DB9C7CC"
+			rewards: [{
+				auto: "no_toast"
+				id: "5130029AD86E223B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:red_means_go"
+				criterion: ""
+				id: "6E3EA5F03AAE1610"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["779931C37DB9C7CC"]
+			id: "1030E5C456D64019"
+			rewards: [{
+				auto: "no_toast"
+				id: "38DC54151CCE3E73"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:a_world_of_nothingness"
+				criterion: ""
+				id: "42FBDBECE00DB180"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["1030E5C456D64019"]
+			id: "48BCCC1F523D042F"
+			rewards: [{
+				auto: "no_toast"
+				id: "323D87D612FB766B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:i_see_red"
+				criterion: ""
+				id: "697915C0635F5269"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["48BCCC1F523D042F"]
+			id: "1EBAA71B3C97D75C"
+			rewards: [{
+				auto: "no_toast"
+				id: "685B7EC76D373855"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:gotta_fix_that"
+				criterion: ""
+				id: "064915B7C3CB77F3"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["48BCCC1F523D042F"]
+			id: "583DA8DD4E64D0B1"
+			rewards: [{
+				auto: "no_toast"
+				id: "5451F652C05CDC1E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_original_master_ball"
+				criterion: ""
+				id: "6AAB16A22F01B7B8"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["1030E5C456D64019"]
+			id: "7902FB5F6E15EE39"
+			rewards: [{
+				auto: "no_toast"
+				id: "277053E8BF980D41"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:renegade_platinum"
+				criterion: ""
+				id: "4046C3E8A0164540"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["779931C37DB9C7CC"]
+			id: "0E12C4748C91048B"
+			rewards: [{
+				auto: "no_toast"
+				id: "14FA9E16CA73EC64"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:brilliant_diamond"
+				criterion: ""
+				id: "478E1A5C497582D8"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["779931C37DB9C7CC"]
+			id: "1BD07C80C1596049"
+			rewards: [{
+				auto: "no_toast"
+				id: "0C276C11155AFCA2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:magic_flute"
+				criterion: ""
+				id: "6C19059B481F6196"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["1BD07C80C1596049"]
+			id: "1665C88EB5386041"
+			rewards: [{
+				auto: "no_toast"
+				id: "0DA3BB8C91855601"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "legendarymonuments:where_it_all_began"
+				criterion: ""
+				id: "2C97A4CB2A4BB6FB"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["779931C37DB9C7CC"]
+			id: "6BD386792C22C6FE"
+			rewards: [{
+				auto: "no_toast"
+				id: "243729132FD069E4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:shining_pearl"
+				criterion: ""
+				id: "6886E6C9109FCB6E"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "41239007416A75F7"
+			rewards: [{
+				auto: "no_toast"
+				id: "2390067029793FD1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:lil_fighter"
+				criterion: ""
+				id: "2DECE0BF569CFE96"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "4E26DF7A1CE8D153"
+			rewards: [{
+				auto: "no_toast"
+				id: "7B06D290397DD7AB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:love_is_in_the_air"
+				criterion: ""
+				id: "143DC1A4F672B184"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "5AA75D23D37068BE"
+			rewards: [{
+				auto: "no_toast"
+				id: "6B35391590A3EC11"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:marshadow"
+				criterion: ""
+				id: "66C04417906AC40C"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "2681F37DF9D028E7"
+			rewards: [{
+				auto: "no_toast"
+				id: "314F0022126339D0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:meloetta"
+				criterion: ""
+				id: "76F0ABB3F0CE6D0A"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "667FCB0DAABD3F2C"
+			rewards: [{
+				auto: "no_toast"
+				id: "402A7AE037D340CB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:not_forgotten"
+				criterion: ""
+				id: "45053780145DD361"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["667FCB0DAABD3F2C"]
+			id: "68C02C954E2F5484"
+			rewards: [{
+				auto: "no_toast"
+				id: "23C4F7DDE029F7EF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:gotta_save_em_all"
+				criterion: ""
+				id: "266110B254AA63C6"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "4929480B138FA002"
+			rewards: [{
+				auto: "no_toast"
+				id: "23152BC82D4C809B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:pre_packaged"
+				criterion: ""
+				id: "1E649D0658F59214"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4929480B138FA002"]
+			id: "0BC78BD16649C880"
+			rewards: [{
+				auto: "no_toast"
+				id: "402787AB87F734BF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:unpackaged"
+				criterion: ""
+				id: "57D0515D1CE89D42"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "776B00CA6EFE8F3C"
+			rewards: [{
+				auto: "no_toast"
+				id: "724BC71D168D0690"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:ring_delivery_service"
+				criterion: ""
+				id: "4E4FBD59ECD03ABB"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "1DBD8AFDB59FF6F5"
+			rewards: [{
+				auto: "no_toast"
+				id: "0C93750EE071781D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:so_many_choices"
+				criterion: ""
+				id: "1E3CF16401E8FADD"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1DBD8AFDB59FF6F5"]
+			id: "507983C857C8C27C"
+			rewards: [{
+				auto: "no_toast"
+				id: "31999283764F0CAA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:fantastic_beasts_and_you_found_them"
+				criterion: ""
+				id: "4E86A8281B72DAED"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["507983C857C8C27C"]
+			id: "2B8A3B3B5BFB0C61"
+			rewards: [{
+				auto: "no_toast"
+				id: "51632C0B38CA4E6F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_beast_master"
+				criterion: ""
+				id: "04350F5A23BBDAEE"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2B8A3B3B5BFB0C61"]
+			id: "6B9C64A0427F2A37"
+			rewards: [{
+				auto: "no_toast"
+				id: "54B23B0EC65DA6EC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:heart_of_gold"
+				criterion: ""
+				id: "6B1A36EC7EFAC843"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1DBD8AFDB59FF6F5"]
+			id: "3CBB51BB97A9922B"
+			rewards: [{
+				auto: "no_toast"
+				id: "36656516A7032BC3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:soul_dew_o"
+				criterion: ""
+				id: "76A6B7B80C10D552"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "5C1371FAE4A82C1B"
+			rewards: [{
+				auto: "no_toast"
+				id: "6955756BB413AC8E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:someone_lost_their_wallet"
+				criterion: ""
+				id: "14574ABC5931C62E"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C1371FAE4A82C1B"]
+			id: "34F2623F53C2E2F1"
+			rewards: [{
+				auto: "no_toast"
+				id: "28EA5C5700948DEB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:small_victory"
+				criterion: ""
+				id: "0BE9F1B644C734D4"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "05469E555267E069"
+			rewards: [{
+				auto: "no_toast"
+				id: "3F57D2AAB9EDFF02"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:step_by_step"
+				criterion: ""
+				id: "4AA79491F7C43AB4"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["05469E555267E069"]
+			id: "1F4D517531410C11"
+			rewards: [{
+				auto: "no_toast"
+				id: "24DDBC1E950123CF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:cosmic_potential_detected"
+				criterion: ""
+				id: "71421E93C291C385"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F4D517531410C11"]
+			id: "20EE80A758B1E278"
+			rewards: [{
+				auto: "no_toast"
+				id: "44B498AEE972FAB1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_cat_is_out_of_the_bag"
+				criterion: ""
+				id: "1736A050EF7D005D"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["05469E555267E069"]
+			id: "356EC34485236991"
+			rewards: [{
+				auto: "no_toast"
+				id: "55A9F36840976240"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:justice_is_served"
+				criterion: ""
+				id: "6D57D3F054C0445F"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["356EC34485236991"]
+			id: "2A8042491BBE4DC1"
+			rewards: [{
+				auto: "no_toast"
+				id: "5B696E3E5436DF7C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:someone_cooked_here"
+				criterion: ""
+				id: "063266731DBAD1F4"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2A8042491BBE4DC1"]
+			id: "1D9FB12FF2F5E1ED"
+			rewards: [{
+				auto: "no_toast"
+				id: "59E303806C28A440"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_unicorns_out_of_the_bag"
+				criterion: ""
+				id: "50DB604DABA6CDC7"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "574FAD9E92C5267A"
+			rewards: [{
+				auto: "no_toast"
+				id: "10DC67D3F33CCF47"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:sweet_dreams_are_made_of_this"
+				criterion: ""
+				id: "34FD059EC2333800"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["574FAD9E92C5267A"]
+			id: "01B62BDEC20D6A03"
+			rewards: [{
+				auto: "no_toast"
+				id: "696FEFFA7F263675"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:monster_under_the_bed"
+				criterion: ""
+				id: "3E26732E60225D84"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["01B62BDEC20D6A03"]
+			id: "62BD93576FE3E4FB"
+			rewards: [{
+				auto: "no_toast"
+				id: "4CCCF5408A35FAE0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:dark_side_of_the_moon"
+				criterion: ""
+				id: "069725DDC282E648"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["574FAD9E92C5267A"]
+			id: "4CCD2E93CB9239DA"
+			rewards: [{
+				auto: "no_toast"
+				id: "401DB3A0CDCB7BCC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:suspisciously_sweet_dreams"
+				criterion: ""
+				id: "3D3C336E7418D965"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4CCD2E93CB9239DA"]
+			id: "3CE9018CC0A28B66"
+			rewards: [{
+				auto: "no_toast"
+				id: "223E1303925477A3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:light_side_of_the_moon"
+				criterion: ""
+				id: "4B6FF3FC7548B1E5"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "190F05BBDBFF742D"
+			rewards: [{
+				auto: "no_toast"
+				id: "7227410557860C01"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_darkest_day"
+				criterion: ""
+				id: "15B89D1031ADC3E9"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "71E6FCE3712EA643"
+			rewards: [{
+				auto: "no_toast"
+				id: "70B9CAB5D94235CF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:traces_of_truth_and_ideals"
+				criterion: ""
+				id: "7A3E19BFE35CE9BE"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["71E6FCE3712EA643"]
+			id: "051E8F1BE6E46685"
+			rewards: [{
+				auto: "no_toast"
+				id: "7C2EDAC117992882"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:a_cold_empty_husk"
+				criterion: ""
+				id: "6CDD48EEE1E180C4"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["71E6FCE3712EA643"]
+			id: "281A6D39A144FD2A"
+			rewards: [{
+				auto: "no_toast"
+				id: "4226AA8A2E74615A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:blue_eyes_white_dragon"
+				criterion: ""
+				id: "4B888250361DFEED"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["71E6FCE3712EA643"]
+			id: "3CCB2C88622302BA"
+			rewards: [{
+				auto: "no_toast"
+				id: "0122B1AD1B145F2B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:red_eyes_black_dragon"
+				criterion: ""
+				id: "1E351CEBF4845F2E"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "5D26265707153781"
+			rewards: [{
+				auto: "no_toast"
+				id: "4008ACADED29605C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:unsealing_a_great_evil"
+				criterion: ""
+				id: "32ABA32FB35BE475"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5D26265707153781"]
+			id: "149A362DC4AF0082"
+			rewards: [{
+				auto: "no_toast"
+				id: "737ACB390E3B0806"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_beads_of_ruin"
+				criterion: ""
+				id: "220A38D6B25E724A"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5D26265707153781"]
+			id: "701B69395582E411"
+			rewards: [{
+				auto: "no_toast"
+				id: "3184D66289C522A5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_sword_of_ruin"
+				criterion: ""
+				id: "426A856E4E60D577"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5D26265707153781"]
+			id: "0FB8A1AABA02A6F6"
+			rewards: [{
+				auto: "no_toast"
+				id: "12618F8F1D8C8684"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_tablet_of_ruin"
+				criterion: ""
+				id: "102FEFDDA78982A3"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5D26265707153781"]
+			id: "0754DD2540FD955F"
+			rewards: [{
+				auto: "no_toast"
+				id: "439FD5FCCB648EE5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:the_vessel_of_ruin"
+				criterion: ""
+				id: "56CCF8A25365ACCA"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "3BD45AC58FEB6A7D"
+			rewards: [{
+				auto: "no_toast"
+				id: "72C5ADFCF3B0A57B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:upgrades_people_upgrades"
+				criterion: ""
+				id: "705349F3B9B4DE53"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3BD45AC58FEB6A7D"]
+			id: "3046329E6686F286"
+			rewards: [{
+				auto: "no_toast"
+				id: "4BF0720850BA457A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "legendarymonuments:all_the_bells_and_whistles"
+				criterion: ""
+				id: "34F60A80A2AFB3C3"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "40AD277605B6D455"
+			rewards: [{
+				auto: "no_toast"
+				id: "3D62E40BEB86669E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:xerneas"
+				criterion: ""
+				id: "5D92DDBBFCC0599A"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7062487B9E248DBC"]
+			id: "662C94070471A8CE"
+			rewards: [{
+				auto: "no_toast"
+				id: "6DD4A10E55F32956"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "legendarymonuments:yveltal"
+				criterion: ""
+				id: "2B55FDF6DE9D001E"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 21.0d
+		}
+		{
+			id: "1FD2600308B78ACF"
+			rewards: [{
+				auto: "no_toast"
+				id: "423B3B8AF0591D74"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "cobblemon_ultrabeast:root"
+				criterion: ""
+				id: "4A89E9ACFA6FFEA1"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["1FD2600308B78ACF"]
+			id: "26903404B478D71F"
+			rewards: [{
+				auto: "no_toast"
+				id: "35ED8A0ABA8F5AFA"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon_ultrabeast:ultra_beast_master"
+				criterion: ""
+				id: "2498F45D0CD96E32"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -21.0d
+		}
+	]
+}
