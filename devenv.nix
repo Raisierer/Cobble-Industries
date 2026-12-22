@@ -3,13 +3,10 @@
   lib,
   config,
   ...
-}:
-
-let
+}: let
   root = config.devenv.root;
   version = "$(sed -n 's/^version = \"\\(.*\\)\"/\\1/p' ${root}/pack.toml)";
-in
-{
+in {
   # https://devenv.sh/packages/
   packages = with pkgs; [
     git
@@ -19,6 +16,7 @@ in
     zip
     unzip
     jdk21_headless # running packwiz-installer locally for test installs
+    awscli2
   ];
 
   # https://devenv.sh/scripts/ — all scripts run from the repo root.
@@ -80,6 +78,11 @@ in
       description = "Serve the pack locally at http://localhost:8080/pack.toml (for test installs)";
       exec = ''cd ${root} && packwiz serve "$@"'';
     };
+
+    pack-quests = {
+      description = "Generate FTB Quests chapters from advancements: pack-quests --instance <minecraft dir>";
+      exec = ''cd ${root} && node tools/quests/adv-to-quests.mjs "$@"'';
+    };
   };
 
   enterShell = ''
@@ -95,5 +98,6 @@ in
   enterTest = ''
     pack-check
     bash -n tools/*.sh prism/build-instance.sh
+    node --check tools/quests/adv-to-quests.mjs
   '';
 }
