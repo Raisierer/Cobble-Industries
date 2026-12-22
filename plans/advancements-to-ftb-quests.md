@@ -88,8 +88,15 @@ instance is stale.
    - Icon items that don't exist in any jar.
    - Parents that point to a missing advancement.
    - Generated IDs that collide.
-4. **Map to chapters.** A root advancement (no parent) is a tab, and each tab becomes one chapter.
-   Tabs with more than ~60 quests are split by subtree, or kept on purpose and flagged.
+4. **Map to chapters.** A root advancement (no parent) is a tab. A chapter holds one tab (`root`)
+   or several merged tabs (`roots`), e.g. the 18 one-quest Integrated Cobblemon gym tabs, or
+   Simulated + Aeronautics. Merged trees are laid out one by one and stacked top to bottom (one
+   empty row between trees, none between single-quest trees). A column taller than `wrapRows`
+   (default 24, per chapter or global) continues in a new column to the right, so the gyms with
+   `wrapRows: 6` form a 3×6 grid. The chapter's ID, filename, title and icon come from the first
+   root, so appending roots keeps progress, but reordering the first one doesn't. Any advancement
+   can be a chapter root, which also splits a big tab (the subtree leaves its parent's chapter).
+   Tabs with more than ~60 quests are flagged in the report (a review hint only, no limit).
    **All generated chapters go into one chapter group, "Advancements"** (`defaultGroup` in
    `quests.config.json`; decided 2026-12-22). FTB Quests groups can't be nested, so the pillars
    are expressed by chapter order instead (`order_index` follows the config order):

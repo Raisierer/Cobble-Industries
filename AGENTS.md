@@ -79,7 +79,9 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
 - **Quest book:** `config/ftbquests/quests/chapters/gen_*.snbt` are generated from mod advancements by
   `tools/quests/adv-to-quests.mjs` (`pack-quests --instance <minecraft dir of an up-to-date instance>`).
   Never edit them by hand or in-game without pulling the changes back: curation goes into
-  `tools/quests/quests.config.json` (which tabs become chapters, XP; all generated chapters go into the "Advancements" group) and
+  `tools/quests/quests.config.json` (which tabs become chapters, XP; all generated chapters go into the "Advancements" group).
+  A chapter takes one tab (`root`) or merges several (`roots`, stacked and wrapped into columns
+  after `wrapRows` rows); its ID comes from the first root, so only append to `roots` and
   `tools/quests/overrides.json` (per advancement: `exclude`, `secret` (hidden advancements become
   invisible-until-completed quests by default), `x`/`y`,
   `shape`, `size`, `xp`, `desc`, `idAlias`). Quests moved in the in-game editor are kept with

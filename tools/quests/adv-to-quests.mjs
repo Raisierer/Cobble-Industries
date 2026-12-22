@@ -47,6 +47,7 @@ if (mcJar && !existsSync(mcJar)) die(`vanilla jar not found: ${mcJar} (pass --mc
 function die(msg) { console.error(`adv-to-quests: ${msg}`); process.exit(1); }
 
 const config = JSON.parse(readFileSync(CONFIG, "utf8"));
+const configuredRoots = new Set(config.chapters.flatMap((c) => c.roots ?? [c.root]));
 const overrides = existsSync(OVERRIDES) ? JSON.parse(readFileSync(OVERRIDES, "utf8")) : {};
 const report = { notes: [], warnings: [] };
 const warn = (s) => report.warnings.push(s);
@@ -171,11 +172,10 @@ const roots = [...advancements.values()].filter((a) => !a.parent && a.display).s
 const subtree = (a) => [a, ...a.children.flatMap(subtree)];
 
 if (flag("--list-roots")) {
-  const configured = new Set(config.chapters.map((c) => c.root));
   for (const r of roots) {
     const all = subtree(r).filter((a) => a.display);
     const visible = all.filter((a) => !a.hidden).length;
-    console.log(`${configured.has(r.id) ? "*" : " "} ${r.id.padEnd(50)} ${String(visible).padStart(4)} visible ${String(all.length - visible).padStart(3)} hidden  ${textOf(r.display.title)}`);
+    console.log(`${configuredRoots.has(r.id) ? "*" : " "} ${r.id.padEnd(50)} ${String(visible).padStart(4)} visible ${String(all.length - visible).padStart(3)} hidden  ${textOf(r.display.title)}`);
   }
   process.exit(0);
 }
@@ -238,16 +238,23 @@ for (const g of config.groups) claimId(groupId(g.key), `group ${g.key}`);
 const used = new Set(); // advancements placed in some chapter
 config.chapters.forEach((cc, index) => {
   cc = { group: config.defaultGroup, ...cc };
-  const root = advancements.get(cc.root);
-  if (!root) { warn(`configured root \`${cc.root}\` not found`); return; }
-  if (!groupKeys.has(cc.group)) die(`chapter ${cc.root}: unknown group ${cc.group}`);
+  // A chapter holds one tab (`root`) or several merged tabs (`roots`), stacked top to bottom.
+  // Its id, filename and default title/icon come from the first root, so adding roots later
+  // keeps the chapter (and player progress) stable.
+  const rootIds = cc.roots ?? [cc.root];
+  const roots = rootIds.map((id) => advancements.get(id) ?? (warn(`configured root \`${id}\` not found`), null)).filter(Boolean);
+  if (!roots.length) return;
+  const root = roots[0];
+  if (!groupKeys.has(cc.group)) die(`chapter ${rootIds[0]}: unknown group ${cc.group}`);
   const exclude = new Set(cc.exclude ?? []);
   const counts = { excluded: 0, noDisplay: 0, otherChapter: 0 };
 
-  // Walk the tree, re-attaching children of dropped advancements to the nearest kept ancestor.
+  // Walk each tree, re-attaching children of dropped advancements to the nearest kept ancestor.
   const nodes = [];
+  const trees = [];
+  let treeRoot;
   const walk = (adv, parentNode, depth) => {
-    if (adv !== root && (config.chapters.some((c) => c.root === adv.id) || (cc.stopAt ?? []).includes(adv.id))) return; // own chapter
+    if (adv !== treeRoot && (configuredRoots.has(adv.id) || (cc.stopAt ?? []).includes(adv.id))) return; // own chapter
     let keep = true;
     if (!adv.display) { keep = false; counts.noDisplay++; }
     else if (exclude.has(adv.id) || overrides[adv.id]?.exclude) { keep = false; counts.excluded++; }
@@ -258,20 +265,45 @@ config.chapters.forEach((cc, index) => {
       if (parentNode) parentNode.children.push(node);
       nodes.push(node);
       used.add(adv.id);
-    } else if (adv === root) {
-      warn(`root \`${adv.id}\` is excluded; chapter skipped`);
+      if (!parentNode) trees.push(node);
+    } else if (adv === treeRoot) {
+      warn(`root \`${adv.id}\` is excluded or already in another chapter; skipped`);
       return;
     }
     for (const c of adv.children) walk(c, node, depth + 1);
   };
-  walk(root, null, 0);
+  for (const r of roots) { treeRoot = r; walk(r, null, 0); }
   if (!nodes.length) return;
 
-  layout(nodes[0]);
+  // Lay out each tree on its own (its root at row 0), then stack the later trees below the
+  // first: one empty row between trees, none between single-quest trees. A column that would
+  // get taller than wrapRows continues in a new column to the right. The first tree keeps
+  // its place.
+  const wrapRows = cc.wrapRows ?? config.wrapRows ?? 24;
+  let top = null, bottom = null, colX = 0, maxCol = 0, prevSingle = false;
+  for (const t of trees) {
+    layout(t);
+    const sub = nodes.filter((n) => treeOf(n) === t);
+    const min = Math.min(...sub.map((n) => n.row));
+    const max = Math.max(...sub.map((n) => n.row));
+    const single = sub.length === 1;
+    let start;
+    if (top === null) { top = min; start = min; }
+    else {
+      start = bottom + (single && prevSingle ? 1 : 2);
+      if (start + (max - min) - top + 1 > wrapRows) { colX = maxCol + 2; start = top; }
+    }
+    for (const n of sub) { n.row += start - min; n.col += colX; }
+    bottom = start + (max - min);
+    maxCol = Math.max(maxCol, ...sub.map((n) => n.col));
+    prevSingle = single;
+  }
   const filename = cc.filename ?? `${GEN_PREFIX}${root.id.replace(/[^a-z0-9]+/g, "_")}`;
   if (!filename.startsWith(GEN_PREFIX)) die(`chapter filename must start with ${GEN_PREFIX}: ${filename}`);
-  chapters.push({ cc, root, nodes, counts, index, filename, id: claimId(hashId(`ci:chapter:${root.id}`), `chapter ${root.id}`) });
+  chapters.push({ cc, root, roots: trees.map((t) => t.adv), nodes, counts, index, filename, id: claimId(hashId(`ci:chapter:${root.id}`), `chapter ${root.id}`) });
 });
+
+function treeOf(node) { while (node.parent) node = node.parent; return node; }
 
 // ---------------------------------------------------------------- layout
 
@@ -377,7 +409,7 @@ for (const ch of chapters) {
     // Hidden advancement -> secret quest: invisible until completed. Its children have no other
     // visible dependency, so they stay hidden too, like in the vanilla advancement screen.
     const secret = o.secret ?? adv.hidden;
-    if (secret && node === ch.nodes[0]) warn(`root \`${adv.id}\` is hidden, so the whole chapter ${ch.filename} starts invisible`);
+    if (secret && !node.parent) warn(`root \`${adv.id}\` is hidden, so the whole chapter ${ch.filename} starts invisible`);
 
     quests.push({
       dependencies: node.parent ? [hashId(`ci:quest:${overrides[node.parent.adv.id]?.idAlias ?? node.parent.adv.id}`)] : undefined,
@@ -484,7 +516,7 @@ for (const ch of chapters) {
   const big = ch.nodes.length > config.maxQuestsPerChapter ? " ⚠️" : "";
   const c = ch.counts;
   const secret = ch.nodes.filter((n) => overrides[n.adv.id]?.secret ?? n.adv.hidden).length;
-  lines.push(`| ${langOut.get(`chapter.${ch.id}.title`)} (\`${ch.filename}\`) | \`${ch.root.id}\` | ${ch.nodes.length} (${secret})${big} | ${Object.entries(ns).map(([k, v]) => `${k} ${v}`).join(", ")} | ${c.excluded} / ${c.noDisplay} / ${c.otherChapter} |`);
+  lines.push(`| ${langOut.get(`chapter.${ch.id}.title`)} (\`${ch.filename}\`) | ${ch.roots.map((r) => `\`${r.id}\``).join("<br>")} | ${ch.nodes.length} (${secret})${big} | ${Object.entries(ns).map(([k, v]) => `${k} ${v}`).join(", ")} | ${c.excluded} / ${c.noDisplay} / ${c.otherChapter} |`);
 }
 lines.push("", `Total: ${chapters.reduce((s, c) => s + c.nodes.length, 0)} quests. ⚠️ = more than ${config.maxQuestsPerChapter} quests.`, "");
 const section = (title, items) => { lines.push(`## ${title} (${items.length})`, ""); lines.push(...(items.length ? items.map((s) => `- ${s}`) : ["none"]), ""); };
@@ -492,8 +524,7 @@ section("Warnings", report.warnings);
 section("Advancements touching items removed by KubeJS", removedHits);
 section("Icons without an item model (may not exist)", iconProblems);
 section("Missing translations (would show the raw key)", missingText);
-const configured = new Set(config.chapters.map((c) => c.root));
-section("Tabs not in the config", roots.filter((r) => !configured.has(r.id)).map((r) => { const all = subtree(r).filter((a) => a.display); return `\`${r.id}\`: ${all.length} (${all.filter((a) => a.hidden).length} secret) (${textOf(r.display.title)})`; }));
+section("Tabs not in the config", roots.filter((r) => !configuredRoots.has(r.id)).map((r) => { const all = subtree(r).filter((a) => a.display); return `\`${r.id}\`: ${all.length} (${all.filter((a) => a.hidden).length} secret) (${textOf(r.display.title)})`; }));
 section("Notes", report.notes);
 mkdirSync(dirname(REPORT), { recursive: true });
 writeFileSync(REPORT, lines.join("\n"));
