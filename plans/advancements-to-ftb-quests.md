@@ -8,7 +8,7 @@ MVP findings:
 - Supplementaries' "326 advancements" were recipe unlocks under `recipe/` (singular), now filtered.
   Several mods attach to the vanilla tabs instead of having their own. Run `pack-quests --instance …
   --list-roots` for the real tab sizes.
-- Create has 90 visible quests (19 hidden dropped) and a 36-deep chain, so its chapter is 54 units
+- Create has 109 quests (19 of them secret) and a 36-deep chain, so its chapter is about 54 units
   wide. Review it in the pilot. It might be split with `stopAt`.
 - MineColonies has three tabs (main, production, military), and each one is its own chapter.
 - A tab can contain addon advancements (Create: railgrinding, railwaysnavigator, trainutilities;
@@ -77,8 +77,10 @@ instance is stale.
 ### Pipeline
 1. **Collect.** Read every `data/<ns>/advancement(s)/**/*.json` from the jars and skip `recipes/`.
    Also read `assets/<ns>/lang/en_us.json` for fallback text.
-2. **Filter.** Drop advancements without `display`. Hidden ones are excluded by default (they're
-   secrets or impossible), with a per-mod opt-in. Apply the include list and overrides. If an
+2. **Filter.** Drop advancements without `display`. Hidden ones become **secret quests**
+   (`invisible: true`, invisible until completed). Their children have no other visible
+   dependency, so they stay hidden too, like in the vanilla advancement screen. The `secret`
+   override changes this per advancement. Apply exclusions and overrides. If an
    advancement's parent is excluded, attach it to the nearest included ancestor.
 3. **Sanity checks** go to `build/quests-report.md`. The report lists:
    - Advancements whose icon or criteria items are removed in `kubejs/server_scripts/` (outputs of
@@ -88,15 +90,11 @@ instance is stale.
    - Generated IDs that collide.
 4. **Map to chapters.** A root advancement (no parent) is a tab, and each tab becomes one chapter.
    Tabs with more than ~60 quests are split by subtree, or kept on purpose and flagged.
-   `quests.config.json` assigns each chapter to a group:
-   - **Getting Started**: handwritten.
-   - **Colonies**: MineColonies and addons.
-   - **Industry**: Create and addons, Create Nuclear, AE2, Power Grid.
-   - **Cobblemon**: Cobblemon, Mega Showdown, RCT, Integrated Cobblemon, Legendary Monuments.
-   - **Exploration**: Aether, Deep Aether, Twilight Forest, Alex's Caves, Bumblezone, BetterEnd/Nether,
-     Stargate Journey, Northstar.
-   - **Magic**: Iron's Spellbooks, Create Wizardry.
-   - **Vanilla**: the five vanilla tabs, last.
+   **All generated chapters go into one chapter group, "Advancements"** (`defaultGroup` in
+   `quests.config.json`; decided 2026-12-22). FTB Quests groups can't be nested, so the pillars
+   are expressed by chapter order instead (`order_index` follows the config order):
+   Colonies, Industry, Cobblemon, Exploration, Magic, Vanilla. Hand-written chapters (Getting
+   Started) and the Stargate chapter stay outside the group.
 5. **Lay out.** Use a tidy-tree layout (Walker/Buchheim, the same family the vanilla advancement
    screen uses). Roots are on the left and children grow to the right, so players see what they
    know from the advancement screen. Grid spacing is about 1.5 units. A position in
@@ -326,7 +324,8 @@ disappear. Renamed ones need an `idAlias` to keep progress.
 3. Which mods are in the first scope? Proposal: Industry, Colonies and Cobblemon groups first, with
    Exploration, Magic and Vanilla after the pilot.
 4. Should rewards be auto-claimed? Are XP amounts OK?
-5. Should hidden advancements be included as secret quests (`hide_until_deps_complete`) or excluded?
+5. ~~Should hidden advancements be included as secret quests or excluded?~~ Secret quests
+   (`invisible: true`), decided 2026-12-22.
 6. Should the generated chapters sit alongside a progression chapter that's designed by hand, or is
    the advancement-based book the whole quest book?
 7. For the Noa3 Cobblemon chapters: replace the generated Cobblemon advancement chapter, or keep both?

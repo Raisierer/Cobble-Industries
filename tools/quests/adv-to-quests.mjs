@@ -237,12 +237,12 @@ for (const g of config.groups) claimId(groupId(g.key), `group ${g.key}`);
 
 const used = new Set(); // advancements placed in some chapter
 config.chapters.forEach((cc, index) => {
+  cc = { group: config.defaultGroup, ...cc };
   const root = advancements.get(cc.root);
   if (!root) { warn(`configured root \`${cc.root}\` not found`); return; }
   if (!groupKeys.has(cc.group)) die(`chapter ${cc.root}: unknown group ${cc.group}`);
   const exclude = new Set(cc.exclude ?? []);
-  const includeHidden = cc.includeHidden === true;
-  const counts = { hidden: 0, excluded: 0, noDisplay: 0, otherChapter: 0 };
+  const counts = { excluded: 0, noDisplay: 0, otherChapter: 0 };
 
   // Walk the tree, re-attaching children of dropped advancements to the nearest kept ancestor.
   const nodes = [];
@@ -250,7 +250,6 @@ config.chapters.forEach((cc, index) => {
     if (adv !== root && (config.chapters.some((c) => c.root === adv.id) || (cc.stopAt ?? []).includes(adv.id))) return; // own chapter
     let keep = true;
     if (!adv.display) { keep = false; counts.noDisplay++; }
-    else if (adv.hidden && !includeHidden && !overrides[adv.id]?.include) { keep = false; counts.hidden++; }
     else if (exclude.has(adv.id) || overrides[adv.id]?.exclude) { keep = false; counts.excluded++; }
     else if (used.has(adv.id)) { keep = false; counts.otherChapter++; }
     let node = parentNode;
@@ -260,7 +259,7 @@ config.chapters.forEach((cc, index) => {
       nodes.push(node);
       used.add(adv.id);
     } else if (adv === root) {
-      warn(`root \`${adv.id}\` is hidden/excluded; chapter skipped`);
+      warn(`root \`${adv.id}\` is excluded; chapter skipped`);
       return;
     }
     for (const c of adv.children) walk(c, node, depth + 1);
@@ -375,10 +374,15 @@ for (const ch of chapters) {
     const { x, y } = position(node);
     const shape = o.shape ?? SHAPES[adv.frame];
     const size = o.size ?? (adv.frame === "task" ? undefined : 1.5);
+    // Hidden advancement -> secret quest: invisible until completed. Its children have no other
+    // visible dependency, so they stay hidden too, like in the vanilla advancement screen.
+    const secret = o.secret ?? adv.hidden;
+    if (secret && node === ch.nodes[0]) warn(`root \`${adv.id}\` is hidden, so the whole chapter ${ch.filename} starts invisible`);
 
     quests.push({
       dependencies: node.parent ? [hashId(`ci:quest:${overrides[node.parent.adv.id]?.idAlias ?? node.parent.adv.id}`)] : undefined,
       id: qid,
+      invisible: secret || undefined,
       rewards: [{ auto: "no_toast", id: rid, type: "xp", xp: o.xp ?? xpFor(adv) }],
       shape,
       size: size === undefined ? undefined : double(size),
@@ -428,7 +432,9 @@ const configGroupIds = new Set(config.groups.map((g) => groupId(g.key)));
 const groupsFile = stringify({
   chapter_groups: [
     ...activeGroups.map((g) => singleLine({ id: groupId(g.key) })),
-    ...oldGroups.filter((g) => !configGroupIds.has(g.id)).map((g) => singleLine(g)),
+    // Groups made by hand stay while a hand-written chapter uses them; groups from older generator
+    // configs have no chapters left and are dropped.
+    ...oldGroups.filter((g) => !configGroupIds.has(g.id) && handText.includes(`"${g.id}"`)).map((g) => singleLine(g)),
   ],
 });
 
@@ -439,10 +445,12 @@ const collectIds = (v) => {
   else if (v && typeof v === "object" && !("$type" in v)) for (const [k, x] of Object.entries(v)) k === "id" && typeof x === "string" ? owned.add(x) : collectIds(x);
 };
 for (const f of existingGen) collectIds(readSnbt(join(CHAPTERS, f)));
+
 const oldLang = existsSync(LANG) ? readSnbt(LANG) : {};
 const langMerged = {};
 for (const [k, v] of Object.entries(oldLang)) {
   const id = /^[a-z_]+\.([0-9A-F]{16})\./.exec(k)?.[1];
+  if (k.startsWith("chapter_group.") && !groupsFile.includes(`"${id}"`)) continue; // title of a group that no longer exists
   if (!id || !owned.has(id)) langMerged[k] = v;
 }
 for (const [k, v] of langOut) langMerged[k] = v;
@@ -469,13 +477,14 @@ function writeIfChanged(path, text) {
 // ---------------------------------------------------------------- report
 
 const lines = ["# Quest generator report", "", `Input: \`${modsDir}\` (${jarNames.length} jars)${mcJar ? ` + \`${basename(mcJar)}\`` : ""}`, ""];
-lines.push("## Chapters", "", "| Chapter | Root | Quests | Namespaces | Dropped (hidden / excluded / no display / other chapter) |", "|---|---|---|---|---|");
+lines.push("## Chapters", "", "| Chapter | Root | Quests (secret) | Namespaces | Dropped (excluded / no display / other chapter) |", "|---|---|---|---|---|");
 for (const ch of chapters) {
   const ns = {};
   for (const n of ch.nodes) ns[n.adv.ns] = (ns[n.adv.ns] ?? 0) + 1;
   const big = ch.nodes.length > config.maxQuestsPerChapter ? " ⚠️" : "";
   const c = ch.counts;
-  lines.push(`| ${langOut.get(`chapter.${ch.id}.title`)} (\`${ch.filename}\`) | \`${ch.root.id}\` | ${ch.nodes.length}${big} | ${Object.entries(ns).map(([k, v]) => `${k} ${v}`).join(", ")} | ${c.hidden} / ${c.excluded} / ${c.noDisplay} / ${c.otherChapter} |`);
+  const secret = ch.nodes.filter((n) => overrides[n.adv.id]?.secret ?? n.adv.hidden).length;
+  lines.push(`| ${langOut.get(`chapter.${ch.id}.title`)} (\`${ch.filename}\`) | \`${ch.root.id}\` | ${ch.nodes.length} (${secret})${big} | ${Object.entries(ns).map(([k, v]) => `${k} ${v}`).join(", ")} | ${c.excluded} / ${c.noDisplay} / ${c.otherChapter} |`);
 }
 lines.push("", `Total: ${chapters.reduce((s, c) => s + c.nodes.length, 0)} quests. ⚠️ = more than ${config.maxQuestsPerChapter} quests.`, "");
 const section = (title, items) => { lines.push(`## ${title} (${items.length})`, ""); lines.push(...(items.length ? items.map((s) => `- ${s}`) : ["none"]), ""); };
@@ -484,7 +493,7 @@ section("Advancements touching items removed by KubeJS", removedHits);
 section("Icons without an item model (may not exist)", iconProblems);
 section("Missing translations (would show the raw key)", missingText);
 const configured = new Set(config.chapters.map((c) => c.root));
-section("Tabs not in the config", roots.filter((r) => !configured.has(r.id)).map((r) => `\`${r.id}\`: ${subtree(r).filter((a) => a.display && !a.hidden).length} visible (${textOf(r.display.title)})`));
+section("Tabs not in the config", roots.filter((r) => !configured.has(r.id)).map((r) => { const all = subtree(r).filter((a) => a.display); return `\`${r.id}\`: ${all.length} (${all.filter((a) => a.hidden).length} secret) (${textOf(r.display.title)})`; }));
 section("Notes", report.notes);
 mkdirSync(dirname(REPORT), { recursive: true });
 writeFileSync(REPORT, lines.join("\n"));

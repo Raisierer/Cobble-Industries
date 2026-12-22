@@ -5,19 +5,14 @@
   "spacing": { "x": 1.5, "y": 1.5 },
   "xp": { "task": 10, "goal": 25, "challenge": 50 },
   "groups": [
-    { "key": "getting_started", "title": "Getting Started" },
-    { "key": "colonies", "title": "Colonies" },
-    { "key": "industry", "title": "Industry" },
-    { "key": "cobblemon", "title": "Cobblemon" },
-    { "key": "exploration", "title": "Exploration" },
-    { "key": "magic", "title": "Magic" },
-    { "key": "vanilla", "title": "Vanilla" }
+    { "key": "advancements", "title": "Advancements" }
   ],
+  "defaultGroup": "advancements",
   "chapters": [
-    { "root": "minecolonies:minecolonies/root", "group": "colonies", "title": "MineColonies", "filename": "gen_minecolonies" },
-    { "root": "minecolonies:production/root", "group": "colonies", "title": "Colony Production", "filename": "gen_minecolonies_production" },
-    { "root": "minecolonies:military/root", "group": "colonies", "title": "Colony Militia", "filename": "gen_minecolonies_military" },
-    { "root": "create:root", "group": "industry", "title": "Create", "filename": "gen_create" },
-    { "root": "cobblemon:root", "group": "cobblemon", "title": "Cobblemon", "filename": "gen_cobblemon" }
+    { "root": "minecolonies:minecolonies/root", "title": "MineColonies", "filename": "gen_minecolonies" },
+    { "root": "minecolonies:production/root", "title": "Colony Production", "filename": "gen_minecolonies_production" },
+    { "root": "minecolonies:military/root", "title": "Colony Militia", "filename": "gen_minecolonies_military" },
+    { "root": "create:root", "title": "Create", "filename": "gen_create" },
+    { "root": "cobblemon:root", "title": "Cobblemon", "filename": "gen_cobblemon" }
   ]
 }
