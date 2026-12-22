@@ -1,8 +1,18 @@
 # Plan: generate FTB Quests chapters from mod advancements
 
-Status: **phase 2 (generator MVP) done**. `tools/quests/adv-to-quests.mjs` generates 5 chapters
-with 210 quests (MineColonies ×3, Create, Cobblemon). Next: phase 3, the in-game pilot. Spike results:
-[ftb-quests-spike.md](ftb-quests-spike.md). Last updated 2026-12-20.
+Status: **phase 2 done, Colonies/Industry/Cobblemon scope configured**. The generator writes 18
+chapters with 711 quests:
+- Colonies: MineColonies ×3.
+- Industry: Create, Create Addons (Connected, Electro Energetics, Ender Gateway, Numismatics),
+  Enchantment Industry, Power Grid, Create Nuclear, Ships (Simulated + Aeronautics), Thrusters, AE2.
+- Cobblemon: Cobblemon, Gyms (18 Integrated Cobblemon tabs), Radical Trainers split into Kanto /
+  Sinnoh / Borrius (one chapter per storyline), Legendaries (Legendary Monuments + Ultra Beasts),
+  Mega Showdown.
+
+Stargate Technology is left out on purpose: the Stargate Program chapter the mod installs already
+uses 12 of its 24 advancements. The generated book stays uncommitted until the pilot. Next: phase 3,
+the in-game pilot. Spike results: [ftb-quests-spike.md](ftb-quests-spike.md). Last updated
+2026-12-22.
 
 MVP findings:
 - Supplementaries' "326 advancements" were recipe unlocks under `recipe/` (singular), now filtered.

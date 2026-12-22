@@ -12,7 +12,32 @@
     { "root": "minecolonies:minecolonies/root", "title": "MineColonies", "filename": "gen_minecolonies" },
     { "root": "minecolonies:production/root", "title": "Colony Production", "filename": "gen_minecolonies_production" },
     { "root": "minecolonies:military/root", "title": "Colony Militia", "filename": "gen_minecolonies_military" },
+
     { "root": "create:root", "title": "Create", "filename": "gen_create" },
-    { "root": "cobblemon:root", "title": "Cobblemon", "filename": "gen_cobblemon" }
+    { "roots": ["create_connected:root", "electroenergetics:root", "createendergateway:root", "numismatics:root"], "title": "Create Addons", "filename": "gen_create_addons" },
+    { "root": "create_enchantment_industry:root", "title": "Create: Enchantment Industry", "filename": "gen_create_enchantment_industry" },
+    { "root": "powergrid:root", "title": "Power Grid", "filename": "gen_powergrid" },
+    { "root": "createnuclear:root", "title": "Create: Nuclear", "filename": "gen_createnuclear" },
+    { "roots": ["simulated:root", "aeronautics:root"], "title": "Ships", "filename": "gen_ships" },
+    { "root": "createthrusters:gadgets_and_gizmos", "title": "Create: Thrusters", "filename": "gen_createthrusters" },
+    { "root": "ae2:main/root", "title": "Applied Energistics 2", "filename": "gen_ae2" },
+
+    { "root": "cobblemon:root", "title": "Cobblemon", "filename": "gen_cobblemon" },
+    {
+      "roots": [
+        "integrated_cobblemon:normal_gym", "integrated_cobblemon:bug_gym", "integrated_cobblemon:grass_gym",
+        "integrated_cobblemon:water_gym", "integrated_cobblemon:fire_gym", "integrated_cobblemon:electric_gym",
+        "integrated_cobblemon:rock_gym", "integrated_cobblemon:ground_gym", "integrated_cobblemon:flying_gym",
+        "integrated_cobblemon:fighting_gym", "integrated_cobblemon:poison_gym", "integrated_cobblemon:ice_gym",
+        "integrated_cobblemon:psychic_gym", "integrated_cobblemon:ghost_gym", "integrated_cobblemon:steel_gym",
+        "integrated_cobblemon:fairy_gym", "integrated_cobblemon:dark_gym", "integrated_cobblemon:dragon_gym"
+      ],
+      "title": "Gyms", "filename": "gen_gyms", "wrapRows": 6
+    },
+    { "root": "rctmod:trainers/defeat_any", "title": "Trainers: Kanto", "filename": "gen_rctmod_kanto" },
+    { "root": "rctmod:trainers/defeat_gym_leader_roark_1", "title": "Trainers: Sinnoh", "filename": "gen_rctmod_sinnoh" },
+    { "root": "rctmod:trainers/defeat_rival_wayne_1", "title": "Trainers: Borrius", "filename": "gen_rctmod_borrius" },
+    { "roots": ["legendarymonuments:root", "cobblemon_ultrabeast:root"], "title": "Legendaries", "filename": "gen_legendaries" },
+    { "root": "mega_showdown:mega_showdown/root", "title": "Mega Showdown", "filename": "gen_mega_showdown" }
   ]
 }
