@@ -1,0 +1,13 @@
+name = "Stargate Journey: Destiny Technology"
+filename = "sgjdestiny-tech-1.21.1-1.0.0-beta-hotfix1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f32efb7c2e2c8ce2ced12abee44994597492c1d2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9863612
+project-id = 1682077

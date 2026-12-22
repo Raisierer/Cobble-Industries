@@ -1,0 +1,13 @@
+name = "Stargate Journey: Atlantis DHD & City"
+filename = "sgjatlantis-dhd-1.21.1-2.0.5-hotfix1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d6c04bafaac2b1a924133144339a07152ccad8fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9799484
+project-id = 1498160

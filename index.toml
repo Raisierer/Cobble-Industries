@@ -3881,6 +3881,11 @@ hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
 metafile = true
 
 [[files]]
+file = "mods/immersive-portals-for-forge.pw.toml"
+hash = "108c7e2d358cc4f05c3325fdd06aede140404697328edc6528edcbe2429cb225"
+metafile = true
+
+[[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "6f316dba664284e6878d3d3373073e893dfab418951fc727b6865e1917ae2a32"
 metafile = true
@@ -4363,6 +4368,21 @@ metafile = true
 [[files]]
 file = "mods/staaaaaaaaaaaack.pw.toml"
 hash = "48f7af3a7530ead82f54d77e7041c1d7d9aecd14ba4308db1707fb6dd2cc99fd"
+metafile = true
+
+[[files]]
+file = "mods/stargate-journey-atlantis-city-shield.pw.toml"
+hash = "f2302b16562529bf1a41215247b34d06533c1ab12b7231d7cf19399c68f0689b"
+metafile = true
+
+[[files]]
+file = "mods/stargate-journey-atlantis-dhd.pw.toml"
+hash = "9d074696a43fc57952ecdfa371247a4a65e89014548a8b3b47c0ba00caade3b9"
+metafile = true
+
+[[files]]
+file = "mods/stargate-journey-destiny-technology.pw.toml"
+hash = "acf383f6d3de88718a42e3bb63762aabd35eb3eabc477761ee524ce78c514ffc"
 metafile = true
 
 [[files]]
