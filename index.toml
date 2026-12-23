@@ -3551,6 +3551,11 @@ hash = "0a897702b100fd6052eb6a855c4356b60d2c4dca3144c0583bfd232ac7d79563"
 metafile = true
 
 [[files]]
+file = "mods/create-liquid-fuel.pw.toml"
+hash = "2ae50d393e9a19b96d6941270333e1016210151e3aad6ecf3693b51275f4e59d"
+metafile = true
+
+[[files]]
 file = "mods/create-mob-spawners.pw.toml"
 hash = "36f1732c28b7f30caa54f05a43c571cff4c9a358dad89499c55eb4ece7ecd26b"
 metafile = true
