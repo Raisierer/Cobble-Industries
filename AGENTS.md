@@ -12,7 +12,7 @@ which is the player- and admin-facing doc.
 **packwiz**. This isn't a code project: most of the repo is packwiz metadata, mod configs, KubeJS
 scripts and datapacks, plus a few shell/Node build scripts.
 
-Players install it via a Prism instance (it auto-updates from the `release` branch through
+Players install it via a Prism instance (it auto-updates from the `release` branch, or from `latest` for testers, through
 packwiz-installer) or a CurseForge zip. Servers run it with Docker (`itzg/minecraft-server`,
 `PACKWIZ_URL`).
 
@@ -113,7 +113,9 @@ git tag v0.58.6 main && git push origin v0.58.6
 Pushing tag `vX.Y.Z` runs the Release workflow. It checks that the tag matches `pack.toml` and that the
 index is fresh, builds the CurseForge and Prism zips, creates a GitHub release with notes and a
 changelog, and force-moves the `release` branch to the tag. `vX.Y.Z-suffix` tags are pre-releases
-that pin their Prism zip to the tag and don't move `release`. The `PACKWIZ_REV` in the workflow
+that pin their Prism zip to the tag and don't move `release`. Every tag that is the highest version
+(pre-releases included) force-moves the `latest` branch, and each release also ships a
+`-prism-latest.zip` whose "Cobble Industries (Latest)" instance follows `latest`. The `PACKWIZ_REV` in the workflow
 should stay in sync with the packwiz version in devenv's nixpkgs.
 
 ## Verifying

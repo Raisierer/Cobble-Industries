@@ -4,6 +4,8 @@ name: Release
 #   - GitHub release with the Prism instance zip and the CurseForge zip
 #   - stable tags also move the `release` branch, which Prism instances and
 #     servers following the latest release read from
+#   - every tag (pre-releases included) moves the `latest` branch, if it is the
+#     highest version, for testers' "Latest" Prism instances
 on:
   push:
     tags:
@@ -81,6 +83,10 @@ jobs:
           if [ "${{ steps.v.outputs.prerelease }}" = true ]; then REF=${{ steps.v.outputs.tag }}; else REF=release; fi
           prism/build-instance.sh "$REPO_RAW/$REF/pack.toml" \
             "build/Cobble-Industries-${{ steps.v.outputs.version }}-prism.zip"
+          # Testers' instance: follows the `latest` branch (newest tag, betas included).
+          prism/build-instance.sh "$REPO_RAW/latest/pack.toml" \
+            "build/Cobble-Industries-${{ steps.v.outputs.version }}-prism-latest.zip" \
+            "Cobble Industries (Latest)"
 
       - name: Write release notes
         run: |
@@ -97,6 +103,7 @@ jobs:
             echo "- **Prism Launcher (recommended):** Add Instance → Import → \`Cobble-Industries-${{ steps.v.outputs.version }}-prism.zip\`."
             echo "  The instance updates itself on every launch; your settings (options, keybinds, client configs, shader settings) are kept."
             echo "  First launch only: put \`smallcolonies 1.21.1 v1.8.jar\` from CurseForge into the instance's \`.minecraft/mods\` folder."
+            echo "- **Prism, testers:** \`Cobble-Industries-${{ steps.v.outputs.version }}-prism-latest.zip\` creates a separate *Cobble Industries (Latest)* instance that always updates to the newest version, pre-releases included. Expect breakage; back up your worlds."
             echo "- **CurseForge app:** Create Custom Profile → Import → \`Cobble-Industries-${{ steps.v.outputs.version }}-curseforge.zip\`. No auto-update; import the new zip for each release."
             echo
             echo "## Server"
@@ -128,3 +135,15 @@ jobs:
       - name: Move release branch
         if: steps.v.outputs.prerelease == 'false'
         run: git push --force origin "$(git rev-parse "${GITHUB_REF_NAME}^{commit}"):refs/heads/release"
+
+      - name: Move latest branch
+        run: |
+          # Only if this tag is the highest version, so a stable hotfix (v0.60.1)
+          # tagged after a newer beta (v0.61.0-beta.1) doesn't move testers back.
+          # versionsort.suffix=- sorts v1.0.0-beta.1 before v1.0.0.
+          HIGHEST=$(git -c versionsort.suffix=- tag -l 'v[0-9]*' --sort=-v:refname | head -1)
+          if [ "$HIGHEST" = "${GITHUB_REF_NAME}" ]; then
+            git push --force origin "$(git rev-parse "${GITHUB_REF_NAME}^{commit}"):refs/heads/latest"
+          else
+            echo "Not moving latest: $HIGHEST is newer than ${GITHUB_REF_NAME}"
+          fi

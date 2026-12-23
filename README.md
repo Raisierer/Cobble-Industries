@@ -39,6 +39,8 @@ Download the files from the [latest release](https://github.com/Raisierer/Cobble
 
 After that, **the instance updates itself on every launch** to the newest stable release. Your settings are kept: `options.txt`, keybinds, client-side mod configs and shader settings are installed once and never overwritten. Server and gameplay configs follow the pack.
 
+**Testers:** every release also has a `Cobble-Industries-<version>-prism-latest.zip`. It creates a separate instance, *Cobble Industries (Latest)*, that updates to the newest version on every launch, **pre-releases included** (it follows the `latest` branch). Set it up the same way, including SmallColonies. Betas can break worlds, so don't use the Latest instance for worlds you care about.
+
 The installer asks whether you want **Metal Upscaler** (DLSS/FSR/MetalFX upscaling). It's optional and off by default. If you want it, download the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) and put it into `mods/` the same way.
 
 ### Prism Launcher with the CurseForge zip
@@ -84,7 +86,7 @@ docker compose logs -f
 
 | `.env` variable | Meaning |
 |---|---|
-| `PACK_VERSION` | Release tag such as `v0.58.0`, pinned and reproducible. `release` follows the latest stable release, and `main` tracks development. |
+| `PACK_VERSION` | Release tag such as `v0.58.0`, pinned and reproducible. `release` follows the latest stable release, `latest` follows the newest tag including pre-releases, and `main` tracks development. |
 | `NEOFORGE_VERSION` | Must match the release. Each release's notes list both values. |
 | `RCON_PASSWORD` | Required. Use it for console access with `docker exec -it cobble-industries rcon-cli`. |
 | `GAME_PORT` / `LOD_PORT` | Default `25565` / `25566`. Keep host and container ports identical, because Chunksmith tells clients its LOD port. |
@@ -177,11 +179,12 @@ git tag v0.58.0 main && git push origin v0.58.0
 ```
 Pushing a `vX.Y.Z` tag runs the **Release** workflow, which:
 1. checks that the tag matches `pack.toml` and that `index.toml` is up to date;
-2. builds the CurseForge zip (`packwiz curseforge export`) and the Prism zip (`prism/build-instance.sh`);
+2. builds the CurseForge zip (`packwiz curseforge export`) and two Prism zips (`prism/build-instance.sh`): one for the release and a `-prism-latest` zip whose instance follows the `latest` branch;
 3. creates the GitHub release with install notes, the server `.env` values and a mod changelog (stable releases: since the previous stable release, ignoring pre-releases; pre-releases: since the previous tag);
-4. moves the `release` branch to the tag. Prism instances and servers using `PACK_VERSION=release` then pick it up.
+4. moves the `release` branch to the tag. Prism instances and servers using `PACK_VERSION=release` then pick it up;
+5. moves the `latest` branch to the tag on every tag, pre-releases included, as long as it's the highest version. Latest instances pick it up.
 
-Tags with a suffix, such as `v0.58.0-beta.1`, become **pre-releases**. They don't move `release`, and their Prism zip stays pinned to that tag, which makes them useful for testing.
+Tags with a suffix, such as `v0.58.0-beta.1`, become **pre-releases**. They don't move `release`, and their regular Prism zip stays pinned to that tag, which makes them useful for testing. They do move `latest`.
 
 ## Credits
 All mods, resource packs and shaders belong to their respective authors and are downloaded from Modrinth and CurseForge under their own licenses.
