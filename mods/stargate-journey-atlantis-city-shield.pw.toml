@@ -1,13 +1,13 @@
 name = "Stargate Journey: Atlantis City Shield"
-filename = "sgjatlantis_cityshield-1.21.1-1.0.5.jar"
+filename = "sgjatlantis_cityshield-1.21.1-1.0.5-hotfix1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "02208f5a4dcef8fc8fcdeec2a6aa745374c59d5d"
+hash = "e926d45ed895a855734cb1c685f01f188a2d99c5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10370961
+file-id = 10537156
 project-id = 1665657

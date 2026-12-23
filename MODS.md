@@ -23,7 +23,7 @@
 | Architectury API | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | `architectury-13.0.12-neoforge.jar` |
 | Athena | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/athena) | `athena-neoforge-1.21.1-4.0.6.jar` |
 | Atlas API | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/atlas-api) | `atlas_api-1.21.1-1.2.0.jar` |
-| AzureLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/azurelib) | `azurelib-neo-1.21.1-3.2.12.jar` |
+| AzureLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/azurelib) | `azurelib-neo-1.21.1-3.2.14.jar` |
 | BaguetteLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/baguettelib) | `baguettelib-1.21.1-NeoForge-2.0.9.jar` |
 | BCLib: New Dawn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge) | `bclib-21.0.35.jar` |
 | Better Advanced Tooltips | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-advanced-tooltips) | `better-advanced-tooltips-2101.1.0-build.5.jar` |
@@ -42,7 +42,7 @@
 | CBC Enchanced Shells [Create Big Cannons] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cbc-enchanced-shells-create-big-cannons) | `CBCmoreshells-1.5.1.jar` |
 | CC: Tweaked | both | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | `cc-tweaked-1.21.1-forge-1.120.2.jar` |
 | Chipped | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chipped) | `chipped-neoforge-1.21.1-4.0.2.jar` |
-| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.1.1+1.21.1-neoforge.jar` |
+| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.1.8+1.21.1-neoforge.jar` |
 | Citadel (Unofficial Port) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/citadel-1-21-1-port) | `citadel-1.21.1-2.7.6.jar` |
 | Climbable Ropes for Create Aeronautics | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-climbable-ropes) | `climbable_ropes-2.2.3.jar` |
 | Cloth Config API (Fabric/Forge/NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | `cloth-config-15.0.166-neoforge.jar` |
@@ -153,7 +153,7 @@
 | Epic Structures: Jungle Temples | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-structures-jungle-temples) | `Epic Jungle Temples v1.0.2.jar` |
 | Epic Structures: Witch Huts | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-structures-witch-huts) | `Epic Witch Huts v1.3.1.jar` |
 | Etched | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/etched) | `etched-5.1.0.jar` |
-| Euphoria Patches | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar` |
+| Euphoria Patches | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar` |
 | FastSuite | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fastsuite) | `FastSuite-1.21.1-6.0.7.jar` |
 | FDLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fdlib) | `fdlib-1.0.9-1.21.1.jar` |
 | FerriteCore ((Neo)Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | `ferritecore-7.0.3-neoforge.jar` |
@@ -185,7 +185,7 @@
 | Integrated Stronghold | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold) | `integrated_stronghold-1.2.0-1.21.1-neoforge.jar` |
 | Iris Shaders | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irisshaders) | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
 | Iris Veil Compat | client | [Modrinth](https://modrinth.com/mod/owQyCHo4) | `irisveil-0.4.0.jar` |
-| Iron's Gems 'n Jewelry | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry) | `irons_jewelry-1.21.1-2.0.2.jar` |
+| Iron's Gems 'n Jewelry | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry) | `irons_jewelry-1.21.1-2.0.3.jar` |
 | Iron's Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-lib) | `irons_lib-1.21.1-2.4.0.jar` |
 | Iron's Spells 'n Spellbooks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | `irons_spellbooks-1.21.1-3.16.5.jar` |
 | Iron's Spells x Aeronautics Compat | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks-aeronautics) | `ironssablecompat-1.0.4.jar` |
@@ -218,12 +218,12 @@
 | Measurements | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/measurements) | `Measurements-neoforge-1.21.1-3.0.3.jar` |
 | MemGuard | both | [Modrinth](https://modrinth.com/mod/4pERD9rc) | `memguard-1.0.4.jar` |
 | Metal Upscaler *(optional)* | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) | `MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar` |
-| MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.5-standalone.jar` |
+| MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.6-standalone.jar` |
 | MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.6.0-neoforge-1.21.1.jar` |
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
-| MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1448-1.21.1-snapshot.jar` |
+| MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1453-1.21.1-snapshot.jar` |
 | MineColoniesXCreateMod | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecoloniesxcreatemod) | `thesettler_x_create-0.7.2.jar` |
-| ModernFix | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.28.0-mc1.21.1.jar` |
+| ModernFix | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.29.0-mc1.21.1.jar` |
 | Moonlight Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) | `moonlight-1.21.1-3.9.6-neoforge.jar` |
 | More Overlays Updated | client | [Modrinth](https://modrinth.com/mod/Thy5Pqut) | `moreoverlays-1.24.2-mc1.21.1-neoforge.jar` |
 | MoreCobblemonTweaks | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/morecobblemontweaks) | `MoreCobblemonTweaks-neoforge-1.3.6.jar` |
@@ -256,7 +256,7 @@
 | Ritchie's Projectile Library | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-library) | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` |
 | Rustic Style for MCol | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rustic-style) | `rustic_forMcol_v1.4.3.1.jar` |
 | Sable CleanUp | both | [Modrinth](https://modrinth.com/mod/wVnz7KNf) | `Sable_Cleanup_0.4.0.jar` |
-| Sable | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sable) | `sable-neoforge-1.21.1-2.0.6.jar` |
+| Sable | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sable) | `sable-neoforge-1.21.1-2.0.7.jar` |
 | Searchables | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/searchables) | `Searchables-neoforge-1.21.1-1.0.2.jar` |
 | SmallColonies for Minecolonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/smallcolonies) | `smallcolonies 1.21.1 v1.8.jar` |
 | Sodium | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium) | `sodium-neoforge-0.8.13+mc1.21.1.jar` |
@@ -264,14 +264,14 @@
 | Sophisticated Backpacks Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) | `sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar` |
 | Sophisticated Backpacks Etched Integration \| Unofficial Port | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-etched-integration-1-21-1) | `sophisticatedbackpacksetchedintegration-2.0.0.jar` |
 | Sophisticated Backpacks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.27.2292.jar` |
-| Sophisticated Core | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.51.2541.jar` |
+| Sophisticated Core | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.52.2544.jar` |
 | Sophisticated Storage Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) | `sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar` |
-| Sophisticated Storage | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage-1.21.1-1.6.30.2280.jar` |
+| Sophisticated Storage | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage-1.21.1-1.6.31.2284.jar` |
 | Sound Physics Remastered | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` |
 | spark | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/spark) | `spark-1.10.124-neoforge.jar` |
 | Staaaaaaaaaaaack (Stxck) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/staaaaaaaaaaaack) | `staaaaaaaaaaaack-neoforge-1.21.1-1.8.jar` |
-| Stargate Journey | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sgjourney) | `sgjourney-1.21.1-0.6.55.jar` |
-| Stargate Journey: Atlantis City Shield | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-city-shield) | `sgjatlantis_cityshield-1.21.1-1.0.5.jar` |
+| Stargate Journey | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sgjourney) | `sgjourney-1.21.1-0.6.56.jar` |
+| Stargate Journey: Atlantis City Shield | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-city-shield) | `sgjatlantis_cityshield-1.21.1-1.0.5-hotfix1.jar` |
 | Stargate Journey: Atlantis DHD & City | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-dhd) | `sgjatlantis-dhd-1.21.1-2.0.5-hotfix1.jar` |
 | Stargate Journey: MoreGates Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/more-gates-mod-ver) | `moregates-neoforge-1.21.1-4.4.1.jar` |
 | Stargate Mobs | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-mobs) | `stargatemobs-1.0.11K.jar` |
@@ -279,7 +279,7 @@
 | Structurify - Structure Control | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurify) | `structurify-neoforge-2.0.43+mc1.21.1.jar` |
 | Structurize | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurize) | `structurize-1.0.840-1.21.1.jar` |
 | Stylecolonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stylecolonies) | `stylecolonies-1.15.68-1.21.1.jar` |
-| Supplementaries | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries-1.21.1-4.1.7-neoforge.jar` |
+| Supplementaries | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries-1.21.1-4.1.8-neoforge.jar` |
 | sword and kingdom schematic | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sword-and-kingdom-schematic) | `sword_and_kingdom_schematic-1.6.jar` |
 | Tectonic | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tectonic) | `tectonic-3.0.28-neoforge-21.1.jar` |
 | TerraBlender (NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge) | `TerraBlender-neoforge-1.21.1-4.1.0.8.jar` |

@@ -3137,7 +3137,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "2ca26905c9cb7c1950c6bce130487d8300850e2ed84e166b01ea43a7e30ff871"
+hash = "27bb42f241badd39839730863a454cbbfa6b4de8113b3ae34633046726447785"
 metafile = true
 
 [[files]]
@@ -3242,7 +3242,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunksmith.pw.toml"
-hash = "a9e2d18932665df2432d0285b659993a336d31e29b8a0db1eef52190e538fa9e"
+hash = "dea411988141cb05561691e3859f47157b8461a93e3abc384118673a113ce61b"
 metafile = true
 
 [[files]]
@@ -3752,7 +3752,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "6879158d831508003aa960f7eb386e320ca4ac87274f230a7839aef55ef85310"
+hash = "e211e28f7325cb877ef9358ee05273c647d35ab661a329e91dff3e57af3799da"
 metafile = true
 
 [[files]]
@@ -3917,7 +3917,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-jewelry.pw.toml"
-hash = "02912417fe717863ea64b62bc314a12e085e53dd4d1a68aafc12f896bc6e0446"
+hash = "4454d19e35df1781d4419dead850924521764e3ff97da2948452963e5fc0a2c6"
 metafile = true
 
 [[files]]
@@ -4087,7 +4087,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "1af6778747a6a5cd3caa1e64af09d2060bc48a9e19cb1d35d4b7d804a8a17c58"
+hash = "5ebab29291cceed078968be93ba7989361549603eb786399c5670d00febc0fd5"
 metafile = true
 
 [[files]]
@@ -4102,7 +4102,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "ebeb05e6201ec7f23f458bc972aeaa1d5e7f23652941fec579f984e6c7b571fe"
+hash = "33a29a9ea27e6ef7e069403e23c1aefa9f465bd7c8983606dc231dbeb9f39131"
 metafile = true
 
 [[files]]
@@ -4112,7 +4112,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "fa50fe257fcd338c12dcfbc5bb145922dbad83b33677c4bb2cda9e4678f55008"
+hash = "aae5f33130163a15ca7fac27e56f2259ce20527aa7a0f3be323829102406953b"
 metafile = true
 
 [[files]]
@@ -4292,7 +4292,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "f2c81cf494b7b6c1063563d7377224cf64b29e0b86bcf87bcf4da8eb79b9c800"
+hash = "425cddd169b9fc57a8e3d20883b7eec45a0c3b66c13f62ee5a5ff823ff66d5aa"
 metafile = true
 
 [[files]]
@@ -4307,7 +4307,7 @@ metafile = true
 
 [[files]]
 file = "mods/sgjourney.pw.toml"
-hash = "492664ac918403fd39423100f7e993f71071a96821f1a01f71d213fe5a47db46"
+hash = "f42ca409416f7f73765e835f0300ee89603e1a8bfd4abb9ca4b60dd73ebdcd47"
 metafile = true
 
 [[files]]
@@ -4342,7 +4342,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "593f7748f69ddbf6524314160b90a4df49e6cfb5125399912c11b7f30e6d4c70"
+hash = "1442b287d187ac321e4496348aae924eb199e02afdb5bbfe0949c56cca06dfd2"
 metafile = true
 
 [[files]]
@@ -4352,7 +4352,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "4c3b44d4fc12c22d5d2fc0dde8a4bc2b98e1d80aeec057d3df0168276c5a389d"
+hash = "4b89797dde02355c84eeb1c60ace576f8bb32e4cf2e9fdb91b20fd3c904a0b5f"
 metafile = true
 
 [[files]]
@@ -4372,7 +4372,7 @@ metafile = true
 
 [[files]]
 file = "mods/stargate-journey-atlantis-city-shield.pw.toml"
-hash = "f2302b16562529bf1a41215247b34d06533c1ab12b7231d7cf19399c68f0689b"
+hash = "d9e224c997dcd9b96bf2c3fdeb6c469d95f3b6aa7fa48f7567207f3bba808fa6"
 metafile = true
 
 [[files]]
@@ -4407,7 +4407,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "c0a715de2115e2f9e1b8f3ea86b68065b9b606bdc004eedffafa30356ddd51ea"
+hash = "a76d99edf1c66f0e3b1f9015686d704116d1564692cd226ca9f580607a90ee29"
 metafile = true
 
 [[files]]
