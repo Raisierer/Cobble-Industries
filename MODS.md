@@ -259,7 +259,7 @@
 | Sable | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sable) | `sable-neoforge-1.21.1-2.0.7.jar` |
 | Searchables | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/searchables) | `Searchables-neoforge-1.21.1-1.0.2.jar` |
 | SmallColonies for Minecolonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/smallcolonies) | `smallcolonies 1.21.1 v1.8.jar` |
-| Sodium | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium) | `sodium-neoforge-0.8.13+mc1.21.1.jar` |
+| Sodium | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium) | `sodium-neoforge-0.8.15-mc1.21.1.jar` |
 | Somake Spells - Iron's Spells Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon) | `somakespells-1.1.0-1.21.1.jar` |
 | Sophisticated Backpacks Create Integration | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) | `sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar` |
 | Sophisticated Backpacks Etched Integration \| Unofficial Port | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-etched-integration-1-21-1) | `sophisticatedbackpacksetchedintegration-2.0.0.jar` |

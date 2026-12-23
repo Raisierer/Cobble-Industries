@@ -1,3 +1,5 @@
+# PINNED at 1.1.5 when added (1977dbc, with Colorwheel/Colorwheel Patcher). No reason recorded.
+# Probably safe to unpin; test the client (it is client-only).
 name = "Create Better FPS"
 filename = "createbetterfps-1.21.1-1.1.5.jar"
 side = "client"

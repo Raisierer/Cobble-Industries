@@ -1,3 +1,5 @@
+# PINNED at 1.3.2: 1.3.5 broke dedicated server startup (f5e359d).
+# Unpin only after a newer version is tested on a dedicated server.
 name = "Create: Linear Bearing"
 filename = "linearbearing-1.3.2.jar"
 side = "both"

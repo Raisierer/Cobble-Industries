@@ -1,3 +1,6 @@
+# PINNED at 1.8.4: the author restarted version numbering, so 1.8.4 (2026-11) is newer than
+# 2.21/2.3 (2026-09/10). packwiz would "update" to 2.21, which is a downgrade (e4d62da).
+# Keep pinned; to update, re-add the specific version (packwiz modrinth add --version-filename) and re-pin.
 name = "Complete Cobblemon Collection"
 filename = "CCC_1.8.4.zip"
 side = "both"

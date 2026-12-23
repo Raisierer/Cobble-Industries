@@ -1,3 +1,5 @@
+# PINNED at 1.120.2: 1.122 breaks the Colony4ComputerCraft pocket modem (38c35da).
+# Unpin once Colony4ComputerCraft supports CC: Tweaked 1.122+.
 name = "CC: Tweaked"
 filename = "cc-tweaked-1.21.1-forge-1.120.2.jar"
 side = "both"

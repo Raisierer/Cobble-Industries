@@ -59,7 +59,8 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
 - **Adding mods:** `packwiz curseforge add <slug|url>` or `packwiz modrinth add <slug>`. packwiz may
   add or update dependencies, so check `jj diff` and report what changed.
 - **Updating mods:** follow *Updating mods* in `README.md` (`packwiz update <name>|--all`, refresh,
-  review the diff, `packwiz pin` to hold a mod back).
+  review the diff, `packwiz pin` to hold a mod back). When pinning, add a `# PINNED at <ver>: <reason>`
+  comment (plus when to unpin) at the top of the `.pw.toml`. `packwiz unpin` drops comments, which is fine.
 - **Sides:** client-only mods (shaders, minimap UI, sodium etc.) need `side = "client"`, and server-only
   mods (e.g. BlueMap) need `side = "server"`, so neither side installs files it can't use. Check the
   side of every mod you add.

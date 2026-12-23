@@ -2989,7 +2989,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/complete-cobblemon-collection.pw.toml"
-hash = "af45a21bb859a8ca833bdcb69f7be75aebcad3c78e5e992f07e194a70f8bdac6"
+hash = "d1e6f951db479498f95c16362809cc7a311ab8cb729e5e897fee7fb9869afdf5"
 metafile = true
 
 [[files]]
@@ -3232,7 +3232,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "9fa4016745c872a194976e5c1551fde6ffd74f9082bd347fc5218d72e877eaab"
+hash = "01841d89727b44d9cef54cba444cce6e50d08808e933bc48f52773fe2203c44d"
 metafile = true
 
 [[files]]
@@ -3452,7 +3452,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-better-fps.pw.toml"
-hash = "db4d52230a45ba2b629991e972c4ccc19ff45cf395d61c53b24137a12d32c843"
+hash = "7f4f3d52d62815040f2119897e5cf1d78c7b329add9ecfaa3f5abb3fa875e26f"
 metafile = true
 
 [[files]]
@@ -3547,7 +3547,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-linear-bearing.pw.toml"
-hash = "0a897702b100fd6052eb6a855c4356b60d2c4dca3144c0583bfd232ac7d79563"
+hash = "c0f991189f183246ec19957c5d0aa473dffa9a2778529173c3fbcc2c81fe3ba8"
 metafile = true
 
 [[files]]
@@ -4317,7 +4317,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "691cb7584e21951c5c7594cf23d4fb1e1f3d07c1ca149e80a1aaa76c3c89dc75"
+hash = "b78cef9ff647d522afd2ded8a0fd0f5538a93c7b7f9ac3c6f2fea0c2380f219d"
 metafile = true
 
 [[files]]
