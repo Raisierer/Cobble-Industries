@@ -4506,11 +4506,6 @@ hash = "47768fb5ae0d0df1dba7d0cce3dfe9b2143142b0e8eda2317ade440d3246944c"
 metafile = true
 
 [[files]]
-file = "mods/worldedit.pw.toml"
-hash = "f2dfce29433a6b2a3349db5f4913f4077c74d2e7982c8c4ec51fac5ab09d21ad"
-metafile = true
-
-[[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
 hash = "abdeea364703df0a5d0ec64a1a3447e6eaad9c54d9ecf0aff1e6d4bc75ed658b"
 metafile = true
