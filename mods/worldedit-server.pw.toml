@@ -1,0 +1,16 @@
+# Server copy of WorldEdit, always installed on servers. Clients use mods/worldedit.pw.toml (optional).
+# Keep both files on the same version: packwiz update worldedit worldedit-server
+# slug: worldedit
+name = "WorldEdit (server)"
+filename = "worldedit-mod-7.3.8.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "924fe181a29bd66be6783f6d589968ab0ee02250"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5830452
+project-id = 225608

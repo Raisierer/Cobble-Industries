@@ -9,8 +9,10 @@ rows=$(
   for f in mods/*.pw.toml; do
     # packwiz names each .pw.toml after the project slug; CurseForge's site
     # doesn't resolve numeric project IDs, so links must use the slug.
+    # A "# slug: <slug>" comment overrides it (e.g. worldedit-server.pw.toml).
     awk -v slug="$(basename "$f" .pw.toml)" '
       function val(s) { sub(/^[^=]*= */, "", s); gsub(/^"|"$/, "", s); return s }
+      /^# *slug: *[^ ]+/ { s = $0; sub(/^# *slug: */, "", s); sub(/ .*/, "", s); slug = s }
       /^name *=/      && !name { name = val($0) }
       /^filename *=/  && !file { file = val($0) }
       /^side *=/      && !side { side = val($0) }

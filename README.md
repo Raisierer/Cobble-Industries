@@ -43,6 +43,8 @@ After that, **the instance updates itself on every launch** to the newest stable
 
 The installer asks whether you want **Metal Upscaler** (DLSS/FSR/MetalFX upscaling). It's optional and off by default. If you want it, download the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) and put it into `mods/` the same way.
 
+It also asks about **WorldEdit**, which is optional and off by default. You only need it for singleplayer worlds; the server always has it. WorldEdit uses several GB of extra memory when a world loads, and with the default 12 GB a singleplayer world can hang while loading. If you turn it on, raise the instance's maximum memory (*Edit → Settings → Java*) to at least 16 GB.
+
 ### Prism Launcher with the CurseForge zip
 Use this if you'd rather not download blocked mods such as SmallColonies by hand.
 

@@ -1,0 +1,21 @@
+# Client copy for singleplayer, opt-in. The server always gets mods/worldedit-server.pw.toml (same jar).
+# WorldEdit precomputes state maps for all block states on world load (~4-5 GB heap); with the client
+# and integrated server sharing a 12 GB heap that hung world loads (v0.61.0-beta.3), hence opt-in.
+name = "WorldEdit"
+filename = "worldedit-mod-7.3.8.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "924fe181a29bd66be6783f6d589968ab0ee02250"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5830452
+project-id = 225608
+
+[option]
+optional = true
+default = false
+description = "WorldEdit for singleplayer worlds. Needs a lot of memory (several GB) on world load; leave off unless you raise the instance's memory. Not needed on servers, they have it."
