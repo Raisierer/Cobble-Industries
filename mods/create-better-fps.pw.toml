@@ -1,16 +1,13 @@
-# PINNED at 1.1.5 when added (1977dbc, with Colorwheel/Colorwheel Patcher). No reason recorded.
-# Probably safe to unpin; test the client (it is client-only).
 name = "Create Better FPS"
-filename = "createbetterfps-1.21.1-1.1.5.jar"
+filename = "createbetterfps-1.21.1-1.1.6.jar"
 side = "client"
-pin = true
 
 [download]
 hash-format = "sha1"
-hash = "c06111569e30af58d1cec4b4ee4b545f0021172a"
+hash = "7e3a3d09e96f79c010b4ab168b2f95c5739f4a68"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8908301
+file-id = 10136007
 project-id = 1217518

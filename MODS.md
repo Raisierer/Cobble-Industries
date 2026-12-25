@@ -86,7 +86,7 @@
 | Create Aeronautics: Gadgets & Gizmos | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos) | `gadgets-and-gizmos-bundled-2.2.4.jar` |
 | Create Aeronautics: Portable Engine Liquid Fuel | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-portable-engine-liquid-fuel) | `portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar` |
 | Create Aeronautics: Throwable Rope Connector | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-throwable-rope-connector) | `create_aeronautics_throwable_rope_connector-0.5.1.jar` |
-| Create Better FPS | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-better-fps) | `createbetterfps-1.21.1-1.1.5.jar` |
+| Create Better FPS | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-better-fps) | `createbetterfps-1.21.1-1.1.6.jar` |
 | Create Big Cannons | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-big-cannons) | `createbigcannons-5.11.7+mc.1.21.1.jar` |
 | Create Cardan Shafts | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-cardan-shafts) | `create_cardan_shafts-0.1.6.jar` |
 | Create Deco | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-deco) | `createdeco-2.1.3.jar` |
@@ -274,7 +274,7 @@
 | Stargate Journey: Atlantis City Shield | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-city-shield) | `sgjatlantis_cityshield-1.21.1-1.0.5-hotfix1.jar` |
 | Stargate Journey: Atlantis DHD & City | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-dhd) | `sgjatlantis-dhd-1.21.1-2.0.5-hotfix1.jar` |
 | Stargate Journey: MoreGates Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/more-gates-mod-ver) | `moregates-neoforge-1.21.1-4.4.1.jar` |
-| Stargate Mobs | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-mobs) | `stargatemobs-beta-1.0.11L.jar` |
+| Stargate Mobs | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-mobs) | `stargatemobs-1.0.11K.jar` |
 | Steam 'n' Rails Neoforge | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/steam-n-rails-neoforge) | `railways-0.3.0-beta.2+neoforge-mc1.21.1.jar` |
 | Structurify - Structure Control | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurify) | `structurify-neoforge-2.0.43+mc1.21.1.jar` |
 | Structurize | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurize) | `structurize-1.0.840-1.21.1.jar` |

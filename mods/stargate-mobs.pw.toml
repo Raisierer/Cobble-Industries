@@ -1,13 +1,17 @@
+# PINNED at 1.0.11K: 1.0.11L bundles immersive_portals_core (sgmobs-kino-runtime) in jar-in-jar;
+# Immersive Portals was removed for conflicting with Sable (v0.60.0-beta.6). Unpin once a build
+# without it exists or Sable compat is confirmed in-game.
 name = "Stargate Mobs"
-filename = "stargatemobs-beta-1.0.11L.jar"
+filename = "stargatemobs-1.0.11K.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"
-hash = "21eaf22aeea180b0479379fa3b90181c935a4faa"
+hash = "1f55f3f6384391bdf58233cb5d46815621b8bd51"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10253169
+file-id = 9828105
 project-id = 1619484

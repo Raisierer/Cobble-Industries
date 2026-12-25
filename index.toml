@@ -3452,7 +3452,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-better-fps.pw.toml"
-hash = "7f4f3d52d62815040f2119897e5cf1d78c7b329add9ecfaa3f5abb3fa875e26f"
+hash = "8130d6922879fc6bfe41d6b0537b22b4e69b64892fca46b6c456c3860473389f"
 metafile = true
 
 [[files]]
@@ -4382,7 +4382,7 @@ metafile = true
 
 [[files]]
 file = "mods/stargate-mobs.pw.toml"
-hash = "863d9722e8fa34333708c19cda90dd3996098101f0950b52b4c55d69bd4d0df2"
+hash = "d09fc1dc5227b7bb2e75b52cb754d0226fa289e03ba4dab11240d5a73c193aff"
 metafile = true
 
 [[files]]
