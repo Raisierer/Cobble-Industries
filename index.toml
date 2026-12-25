@@ -3092,7 +3092,7 @@ metafile = true
 
 [[files]]
 file = "mods/almostunified.pw.toml"
-hash = "3e902846339c2bb422d614993ba499fef007f185c9c29cb55804e3270ebb5ef7"
+hash = "37dfbce442729f54c8b24628aa4f91014141627a7ef3435712bcb46bc9ba895d"
 metafile = true
 
 [[files]]
@@ -3282,7 +3282,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-fight-or-flight-reborn.pw.toml"
-hash = "3f455df386a08c8a8be23bdc3c7a0581a6dd18bd97eedc0cbdb39e27542e6aae"
+hash = "3303e53cc6201f71798f8228a41df79377498fa3751d24924497f5131d0f59b5"
 metafile = true
 
 [[files]]
@@ -4102,7 +4102,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "33a29a9ea27e6ef7e069403e23c1aefa9f465bd7c8983606dc231dbeb9f39131"
+hash = "2c7cc7755b736ccd753f3fb7c2bb36b5b865f7b54a0d64c0d52e57a1715342af"
 metafile = true
 
 [[files]]
@@ -4397,7 +4397,7 @@ metafile = true
 
 [[files]]
 file = "mods/structurize.pw.toml"
-hash = "c6ad34bdaea0616bc1ee3040b455e934233945accc9bba3c4ba28d5197376f0c"
+hash = "59df79cc45abef2df0b8de9525295328d1e2c3c1813855ef2e616998c12f0a0e"
 metafile = true
 
 [[files]]

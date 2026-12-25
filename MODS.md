@@ -14,7 +14,7 @@
 | Aether Villages | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether-villages) | `AetherVillages-1.21.1-1.0.8-neoforge.jar` |
 | Alex's Caves (Unofficial Port) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/alexs-caves-unofficial-port) | `alexscaves-2.0.10.jar` |
 | AllTheLeaks (Memory Leak Fix) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | `alltheleaks-1.1.16-1.21.1-neoforge.jar` |
-| Almost Unified | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/almostunified) | `almostunified-neoforge-1.21.1-1.4.2.jar` |
+| Almost Unified | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/almostunified) | `almostunified-neoforge-1.21.1-1.5.0.jar` |
 | Amendments | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/amendments) | `amendments-1.21-2.3.7-neoforge.jar` |
 | Amplified Nether | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/amplified-nether) | `Amplified_Nether_26.2_v1.2.16.jar` |
 | Apothic Attributes | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes) | `ApothicAttributes-1.21.1-2.11.0.jar` |
@@ -50,7 +50,7 @@
 | Coasters: Engineered | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/coasters-engineered) | `coastersengineered-1.21.1-1.1.1.jar` |
 | CobbleFurnies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblefurnies) | `CobbleFurnies-neoforge-1.2.jar` |
 | Cobblemon Capture XP | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-capture-xp) | `capturexp-neoforge-1.8.4-1.3.0.jar` |
-| Cobblemon Fight or Flight Reborn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-fight-or-flight-reborn) | `fightorflight-neoforge-0.11.4.jar` |
+| Cobblemon Fight or Flight Reborn | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-fight-or-flight-reborn) | `fightorflight-neoforge-0.12.0.jar` |
 | Cobblemon Integrations | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-integrations) | `cobblemonintegrations-neoforge-1.21.1-1.1.8.jar` |
 | Cobblemon Tim Core | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-tim-core) | `timcore-neoforge-1.8.4-1.38.1.jar` |
 | Cobblemon Ultra-Beasts | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ultra-beasts) | `cobblemon_ultrabeasts-neoforge-4.2.jar` |
@@ -221,7 +221,7 @@
 | MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.6-standalone.jar` |
 | MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.6.0-neoforge-1.21.1.jar` |
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
-| MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1453-1.21.1-snapshot.jar` |
+| MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1457-1.21.1-snapshot.jar` |
 | MineColoniesXCreateMod | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecoloniesxcreatemod) | `thesettler_x_create-0.7.2.jar` |
 | ModernFix | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.29.1-mc1.21.1.jar` |
 | Moonlight Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) | `moonlight-1.21.1-3.9.7-neoforge.jar` |
