@@ -1,0 +1,13 @@
+name = "Infinity Buttons NeoForge"
+filename = "infinitybuttons-5.0.3-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "63d05cafcd4b53b8636c6ee14d8a83f9b6ca3154"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8838904
+project-id = 1671727

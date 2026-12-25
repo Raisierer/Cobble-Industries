@@ -3191,6 +3191,11 @@ hash = "f6f723c2d15da3b36a2c29408deb914f6c4bdbe4a20aa652f3f07642011fce8e"
 metafile = true
 
 [[files]]
+file = "mods/block-runner.pw.toml"
+hash = "811b76b8d4e9e65bde15493b0e3dd72e1d19a0686d92fa02c592e4ed4c6b7c76"
+metafile = true
+
+[[files]]
 file = "mods/blockui.pw.toml"
 hash = "643c88ee26ec68650091c395c5c4fbd33d534a9c493e3cc05da3c793cc7ab9db"
 metafile = true
@@ -3886,6 +3891,11 @@ hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
 metafile = true
 
 [[files]]
+file = "mods/infinity-buttons-neoforge.pw.toml"
+hash = "7129409a86e1e00b107195145a987b035dba2e9a714564c8f6e8df8266c3ebd8"
+metafile = true
+
+[[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "6f316dba664284e6878d3d3373073e893dfab418951fc727b6865e1917ae2a32"
 metafile = true
@@ -4366,6 +4376,11 @@ hash = "6d9eaf43c14c66465e87bf03cc5cb5ecef57b3f2e8063c52f6332d33689d30be"
 metafile = true
 
 [[files]]
+file = "mods/spiky-spikes.pw.toml"
+hash = "b0e6556636884c75798efca50f7e4425d5094e993dc85806b0ad42d2f9ca89ad"
+metafile = true
+
+[[files]]
 file = "mods/staaaaaaaaaaaack.pw.toml"
 hash = "48f7af3a7530ead82f54d77e7041c1d7d9aecd14ba4308db1707fb6dd2cc99fd"
 metafile = true
@@ -4468,6 +4483,11 @@ metafile = true
 [[files]]
 file = "mods/towntalk.pw.toml"
 hash = "a7074e8e499d34f5ce633dbd33f818e376dd1941ec5b1d97a33acd019df69b5a"
+metafile = true
+
+[[files]]
+file = "mods/travelers-lantern.pw.toml"
+hash = "0f842fb7eab4bf689b342f9d2c330d5700b16251818beb1d81e72ce7f60626b1"
 metafile = true
 
 [[files]]
