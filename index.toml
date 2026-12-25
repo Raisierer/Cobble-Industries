@@ -3436,6 +3436,11 @@ hash = "0e03964744cbccd2a9dd556690463b77dbe83633f9d4f755ead9efc32a090519"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-shield-generator-force-field.pw.toml"
+hash = "31bcbbdf2dfe621da0df9da06bc2f7fdf3c68057354c9cb834dfe968b624d0d4"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
 hash = "baa7bdc8e127e75c7c49f45940339b431865bc9c77a272708f4864f55baa5d5e"
 metafile = true
@@ -4123,6 +4128,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "09d2df7835c5bc70fc22bb14644d45f61af6438957289a0216fd3e1deb9f911a"
+metafile = true
+
+[[files]]
+file = "mods/modernmarkings.pw.toml"
+hash = "7771292b58d2003e4d7e8fbfefc1131902ca6a9764b7cabaa67178f53a805591"
 metafile = true
 
 [[files]]
