@@ -94,8 +94,8 @@
 | Create More: Parallel Pipes | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-more-parallel-pipes) | `cmparallelpipes-neoforge-2.0.2.jar` |
 | Create Nuclear | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/createnuclear) | `createnuclear-2.0.2-neoforge.jar` |
 | Create Propulsion: Simulated | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated) | `createpropulsion-2.1.jar` |
-| Create Railways Navigator | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator) | `createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar` |
-| Create Train Parts | both | [Modrinth](https://modrinth.com/mod/h0bu4oDk) | `create_train_parts-0.6.1-1.21.1-6.0.10-281.jar` |
+| Create Railways Navigator | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator) | `createrailwaysnavigator-0.10.2-beta-mc1.21.1-neoforge.jar` |
+| Create Train Parts | both | [Modrinth](https://modrinth.com/mod/h0bu4oDk) | `create_train_parts-0.7.1-1.21.1-6.0.10-281.jar` |
 | Create Train Utilities (Create Train Doors) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-trainutilities) | `trainutilities-neoforge-3.1.0.jar` |
 | Create | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create) | `create-1.21.1-6.0.10.jar` |
 | Create: Addon Compatibility | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/createaddoncompatibility) | `createaddoncompatibility-neoforge-1.21.1-1.0.0.jar` |
@@ -137,7 +137,7 @@
 | Create: Train Track Rail Grinding | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-train-track-rail-grinding) | `createrailgrinding-1.2.2.jar` |
 | Create: Unified Fuels | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-unified-fuels) | `create_unified_fuels-1.0.4.jar` |
 | Create: Wizardry | both | [Modrinth](https://modrinth.com/mod/OeGdeWEj) | `create_wizardry-1.21.1-0.5.1-pre1.jar` |
-| Create:Tracks+ | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-track) | `tracks_plus-1.0.5.jar` |
+| Create:Tracks+ | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-track) | `tracks_plus-1.0.6b7.jar` |
 | Crystal Chronicles - Iron's Spells 'n Spellbooks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/crystal-chronicles) | `crystal_chronicles-0.1.4-alpha.jar` |
 | Cupboard | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cupboard) | `cupboard-1.21.1-4.4.jar` |
 | Curios API | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curios) | `curios-neoforge-9.6.1-1.21.1.jar` |
@@ -145,7 +145,7 @@
 | Diagonal Fences | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diagonal-fences) | `DiagonalFences-v21.1.1-1.21.1-NeoForge.jar` |
 | Diagonal Walls | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diagonal-walls) | `DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar` |
 | Diagonal Windows | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diagonal-windows) | `DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar` |
-| Distant Horizons: A Level of Detail mod | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) | `DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar` |
+| Distant Horizons: A Level of Detail mod | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) | `DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar` |
 | Domum Ornamentum | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum) | `domum-ornamentum-1.0.237-snapshot-main.jar` |
 | DragonLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragonlib) | `dragonlib-3.0.29+mc1.21.1-neoforge.jar` |
 | Dynamic FPS | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps) | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` |
@@ -158,7 +158,7 @@
 | FDLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fdlib) | `fdlib-1.0.9-1.21.1.jar` |
 | FerriteCore ((Neo)Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | `ferritecore-7.0.3-neoforge.jar` |
 | ForgeEndertech | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/forgeendertech) | `ForgeEndertech-1.21.1-12.1.6.1-NeoForge-build.1501.jar` |
-| Forgeweave | both | [Modrinth](https://modrinth.com/mod/lVdUPPLr) | `forgeweave-1.0.14.jar` |
+| Forgeweave | both | [Modrinth](https://modrinth.com/mod/lVdUPPLr) | `forgeweave-1.1.4.jar` |
 | Fragmentum 🧩 NeoForge | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge) | `fragmentum-5.6.0-1.21.1-neoforge.jar` |
 | Framework | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/framework) | `framework-neoforge-1.21.1-0.13.11.jar` |
 | Freecam | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/free-cam) | `freecam-neoforge-1.3.0+mc1.21.jar` |
@@ -186,7 +186,7 @@
 | Iris Shaders | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irisshaders) | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
 | Iris Veil Compat | client | [Modrinth](https://modrinth.com/mod/owQyCHo4) | `irisveil-0.4.0.jar` |
 | Iron's Gems 'n Jewelry | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry) | `irons_jewelry-1.21.1-2.0.3.jar` |
-| Iron's Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-lib) | `irons_lib-1.21.1-2.4.0.jar` |
+| Iron's Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-lib) | `irons_lib-1.21.1-2.5.0.jar` |
 | Iron's Spells 'n Spellbooks | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | `irons_spellbooks-1.21.1-3.16.5.jar` |
 | Iron's Spells x Aeronautics Compat | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks-aeronautics) | `ironssablecompat-1.0.4.jar` |
 | Jade Addons (Neo/Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jade-addons) | `JadeAddons-1.21.1-NeoForge-6.1.2.jar` |
@@ -214,10 +214,10 @@
 | Lootrmon: Lootr & Cobblemon Gilded Chest Compatibility | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootrmon) | `lootrmon-neoforge-1.21.1-0.0.0.3.jar` |
 | L_Ender 's Cataclysm | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm) | `L_Ender's Cataclysm 1.21.1-3.33.jar` |
 | Macaw's Lights and Lamps | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps) | `mcw-lights-1.1.5-mc1.21.1neoforge.jar` |
-| MapFrontiers | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mapfrontiers) | `MapFrontiers-1.21.1-neoforge-3.0.0-beta.14.jar` |
+| MapFrontiers | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mapfrontiers) | `MapFrontiers-1.21.1-neoforge-3.0.0-beta.15.jar` |
 | Measurements | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/measurements) | `Measurements-neoforge-1.21.1-3.0.3.jar` |
 | MemGuard | both | [Modrinth](https://modrinth.com/mod/4pERD9rc) | `memguard-1.0.4.jar` |
-| Metal Upscaler *(optional)* | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) | `MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar` |
+| Metal Upscaler *(optional)* | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler) | `MetalUpscaler-neoforge-0.6.2-mc1.21.1.jar` |
 | MezzConfig | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | `mezz_config-1.21.1-neoforge-0.7.6-standalone.jar` |
 | MineColonies CustomRaids | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-customraids) | `mc-custom-raids-v2.6.0-neoforge-1.21.1.jar` |
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
@@ -239,7 +239,7 @@
 | Packet Fixer | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/packet-fixer) | `packetfixer-3.3.1-1.20.5-1.21.X-merged.jar` |
 | Particle Core | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/particle-core) | `particle_core-0.3.3+1.21+neoforge.jar` |
 | Patchouli | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/patchouli) | `Patchouli-1.21.1-93-NEOFORGE.jar` |
-| Ping Wheel | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ping-wheel) | `Ping-Wheel-1.12.2-neoforge-1.21.1.jar` |
+| Ping Wheel | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ping-wheel) | `Ping-Wheel-1.13.1-neoforge-1.21.1.jar` |
 | Placebo | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/placebo) | `Placebo-1.21.1-9.9.4.jar` |
 | playerAnimator | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/playeranimator) | `player-animation-lib-forge-2.0.4+1.21.1.jar` |
 | Polymorph | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/polymorph) | `polymorph-neoforge-1.2.0+1.21.1.jar` |
@@ -274,7 +274,7 @@
 | Stargate Journey: Atlantis City Shield | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-city-shield) | `sgjatlantis_cityshield-1.21.1-1.0.5-hotfix1.jar` |
 | Stargate Journey: Atlantis DHD & City | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-journey-atlantis-dhd) | `sgjatlantis-dhd-1.21.1-2.0.5-hotfix1.jar` |
 | Stargate Journey: MoreGates Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/more-gates-mod-ver) | `moregates-neoforge-1.21.1-4.4.1.jar` |
-| Stargate Mobs | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-mobs) | `stargatemobs-1.0.11K.jar` |
+| Stargate Mobs | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stargate-mobs) | `stargatemobs-beta-1.0.11L.jar` |
 | Steam 'n' Rails Neoforge | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/steam-n-rails-neoforge) | `railways-0.3.0-beta.2+neoforge-mc1.21.1.jar` |
 | Structurify - Structure Control | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurify) | `structurify-neoforge-2.0.43+mc1.21.1.jar` |
 | Structurize | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/structurize) | `structurize-1.0.840-1.21.1.jar` |

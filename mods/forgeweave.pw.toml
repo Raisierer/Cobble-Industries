@@ -1,13 +1,13 @@
 name = "Forgeweave"
-filename = "forgeweave-1.0.14.jar"
+filename = "forgeweave-1.1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lVdUPPLr/versions/DVzeAPxC/forgeweave-1.0.14.jar"
+url = "https://cdn.modrinth.com/data/lVdUPPLr/versions/JDGYBGKz/forgeweave-1.1.4.jar"
 hash-format = "sha512"
-hash = "645029d61a79645da7b36f09c84f2c363bf191d9a50b4f0ceba2455b02f327eba66515d622e6e403c3bf84eaeb961341d23662f5410ef774804b7d8d20d044fa"
+hash = "cf0319436d2662032e0b019892ecbb8365e279f8742c1d853f37109d32fd80f91a63a928ca2eba3279dd715f8db1911dd34ec6f213b898f9aa6d4412b3dae90b"
 
 [update]
 [update.modrinth]
 mod-id = "lVdUPPLr"
-version = "DVzeAPxC"
+version = "JDGYBGKz"

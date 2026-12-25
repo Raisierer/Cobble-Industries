@@ -3607,7 +3607,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
-hash = "97358546fa8b03f054058096de0e595c5fe76b7e76213b720d56377a68fef71e"
+hash = "535fdd9379dcd65f3262ccd5004e99026e85c3502989b87186b16394044c3559"
 metafile = true
 
 [[files]]
@@ -3627,12 +3627,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-track.pw.toml"
-hash = "9f43d80abcb8eca0447c462570330b2cd5d4077d75ed0739ed531b95c9f51be9"
+hash = "0085c8605159a8669d8bec1ac8079fad6c0b13884fc5ab8e394d205a94a1e0c1"
 metafile = true
 
 [[files]]
 file = "mods/create-train-parts.pw.toml"
-hash = "2df0e06c7f4e5d93e05935ad83394b4b3cea031931ea37246c6486a29c3e5f2e"
+hash = "aa95da8759ede68e82ca40fefe20634ab5ecb809970e222895b6b13c3991ed80"
 metafile = true
 
 [[files]]
@@ -3707,7 +3707,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "f0496463aac983714bf13d963bc8d00fb2952250ea317c231db5284281d52fee"
+hash = "9048a6ba80c0d44419333119790198b16fd266090fd2146af6063195370d8276"
 metafile = true
 
 [[files]]
@@ -3777,7 +3777,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgeweave.pw.toml"
-hash = "da464ce01b775f3f80a812f7744b56c2b85de28b4d8e0f9ea0f30d8861b7ace0"
+hash = "19a59d1244608f9633eb5b14a599ad97f3da742aca44e19f207b323328410a8d"
 metafile = true
 
 [[files]]
@@ -3922,7 +3922,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "01e7bccb2e9592d445afa073b52ef4d83c3dc02f1d9269a0b7e937a16245023c"
+hash = "a4594b4148297d9f4a14f3c94150eb81ce380adae64e3c81305d6b6a1fab3534"
 metafile = true
 
 [[files]]
@@ -4067,7 +4067,7 @@ metafile = true
 
 [[files]]
 file = "mods/mapfrontiers.pw.toml"
-hash = "7fecb13c52669fbac0b390d1a88972b7dd26020bb4f80dca7c0a88ec114c3941"
+hash = "7095eb247c0b3c53458f2b174fb0934a32a5f9dfb276fc6f3560f34331173a71"
 metafile = true
 
 [[files]]
@@ -4082,7 +4082,7 @@ metafile = true
 
 [[files]]
 file = "mods/metal-upscaler.pw.toml"
-hash = "9d6892992442c83cc39f2f235b7042270192c340e110f74f82688a46bda0e796"
+hash = "d8c6d4abdfcfff66b36811c131493822577a93fc136c5e5ffb99b41f6b05bd59"
 metafile = true
 
 [[files]]
@@ -4197,7 +4197,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "fc58a3e283c0769d6861b3d07c0a919ba8a35dbca9fa040fbb574a1f5d7bad1a"
+hash = "9675ac604858ed71a284f8ad5d08f8bc6bc1e98d9b433816e26897dc903a9490"
 metafile = true
 
 [[files]]
@@ -4382,7 +4382,7 @@ metafile = true
 
 [[files]]
 file = "mods/stargate-mobs.pw.toml"
-hash = "4b48df3cd603567ddc6a36084f85c8d302a0c7d29d0f00573cf0b1f3de80ed2d"
+hash = "863d9722e8fa34333708c19cda90dd3996098101f0950b52b4c55d69bd4d0df2"
 metafile = true
 
 [[files]]
