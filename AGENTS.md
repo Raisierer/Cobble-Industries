@@ -70,8 +70,13 @@ Enter the dev shell with `devenv shell` (or direnv). Helper scripts, all run fro
   with `[option]` (see `worldedit-server.pw.toml` / `worldedit.pw.toml`). Update both together. A metafile
   whose name isn't the CurseForge slug needs a `# slug: <slug>` comment for the `MODS.md` link; check that
   comments survived after `packwiz update`.
-- **Manual downloads:** CurseForge blocks third-party download of some files. SmallColonies is
-  installed by hand for Prism and the server (see README). Mention it if you hit a similar mod. If such a
+- **Manual downloads:** CurseForge blocks third-party download of some files. SmallColonies and
+  Create Aeronautics: Shield Generators are installed by hand for Prism and the server (see README; keep
+  the README links/curl lines and the install note in `.github/workflows/release.yml` in sync with their
+  versions). `mode = "metadata:curseforge"` does **not** mean downloads are allowed; it's the mode of every
+  CurseForge mod. Check before adding a CurseForge-only mod: packwiz-installer (headless, e.g. against
+  `pack-serve`) resolves all CurseForge metadata before downloading and lists every blocked file.
+  Mention it if you hit a similar mod. If such a
   mod is also on Modrinth, add it from Modrinth instead. Most of the ~20 Modrinth mods are there for this
   reason, so don't switch them to CurseForge without checking. The CurseForge zip embeds them as jars
   in `overrides/`, which is why Prism shows a "not available on Modrinth or CurseForge" warning on import.

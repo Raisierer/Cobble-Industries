@@ -34,7 +34,9 @@ Download the files from the [latest release](https://github.com/Raisierer/Cobble
 
 ### Prism Launcher (recommended)
 1. **Add Instance → Import**, then select `Cobble-Industries-<version>-prism.zip`.
-2. **Before the first launch:** download [SmallColonies for MineColonies](https://www.curseforge.com/minecraft/mc-mods/smallcolonies) (`smallcolonies 1.21.1 v1.8.jar`) from CurseForge. To find the folder, right-click the instance and choose **Folder**, then put the jar into `.minecraft/mods/`. CurseForge doesn't allow this file to be downloaded automatically.
+2. **Before the first launch:** download these two jars from CurseForge and put them into `.minecraft/mods/` (right-click the instance and choose **Folder** to find it). CurseForge doesn't allow them to be downloaded automatically.
+   - [SmallColonies for MineColonies](https://www.curseforge.com/minecraft/mc-mods/smallcolonies/files/7881682) (`smallcolonies 1.21.1 v1.8.jar`)
+   - [Create Aeronautics: Shield Generators](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-shield-generator-force-field/files/8427886) (`shield_generators-1.4.0.jar`)
 3. Launch the instance. A small installer window downloads the mods, which takes a few minutes the first time.
 
 After that, **the instance updates itself on every launch** to the newest stable release. Your settings are kept: `options.txt`, keybinds, client-side mod configs and shader settings are installed once and never overwritten. Server and gameplay configs follow the pack.
@@ -68,7 +70,7 @@ This profile doesn't update itself. For each new release, import the new zip. Im
 - If memory use keeps growing, `/spark` and `F3` help find the cause. Restarting the game also helps.
 
 ## Known issues
-- **SmallColonies must be downloaded by hand** for Prism (see above). Without it, the installer stops with an error before Minecraft starts.
+- **SmallColonies and Shield Generators must be downloaded by hand** for Prism and the server (see above). Without them, the installer stops with an error before Minecraft starts. When one of them gets a new version, the release notes say so and the new jar has to be downloaded again.
 - **Right after a release**, the first launch can fail with a hash error for up to about 5 minutes while GitHub's CDN catches up. Launch again a few minutes later.
 - **The CurseForge app doesn't update itself.** Use Prism if you want automatic updates.
 - **Harmless log noise:** you may see warnings about unknown structures, refmaps or a lectern mixin conflict (Amendments vs Iron's Spells) in the log. You can ignore them.
@@ -96,7 +98,14 @@ docker compose logs -f
 
 **Updating the server:** set the new `PACK_VERSION` and `NEOFORGE_VERSION` in `.env`, then run `docker compose up -d`.
 
-**SmallColonies** must also be placed by hand in `server/data/mods/`.
+**SmallColonies** and **Shield Generators** must also be placed by hand in `server/data/mods/`. From the `server/` directory:
+
+```sh
+curl -fL -o "data/mods/smallcolonies 1.21.1 v1.8.jar" "https://edge.forgecdn.net/files/7881/682/smallcolonies%201.21.1%20v1.8.jar"
+curl -fL -o data/mods/shield_generators-1.4.0.jar https://edge.forgecdn.net/files/8427/886/shield_generators-1.4.0.jar
+```
+
+The URL pattern is `https://edge.forgecdn.net/files/<first 4 digits of the file ID>/<rest>/<file name>`, with the file ID taken from the mod's `.pw.toml`.
 
 ### Web map (BlueMap)
 BlueMap is a server-only mod, so players don't download it. The server-only **BlueChunks** addon shows FTB Chunks claims (per team/player) as a marker layer on the map. After the first start:

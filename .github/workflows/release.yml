@@ -102,7 +102,7 @@ jobs:
             echo "## Install"
             echo "- **Prism Launcher (recommended):** Add Instance → Import → \`Cobble-Industries-${{ steps.v.outputs.version }}-prism.zip\`."
             echo "  The instance updates itself on every launch; your settings (options, keybinds, client configs, shader settings) are kept."
-            echo "  First launch only: put \`smallcolonies 1.21.1 v1.8.jar\` from CurseForge into the instance's \`.minecraft/mods\` folder."
+            echo "  First launch only: put \`smallcolonies 1.21.1 v1.8.jar\` and \`shield_generators-1.4.0.jar\` from CurseForge into the instance's \`.minecraft/mods\` folder (links in the README)."
             echo "- **Prism, testers:** \`Cobble-Industries-${{ steps.v.outputs.version }}-prism-latest.zip\` creates a separate *Cobble Industries (Latest)* instance that always updates to the newest version, pre-releases included. Expect breakage; back up your worlds."
             echo "- **CurseForge app:** Create Custom Profile → Import → \`Cobble-Industries-${{ steps.v.outputs.version }}-curseforge.zip\`. No auto-update; import the new zip for each release."
             echo
