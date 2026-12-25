@@ -1,13 +1,13 @@
 name = "Create: Electro Energetics"
-filename = "electroenergetics-1.21.1-1.1.4.jar"
+filename = "electroenergetics-1.21.1-1.1.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e2e7dfa11767d17920571e1c7d2c37211421539c"
+hash = "c43bfa9184a4b056c87aa525e8a3e68724ea64a3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9173792
+file-id = 10587045
 project-id = 1443327

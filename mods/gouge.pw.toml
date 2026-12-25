@@ -1,13 +1,13 @@
 name = "Gouge"
-filename = "gouge-1.8.5-mc1.21.1-neoforge.jar"
+filename = "gouge-1.8.6-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7ZwT9z3D/versions/N4BVyIbb/gouge-1.8.5-mc1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/7ZwT9z3D/versions/m70H7hGi/gouge-1.8.6-mc1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "914481b708f293df319bd3ca20a407cf6f8e1b28fd601018de140c2920f02931e4a344e867e07fc8c4cf149924b3ea3cd5ed883f1ec32d0e9eb01091390a149b"
+hash = "235d0073b63ad7239ddc79efce711ffeb1a5304c53577653ee4eb88865469164cc408b7d225c0b51bab4d3bb9b1a3c7f8f5b8d50f532b86708ae8d6a0b0b4689"
 
 [update]
 [update.modrinth]
 mod-id = "7ZwT9z3D"
-version = "N4BVyIbb"
+version = "m70H7hGi"

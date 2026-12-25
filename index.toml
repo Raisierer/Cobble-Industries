@@ -3242,7 +3242,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunksmith.pw.toml"
-hash = "dea411988141cb05561691e3859f47157b8461a93e3abc384118673a113ce61b"
+hash = "5c4597bafb381003229e54e387411d1651e4887125ade6b6ba1366d2557f266e"
 metafile = true
 
 [[files]]
@@ -3507,7 +3507,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-electro-energetics.pw.toml"
-hash = "d36082d1f7e4b37fca35137e39bed198a9cf60e33817b0d2b82b37c503f19b78"
+hash = "3acbc81ac1450d481f9fdde63b9ae0c0bde3118a986f2dfd3568aaa11208e0e4"
 metafile = true
 
 [[files]]
@@ -3517,7 +3517,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "3ed1023f1adc6e29f8fb634a494a960b60fb3316541d9feb33002d8be657962e"
+hash = "4969aa5ca1801efd4b8cb1cd77d11143ec23b9260230185e4ba8e7ec0818fffc"
 metafile = true
 
 [[files]]
@@ -3822,7 +3822,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "b56c23f6e7ebe77abc4c3ca7ce92d5ee785e9151a53d899e4c91cc74026cfd0c"
+hash = "ddd379f63a1b078b13170e84fe9360b8a1d3291eb607577280dc01422c56d531"
 metafile = true
 
 [[files]]
@@ -3847,7 +3847,7 @@ metafile = true
 
 [[files]]
 file = "mods/gouge.pw.toml"
-hash = "620b155fd0cc4e05a0b6864465dcffde166931d7f32821b925dbb82414522a08"
+hash = "132d50755972d8a75729a5ed55b3e07a50f7528f6000c23ef5a617eeaf9f11d9"
 metafile = true
 
 [[files]]
@@ -4112,7 +4112,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "aae5f33130163a15ca7fac27e56f2259ce20527aa7a0f3be323829102406953b"
+hash = "09d2df7835c5bc70fc22bb14644d45f61af6438957289a0216fd3e1deb9f911a"
 metafile = true
 
 [[files]]
@@ -4302,7 +4302,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "fa449c0937e159cfce284151b67ba007768e863062dedd3a0f0578c717f48a21"
+hash = "64f71c41640198735f179fc07fe1fe0fd5c8c973cd5f6e1a90ce391e070669af"
 metafile = true
 
 [[files]]
@@ -4442,7 +4442,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-bumblezone-forge.pw.toml"
-hash = "3bcdd0411c31e642b37e23dfbbc7095e71fd69404aec1fc2d9055663b477f192"
+hash = "aabf848bd9aeab746b683e13f26da04bc0adc0ad654e7cce5a245b8e6b3484bb"
 metafile = true
 
 [[files]]

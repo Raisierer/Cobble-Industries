@@ -1,13 +1,13 @@
 name = "Create: Enchantment Industry"
-filename = "create-enchantment-industry-2.5.4b.jar"
+filename = "create-enchantment-industry-2.5.4c.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "48be078caf6be2b3e43787418625618dc39b7ae1"
+hash = "da01949e0c2785b325660f38519e32170e8eab4b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9104664
+file-id = 10568333
 project-id = 688768

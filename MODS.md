@@ -42,7 +42,7 @@
 | CBC Enchanced Shells [Create Big Cannons] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cbc-enchanced-shells-create-big-cannons) | `CBCmoreshells-1.5.1.jar` |
 | CC: Tweaked | both | [Modrinth](https://modrinth.com/mod/gu7yAYhd) | `cc-tweaked-1.21.1-forge-1.120.2.jar` |
 | Chipped | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chipped) | `chipped-neoforge-1.21.1-4.0.2.jar` |
-| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.1.8+1.21.1-neoforge.jar` |
+| Chunksmith | both | [Modrinth](https://modrinth.com/mod/4BeAEBIb) | `chunksmith-5.1.10+1.21.1-neoforge.jar` |
 | Citadel (Unofficial Port) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/citadel-1-21-1-port) | `citadel-1.21.1-2.7.6.jar` |
 | Climbable Ropes for Create Aeronautics | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-climbable-ropes) | `climbable_ropes-2.2.3.jar` |
 | Cloth Config API (Fabric/Forge/NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | `cloth-config-15.0.166-neoforge.jar` |
@@ -109,9 +109,9 @@
 | Create: Diesel Generators | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators) | `createdieselgenerators-1.21.1-1.3.16.jar` |
 | Create: Dragons Plus | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-dragons-plus) | `CreateDragonsPlus-1.11.9.jar` |
 | Create: Dynamic Village | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynamic-village) | `dynamicvillage-0.9-1.21.1.jar` |
-| Create: Electro Energetics | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-electro-energetics) | `electroenergetics-1.21.1-1.1.4.jar` |
+| Create: Electro Energetics | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-electro-energetics) | `electroenergetics-1.21.1-1.1.5.jar` |
 | Create: Enchantable Machinery | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-enchantable-machinery) | `createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar` |
-| Create: Enchantment Industry | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry) | `create-enchantment-industry-2.5.4b.jar` |
+| Create: Enchantment Industry | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry) | `create-enchantment-industry-2.5.4c.jar` |
 | Create: Ender Gateway | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-ender-gateway) | `createendergateway-1.2.0.jar` |
 | Create: Extra Casing | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-extra-casing) | `create_extra_casing-4.0.4.jar` |
 | Create: Fill the Colonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-fill-the-colonies) | `createfillthecolonies-1.21.1-neoforge-1.0.1.jar` |
@@ -167,11 +167,11 @@
 | FTB Quests (NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | `ftb-quests-neoforge-2101.1.42.jar` |
 | FTB Teams (NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) | `ftb-teams-neoforge-2101.1.12.jar` |
 | FTB XMod Compat | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | `ftb-xmod-compat-neoforge-21.1.15.jar` |
-| Fusion (Connected Textures) | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures) | `fusion-1.3.18-neoforge-mc1.21.1.jar` |
+| Fusion (Connected Textures) | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures) | `fusion-1.3.18.1-neoforge-mc1.21.1.jar` |
 | Fzzy Config | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fzzy-config) | `fzzy_config-0.7.7+fix1+1.21+neoforge.jar` |
 | GeckoLib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/geckolib) | `geckolib-neoforge-1.21.1-4.9.6.jar` |
 | GlitchCore | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/glitchcore) | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` |
-| Gouge | both | [Modrinth](https://modrinth.com/mod/7ZwT9z3D) | `gouge-1.8.5-mc1.21.1-neoforge.jar` |
+| Gouge | both | [Modrinth](https://modrinth.com/mod/7ZwT9z3D) | `gouge-1.8.6-mc1.21.1-neoforge.jar` |
 | GTBC's Geomancy Plus - Iron's Spells Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gtbcs-geomancy-plus) | `gtbcs_geomancy_plus-1.1.0-1.21.1.jar` |
 | GTBC's Spellbooks - Iron's Spells Addon | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spellbooks) | `gametechbcs_spellbooks-3.0.0-1.21.1.jar` |
 | GTBC's SpellLib/API | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib) | `gtbcs_spell_lib-2.2.0-1.21.1.jar` |
@@ -223,8 +223,8 @@
 | MineColonies for ComputerCraft | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft) | `Colony4ComputerCraft-1.21.1-2.8.3.jar` |
 | MineColonies | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | `minecolonies-1.1.1453-1.21.1-snapshot.jar` |
 | MineColoniesXCreateMod | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecoloniesxcreatemod) | `thesettler_x_create-0.7.2.jar` |
-| ModernFix | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.29.0-mc1.21.1.jar` |
-| Moonlight Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) | `moonlight-1.21.1-3.9.6-neoforge.jar` |
+| ModernFix | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.29.1-mc1.21.1.jar` |
+| Moonlight Lib | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) | `moonlight-1.21.1-3.9.7-neoforge.jar` |
 | More Overlays Updated | client | [Modrinth](https://modrinth.com/mod/Thy5Pqut) | `moreoverlays-1.24.2-mc1.21.1-neoforge.jar` |
 | MoreCobblemonTweaks | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/morecobblemontweaks) | `MoreCobblemonTweaks-neoforge-1.3.6.jar` |
 | Mouse Tweaks | client | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) | `MouseTweaks-neoforge-mc1.21-2.26.1.jar` |
@@ -285,7 +285,7 @@
 | TerraBlender (NeoForge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge) | `TerraBlender-neoforge-1.21.1-4.1.0.8.jar` |
 | Terralith | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terralith) | `Terralith_1.21.x_v2.6.2.jar` |
 | The Aether | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether) | `aether-1.21.1-1.5.10-neoforge.jar` |
-| The Bumblezone (NeoForge/Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge) | `the_bumblezone-7.20.2-1.21.1-neoforge.jar` |
+| The Bumblezone (NeoForge/Forge) | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge) | `the_bumblezone-7.20.4-1.21.1-neoforge.jar` |
 | The Roads More Travelled [TRMT] | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-roads-more-travelled) | `trmt-0.6-1.21.1-neoforge.jar` |
 | The Twilight Forest | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest-1.21.1-4.8.3345-universal.jar` |
 | The Waking World | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-waking-world) | `wakingworld-0.2.0.jar` |
