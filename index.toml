@@ -3027,7 +3027,7 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "ddb7e2ca1aab631387df3169220177e14f52d458377748faf22be487509b599a"
+hash = "ccc71fc72b73eb266c818519b2abf5e84ae96783d6b1ed2597d31ce815c1e578"
 
 [[files]]
 file = "kubejs/server_scripts/item_blacklist.js"
