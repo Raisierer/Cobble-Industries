@@ -1,13 +1,17 @@
+# PINNED at 1.1.1448: AE2Colonies 1.2.4 mixes into InventoryUtils.hasBuildingEnoughElseCount(ICommonBuilding,
+# ItemStorage, int), which MineColonies 1.1.1453+ moved to ICommonBuilding; any colony tick then crashes the
+# server (MixinApplyError, v0.61.0). Unpin when AE2Colonies ships a build for the new API (or AE2Colonies is removed).
 name = "MineColonies"
-filename = "minecolonies-1.1.1457-1.21.1-snapshot.jar"
+filename = "minecolonies-1.1.1448-1.21.1-snapshot.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"
-hash = "853ce80f90d4bdc63da15f6fa3e3dcbd0def4a39"
+hash = "a170324115b3fe4840342067837c6caff076c33f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10564905
+file-id = 10441661
 project-id = 245506
